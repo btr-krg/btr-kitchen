@@ -52,6 +52,27 @@ export function UpdateBanner() {
   // update on every fresh registration, so a plain reload/relaunch is covered
   // without any extra code here.
 
+  // vite-plugin-pwa only auto-reloads when workbox-window's internal
+  // `isUpdate` flag is true, which it snapshots once at registration time
+  // from `navigator.serviceWorker.controller`. On a tab that has been open
+  // since before the very first SW ever activated (controller was null at
+  // registration), that flag stays false forever, so its own reload-on-
+  // controllerchange listener never fires even though the new SW really did
+  // take over. Handling the reload here with the raw browser event sidesteps
+  // that stale-flag edge case.
+  const handleUpdateClick = () => {
+    let reloaded = false;
+    const reloadOnce = () => {
+      if (reloaded) return;
+      reloaded = true;
+      window.location.reload();
+    };
+    navigator.serviceWorker.addEventListener("controllerchange", reloadOnce, { once: true });
+    // Safety net in case the new service worker never ends up taking control.
+    setTimeout(reloadOnce, 8000);
+    updateServiceWorker(true);
+  };
+
   if (registrationError) {
     return (
       <div
@@ -99,7 +120,7 @@ export function UpdateBanner() {
           type="button"
           className="btn btn-sm"
           style={{ background: "var(--accent)", color: "#fff" }}
-          onClick={() => updateServiceWorker(true)}
+          onClick={handleUpdateClick}
         >
           {t.pwa.updateBtn}
         </button>
