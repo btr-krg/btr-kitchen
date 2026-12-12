@@ -1,32 +1,52 @@
-# React + TypeScript + Vite
+# БТР Кухня
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Экономный планировщик меню на неделю — PWA (Vite + React + TypeScript), полностью клиентский: нет бэкенда, нет базы данных, все расчёты — в браузере. Данные пользователя (ответы опроса, избранное, дневник питания и т.д.) живут в `localStorage` на устройстве.
 
-Currently, two official plugins are available:
+## Запуск локально
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Откройте http://localhost:5173/.
+
+## Основные команды
+
+| Команда | Что делает |
+|---|---|
+| `npm run dev` | Dev-сервер (без service worker — см. ниже) |
+| `npm run build` | Продакшен-сборка (`tsc -b && vite build`), генерирует `dist/sw.js` |
+| `npm run preview` | Поднять собранный `dist/` локально — **только так можно проверить PWA/офлайн/автообновление**, т.к. в dev-режиме service worker отключён (`devOptions.enabled: false` в `vite.config.ts`) |
+| `npm test` | vitest (юнит-тесты планировщика и подбора по продуктам) |
+| `npm run validate:dishes` | Проверка целостности `src/data/dishes.json` (productId, техника, граммовки) |
+| `npm run build:products` | Пересобрать `src/data/products.json` из `data/prices.csv` + `data/extra-products.csv` |
+
+## Автообновление PWA
+
+Реализовано через `vite-plugin-pwa` (Workbox, стратегия `generateSW`) + `src/pwa/UpdateBanner.tsx`:
+
+- Сервис-воркер проверяет обновления при каждом полном открытии приложения, раз в 30 минут, пока приложение открыто, и при возврате фокуса на вкладку/приложение.
+- При обнаружении новой версии показывается ненавязчивая плашка «Доступно обновление» — применяется по клику пользователя (не прерывает его посреди заполнения формы).
+- Старый кэш подчищается автоматически после активации новой версии (`cleanupOutdatedCaches`).
+- Данные пользователя (localStorage) никогда не трогаются service worker'ом — это физически отдельное хранилище от Cache Storage.
+- Версия и дата сборки видны в приложении: Профиль → «О приложении» (берутся из `package.json` версии + времени сборки, см. `src/version.ts`).
+
+Перед релизом **обязательно** поднимите версию в `package.json` (`1.0.0` → `1.0.1` и т.д.) — это чисто информационное поле для раздела «О приложении», само обновление файлов работает по хэшам сборки независимо от этого номера.
+
+## CI/CD и деплой
+
+Git-репозиторий сейчас только локальный, продакшен-хостинг не подключён. Когда будете готовы:
+
+1. Создайте репозиторий на GitHub и подключите как `origin`:
+   ```bash
+   git remote add origin <ссылка на ваш репозиторий>
+   git push -u origin main
+   ```
+2. Создайте проект на [Vercel](https://vercel.com) (или Netlify — конфиг `netlify.toml` тоже готов) и свяжите с этим репозиторием.
+3. Для автодеплоя через GitHub Actions (`.github/workflows/deploy.yml`, уже в репозитории) добавьте в **Settings → Secrets and variables → Actions** репозитория:
+   - `VERCEL_TOKEN` — токен из https://vercel.com/account/tokens
+   - `VERCEL_ORG_ID` и `VERCEL_PROJECT_ID` — из `.vercel/project.json` после однократного `npx vercel link` локально
+   
+   Без этих секретов workflow всё равно будет гонять typecheck/тесты/сборку на каждый push и PR (защита от публикации сломанной сборки), просто не будет деплоить — явно напишет об этом в логах, ошибкой это не считается.
+4. Если используете Vercel/Netlify через их собственную GitHub-интеграцию (а не этот workflow) — просто подключите репозиторий в их панели, настройки сборки уже лежат в `vercel.json`/`netlify.toml`.
