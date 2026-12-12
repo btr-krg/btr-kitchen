@@ -1,0 +1,3802 @@
+{
+  "ovsyanka-na-moloke": {
+    "kk": {
+      "name": "Сүтті сұлы ботқасы",
+      "steps": [
+        "Сүтті кастрюльге құйып, қайнатыңыз.",
+        "Жармасын, тұз бен қантты салып, араластырыңыз.",
+        "Баяу отта үнемі араластырып, 5–7 минут пісіріңіз."
+      ],
+      "tips": [
+        "Ботқа тым қоюланып кетсе, ыстық сүтпен немесе сумен сұйылтыңыз."
+      ]
+    },
+    "en": {
+      "name": "Oatmeal with milk",
+      "steps": [
+        "Pour the milk into a pot and bring it to a boil.",
+        "Add the oats, salt and sugar, and stir.",
+        "Cook over low heat for 5–7 minutes, stirring."
+      ],
+      "tips": [
+        "If the porridge gets too thick, thin it out with hot milk or water."
+      ]
+    }
+  },
+  "ovsyanka-na-vode-s-yablokom": {
+    "kk": {
+      "name": "Алмалы сұлы ботқасы (суда пісірілген)",
+      "steps": [
+        "Алманы ұсақ текшелеп турайды.",
+        "Жармасын суға салып, алма мен қантты қосыңыз.",
+        "Жұмсарғанша, араластырып, 7 минут пісіріңіз."
+      ],
+      "tips": [
+        "Дәмдеуіштер жиынтығынан бір түйір дәмбал қосыңыз — дәмі арзанға түсіп, жарқырай түседі."
+      ]
+    },
+    "en": {
+      "name": "Oatmeal with apple (cooked in water)",
+      "steps": [
+        "Cut the apple into small cubes.",
+        "Pour water over the oats, add the apple and sugar.",
+        "Cook for 7 minutes, stirring, until soft."
+      ],
+      "tips": [
+        "Add a pinch of cinnamon from the spice set — the flavor gets brighter almost for free."
+      ]
+    }
+  },
+  "grechnevaya-kasha-na-moloke": {
+    "kk": {
+      "name": "Сүтті қарақұмық ботқасы",
+      "steps": [
+        "Қарақұмықты жуып, 1:2 қатынаста сумен толтырып, 10 минут пісіріңіз.",
+        "Сүт құйып, қант пен тұз қосып, тағы 5–7 минут пісіріңіз.",
+        "Оттан алып, май салыңыз да, 5 минут тұндырыңыз."
+      ],
+      "tips": [
+        "Бірден екі еселік порция пісіріңіз — суынған қарақұмықты келесі күні таңертең жылыту оңай."
+      ]
+    },
+    "en": {
+      "name": "Buckwheat porridge with milk",
+      "steps": [
+        "Rinse the buckwheat, cover with water in a 1:2 ratio, and cook for 10 minutes.",
+        "Pour in the milk, add sugar and salt, and cook for another 5–7 minutes.",
+        "Remove from heat, add butter, and let it sit for 5 minutes."
+      ],
+      "tips": [
+        "Cook a double batch at once — cold buckwheat reheats easily the next morning."
+      ]
+    }
+  },
+  "risovaya-kasha-s-medom": {
+    "kk": {
+      "name": "Балды сүтті күріш ботқасы",
+      "steps": [
+        "Күрішті жуып, сүт пен аздаған суға салыңыз.",
+        "Күйіп кетпеуі үшін араластырып, баяу отта 15–18 минут пісіріңіз.",
+        "Оттан алыңыз да, беру алдында бал қосыңыз."
+      ],
+      "tips": [
+        "Балды қайнап тұрған емес, жылы ботқаға салыңыз — сонда дәмі жақсырақ сақталады."
+      ]
+    },
+    "en": {
+      "name": "Rice porridge with milk and honey",
+      "steps": [
+        "Rinse the rice and cover it with milk plus a little water.",
+        "Cook over low heat for 15–18 minutes, stirring so it doesn't burn.",
+        "Remove from heat and stir in the honey just before serving."
+      ],
+      "tips": [
+        "Add honey to warm, not boiling, porridge — it keeps more of its flavor that way."
+      ]
+    }
+  },
+  "pshennaya-kasha-s-tykvoi": {
+    "kk": {
+      "name": "Асқабақты сүтті тары ботқасы",
+      "steps": [
+        "Асқабақты ұсақ текшелеп турап, сүтте 10 минут қайнатыңыз.",
+        "Тарыны бірнеше рет ыстық сумен жуып, кастрюльге салыңыз.",
+        "Баяу отта 15 минут пісіріп, соңында қант пен май қосыңыз."
+      ],
+      "tips": [
+        "Тарыны міндетті түрде ыстық сумен жуыңыз — әйтпесе ботқа ащы болады."
+      ]
+    },
+    "en": {
+      "name": "Millet porridge with milk and pumpkin",
+      "steps": [
+        "Cut the pumpkin into small cubes and simmer in milk for 10 minutes.",
+        "Rinse the millet several times with hot water and add it to the pot.",
+        "Cook over low heat for 15 minutes, adding sugar and butter at the end."
+      ],
+      "tips": [
+        "Always rinse millet with hot water — otherwise the porridge turns bitter."
+      ]
+    }
+  },
+  "mannaya-kasha-klassicheskaya": {
+    "kk": {
+      "name": "Классикалық манка ботқасы",
+      "steps": [
+        "Сүтті қайнатып, қант пен тұз қосыңыз.",
+        "Манканы жіңішке ағыммен құйып, кесектенбеу үшін венчикпен үздіксіз араластырыңыз.",
+        "3–4 минут пісіріп, оттан алыңыз да, май қосыңыз."
+      ],
+      "tips": [
+        "Манканы тек қайнап тұрған сүтке жіңішке ағыммен құйыңыз — кесексіз ботқаның басты сыры осында."
+      ]
+    },
+    "en": {
+      "name": "Classic semolina porridge",
+      "steps": [
+        "Bring the milk to a boil and add sugar and salt.",
+        "Pour in the semolina in a thin stream, whisking constantly so no lumps form.",
+        "Cook for 3–4 minutes, remove from heat, and stir in the butter."
+      ],
+      "tips": [
+        "Only add semolina to boiling milk in a thin stream — that's the main secret to lump-free porridge."
+      ]
+    }
+  },
+  "perlovaya-kasha-na-moloke": {
+    "kk": {
+      "name": "Сүтті арпа ботқасы",
+      "steps": [
+        "Арпа жармасын жуып, уақыт болса 20–30 минутқа суға езіп қойыңыз.",
+        "Жұмсарғанша суда 30 минут қайнатыңыз.",
+        "Сүт пен қант қосып, тағы 5 минут пісіріп, май салыңыз."
+      ],
+      "tips": [
+        "Алдын ала езілген арпа жармасы шамамен екі есе тезірек пісуге жетеді."
+      ]
+    },
+    "en": {
+      "name": "Pearl barley porridge with milk",
+      "steps": [
+        "Rinse the pearl barley and, if you have time, soak it in water for 20–30 minutes.",
+        "Boil in water for 30 minutes until soft.",
+        "Add milk and sugar, cook for another 5 minutes, and stir in the butter."
+      ],
+      "tips": [
+        "Pre-soaked pearl barley cooks almost twice as fast."
+      ]
+    }
+  },
+  "bulgur-na-moloke-s-kuragoi": {
+    "kk": {
+      "name": "Балды, құрғақ өрікті сүтті бульгур",
+      "steps": [
+        "Құрғақ өрікті ұсақтап турайды.",
+        "Бульгурды сүтке салып, қайнатып, 12–15 минут пісіріңіз.",
+        "Құрғақ өрікті қосып, оттан алыңыз, беру алдында балмен құйыңыз."
+      ],
+      "tips": [
+        "Құрғақ өрікті алдын ала 10 минутқа жылы суға салсаңыз, жұмсарады."
+      ]
+    },
+    "en": {
+      "name": "Bulgur with milk, honey and dried apricots",
+      "steps": [
+        "Finely chop the dried apricots.",
+        "Cover the bulgur with milk, bring to a boil, and cook for 12–15 minutes.",
+        "Add the dried apricots, remove from heat, and drizzle with honey before serving."
+      ],
+      "tips": [
+        "You can soak the dried apricots in warm water for 10 minutes beforehand to soften them."
+      ]
+    }
+  },
+  "yaichnitsa-iz-dvuh-yaits": {
+    "kk": {
+      "name": "Екі жұмыртқадан қуырылған жұмыртқа",
+      "steps": [
+        "Табада майды қыздырыңыз.",
+        "Жұмыртқаларды табаға сындырып, тұздаңыз.",
+        "Сарыуызы қалаған дәрежеге жеткенше орташа отта 3–5 минут қуырыңыз."
+      ],
+      "tips": [
+        "Сарыуызды емес, ағын тұздаңыз — сонда ол ақ дақтармен капталмайды."
+      ]
+    },
+    "en": {
+      "name": "Fried eggs (two eggs)",
+      "steps": [
+        "Heat the oil in a frying pan.",
+        "Crack the eggs into the pan and salt them.",
+        "Cook over medium heat for 3–5 minutes until the yolk is done to your liking."
+      ],
+      "tips": [
+        "Salt the white, not the yolk — that way it won't get white spots."
+      ]
+    }
+  },
+  "omlet-s-molokom": {
+    "kk": {
+      "name": "Сүтті омлет",
+      "steps": [
+        "Жұмыртқаны сүт пен тұзбен біркелкі болғанша шанышқымен көпіртіңіз.",
+        "Майы қыздырылған табаға құйыңыз.",
+        "Қақпақпен жауып, баяу отта 5–6 минут пісіріңіз."
+      ],
+      "tips": [
+        "Табаның қақпағы — артық майсыз қабарған омлеттің сыры."
+      ]
+    },
+    "en": {
+      "name": "Milk omelet",
+      "steps": [
+        "Whisk the eggs with milk and salt using a fork until smooth.",
+        "Pour onto a hot, buttered frying pan.",
+        "Cook covered over low heat for 5–6 minutes."
+      ],
+      "tips": [
+        "The lid on the pan is the secret to a fluffy omelet without extra oil."
+      ]
+    }
+  },
+  "omlet-s-syrom-i-zelenyu": {
+    "kk": {
+      "name": "Ірімшік пен көкөністі омлет",
+      "steps": [
+        "Жұмыртқаны сүт пен тұзбен көпіртіңіз.",
+        "Ірімшікті үгітіп, көкті ұсақтап турайды.",
+        "Жұмыртқаны табаға құйып, бір минуттан соң ірімшік пен көкті себіп, қақпақпен жауып 5 минут пісіріңіз."
+      ],
+      "tips": [
+        "Ірімшікті бірден салмаңыз — әйтпесе үсті қатпай тұрғанда асты күйіп кетеді."
+      ]
+    },
+    "en": {
+      "name": "Omelet with cheese and herbs",
+      "steps": [
+        "Whisk the eggs with milk and salt.",
+        "Grate the cheese and finely chop the herbs.",
+        "Pour the eggs into the pan, after a minute sprinkle with cheese and herbs, then cook covered for 5 minutes."
+      ],
+      "tips": [
+        "Don't add the cheese right away — otherwise it will burn on the bottom before the top sets."
+      ]
+    }
+  },
+  "varenye-yaitsa-s-hlebom": {
+    "kk": {
+      "name": "Нан мен маймен пісірілген жұмыртқа",
+      "steps": [
+        "Жұмыртқаны суық суға салып, қайнатыңыз.",
+        "Қатты пісірілген жұмыртқа үшін 7–9 минут пісіріңіз.",
+        "Суытып, аршып, нан мен маймен беріңіз."
+      ],
+      "tips": [
+        "Пісірілген соң жұмыртқаны бірден суық суға салсаңыз, аршу жеңілдейді."
+      ]
+    },
+    "en": {
+      "name": "Boiled eggs with bread and butter",
+      "steps": [
+        "Cover the eggs with cold water and bring to a boil.",
+        "Boil for 7–9 minutes for hard-boiled eggs.",
+        "Cool, peel, and serve with bread and butter."
+      ],
+      "tips": [
+        "Dunking the eggs in cold water right after boiling makes them easier to peel."
+      ]
+    }
+  },
+  "buterbrod-s-syrom-i-maslom": {
+    "kk": {
+      "name": "Ірімшікті, майлы бутерброд",
+      "steps": [
+        "Нанды тостерде сәл қызарғанша қуырыңыз.",
+        "Май жағып, үстіне ірімшік қойыңыз."
+      ],
+      "tips": [
+        "Тостер болмаса, нанды құрғақ табада әр жағынан 1 минуттан қуыруға болады."
+      ]
+    },
+    "en": {
+      "name": "Cheese and butter sandwich",
+      "steps": [
+        "Lightly toast the bread in the toaster.",
+        "Spread with butter and add the cheese."
+      ],
+      "tips": [
+        "Without a toaster, you can brown the bread in a dry pan for 1 minute on each side."
+      ]
+    }
+  },
+  "buterbrod-s-yaitsom-i-zelenyu": {
+    "kk": {
+      "name": "Жұмыртқалы, көкөністі бутерброд",
+      "steps": [
+        "Жұмыртқаны қатты пісіріп, суытып, турайды.",
+        "Майонез бен ұсақ туралған көкпен араластырыңыз.",
+        "Нанның үстіне жайыңыз."
+      ],
+      "tips": [
+        "Бірнеше таңғы асқа бірден 4–5 жұмыртқа пісіріңіз — тоңазытқышта 3 күнге дейін сақталады."
+      ]
+    },
+    "en": {
+      "name": "Egg and herb sandwich",
+      "steps": [
+        "Hard-boil the egg, cool it, and chop it.",
+        "Mix with mayonnaise and finely chopped herbs.",
+        "Spread onto the bread."
+      ],
+      "tips": [
+        "Boil 4–5 eggs at once for several breakfasts — they keep in the fridge for up to 3 days."
+      ]
+    }
+  },
+  "syrniki-klassicheskie": {
+    "kk": {
+      "name": "Классикалық сүзбе құймақтары (сырники)",
+      "steps": [
+        "Сүзбені жұмыртқа мен қантпен езіп, ұнның жартысын қосып, қамыр илеңіз.",
+        "Шарик жасап, қалған ұнға аунатыңыз.",
+        "Қақпақпен жауып, орташа отта әр жағынан 3 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Қамыр қолға жабысса, артық ұн қоспай, қолыңызды суық сумен дымқылдаңыз."
+      ]
+    },
+    "en": {
+      "name": "Classic cottage cheese pancakes (syrniki)",
+      "steps": [
+        "Mash the cottage cheese with egg and sugar, add half the flour, and knead into a dough.",
+        "Shape into balls and roll them in the remaining flour.",
+        "Fry covered over medium heat for 3 minutes on each side."
+      ],
+      "tips": [
+        "If the dough sticks to your hands, wet your hands with cold water instead of adding extra flour."
+      ]
+    }
+  },
+  "bliny-na-moloke": {
+    "kk": {
+      "name": "Сүтті құймақ (блин)",
+      "steps": [
+        "Жұмыртқа, қант, тұз және сүттің жартысын араластырыңыз.",
+        "Ұнды салып, кесексіз араластырыңыз, қалған сүт пен майды құйыңыз.",
+        "Қызған табада әр жағынан 1 минуттан пісіріңіз."
+      ],
+      "tips": [
+        "Бірінші құймақ сәтсіз шығуы мүмкін — алғашқы қамырды құюдан бұрын табаны жақсылап қыздырыңыз."
+      ]
+    },
+    "en": {
+      "name": "Milk crepes (bliny)",
+      "steps": [
+        "Mix the eggs, sugar, salt, and half the milk.",
+        "Add the flour, stir until lump-free, then pour in the rest of the milk and the oil.",
+        "Cook on a hot pan for 1 minute on each side."
+      ],
+      "tips": [
+        "The first crepe may flop — make sure the pan is properly hot before the first batch of batter."
+      ]
+    }
+  },
+  "oladyi-na-kefire": {
+    "kk": {
+      "name": "Кефирге пісірілген құймақшалар (оладьи)",
+      "steps": [
+        "Кефирді содамен араластырып, көбік шыққанша 2 минут қойыңыз.",
+        "Жұмыртқа мен қант қосып, ұн салыңыз, қаймақ қоюлығына дейін араластырыңыз.",
+        "Қасықпен алып, орташа отта әр жағынан 2 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Соданы міндетті түрде алдын ала кефирмен сөндіріңіз — сонда құймақшалар қабарыңқы болады."
+      ]
+    },
+    "en": {
+      "name": "Kefir pancakes (oladyi)",
+      "steps": [
+        "Mix the kefir with baking soda and let it sit for 2 minutes until it foams.",
+        "Add the egg and sugar, stir in the flour, and mix to the consistency of sour cream.",
+        "Fry spoonfuls over medium heat for 2 minutes on each side."
+      ],
+      "tips": [
+        "Always activate the baking soda with kefir beforehand — the pancakes will turn out fluffier."
+      ]
+    }
+  },
+  "tvorog-so-smetanoi-i-medom": {
+    "kk": {
+      "name": "Қаймақты, балды сүзбе",
+      "steps": [
+        "Сүзбені қаймақ пен балмен араластырыңыз."
+      ],
+      "tips": [
+        "Балды бір қасық вареньемен ауыстыруға болады — дәмді әрі арзан."
+      ]
+    },
+    "en": {
+      "name": "Cottage cheese with sour cream and honey",
+      "steps": [
+        "Mix the cottage cheese with sour cream and honey."
+      ],
+      "tips": [
+        "You can swap the honey for a spoonful of jam — just as tasty and cheaper."
+      ]
+    }
+  },
+  "tvorog-s-bananom": {
+    "kk": {
+      "name": "Бананды сүзбе",
+      "steps": [
+        "Бананды шанышқымен езіңіз немесе блендермен ұсақтаңыз.",
+        "Сүзбе мен қантпен араластырыңыз."
+      ],
+      "tips": [
+        "Блендерсіз де бананды кәдімгі шанышқымен оңай езуге болады — нәтиже дерлік бірдей."
+      ]
+    },
+    "en": {
+      "name": "Cottage cheese with banana",
+      "steps": [
+        "Mash the banana with a fork or blend it.",
+        "Mix with the cottage cheese and sugar."
+      ],
+      "tips": [
+        "Without a blender, you can easily mash the banana with a regular fork — the result is nearly the same."
+      ]
+    }
+  },
+  "iogurt-s-kuragoi-i-orehami": {
+    "kk": {
+      "name": "Құрғақ өрікті, жаңғақты йогурт",
+      "steps": [
+        "Құрғақ өрікті ұсақ бөліктерге турайды.",
+        "Йогурт, құрғақ өрік және ұсақталған жаңғақты араластырыңыз."
+      ],
+      "tips": [
+        "Жаңғақты алдын ала емес, беру алдында салыңыз — сонда қытырлақтығын сақтайды."
+      ]
+    },
+    "en": {
+      "name": "Yogurt with dried apricots and walnuts",
+      "steps": [
+        "Cut the dried apricots into small pieces.",
+        "Mix the yogurt, dried apricots, and chopped walnuts."
+      ],
+      "tips": [
+        "Add the nuts just before serving, not in advance — that way they stay crunchy."
+      ]
+    }
+  },
+  "tosty-s-maslom-i-medom": {
+    "kk": {
+      "name": "Майлы, балды тосттар",
+      "steps": [
+        "Нанды тостерде қызартыңыз.",
+        "Май жағып, үстінен балмен құйыңыз."
+      ],
+      "tips": [
+        "Ыстық тост балды сәл ерітеді — хош иісі күшейеді."
+      ]
+    },
+    "en": {
+      "name": "Toast with butter and honey",
+      "steps": [
+        "Toast the bread in the toaster.",
+        "Spread with butter and drizzle honey on top."
+      ],
+      "tips": [
+        "Hot toast slightly melts the honey, making it more fragrant."
+      ]
+    }
+  },
+  "molochnaya-vermishel": {
+    "kk": {
+      "name": "Сүтті қиярша (вермишель)",
+      "steps": [
+        "Сүтті қайнатып, сәл тұздап, қант қосыңыз.",
+        "Қиярша салып, араластырып, баяу отта 8–10 минут пісіріңіз.",
+        "Беру алдында май қосыңыз."
+      ],
+      "tips": [
+        "Ұсақ макарон түрлерін — мүйізше немесе жіңішке қияршаны қолданыңыз, құрылымы нәзігірек болады."
+      ]
+    },
+    "en": {
+      "name": "Milk vermicelli",
+      "steps": [
+        "Bring the milk to a boil, add a little salt and the sugar.",
+        "Add the vermicelli and cook over low heat for 8–10 minutes, stirring.",
+        "Stir in butter before serving."
+      ],
+      "tips": [
+        "Use small pasta shapes — elbows or vermicelli — for a more delicate texture."
+      ]
+    }
+  },
+  "grenki-s-yaitsom": {
+    "kk": {
+      "name": "Жұмыртқалы қытырлақ нан (француз тосты)",
+      "steps": [
+        "Жұмыртқаны сүт пен қантпен көпіртіңіз.",
+        "Нан кесектерін қоспаға малыңыз.",
+        "Алтын түске боялғанша орташа отта әр жағынан 2 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Сәл кепкен нанды алыңыз — ол қоспаны жақсырақ сіңіреді әрі таралмайды."
+      ]
+    },
+    "en": {
+      "name": "Egg-dipped toast (French toast)",
+      "steps": [
+        "Whisk the egg with milk and sugar.",
+        "Dip the bread slices into the mixture.",
+        "Fry over medium heat for 2 minutes per side until golden brown."
+      ],
+      "tips": [
+        "Use slightly stale bread — it soaks up the mixture better and holds together."
+      ]
+    }
+  },
+  "zapekanka-tvorozhnaya": {
+    "kk": {
+      "name": "Сүзбелі запеканка",
+      "steps": [
+        "Сүзбені жұмыртқа, қант және манкамен араластырып, 10 минут ісінуге қойыңыз.",
+        "Мейіз қосып, араластырып, майланған қалыпқа салыңыз.",
+        "180°C жылуда алтын қабыршақ пайда болғанша 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Запеканканы қалыпта 10 минут суытыңыз — сонда кескенде таралмайды."
+      ]
+    },
+    "en": {
+      "name": "Baked cottage cheese casserole",
+      "steps": [
+        "Mix the cottage cheese with eggs, sugar, and semolina, and let it swell for 10 minutes.",
+        "Add raisins, mix, and transfer to a greased baking dish.",
+        "Bake at 180°C for 35–40 minutes until golden."
+      ],
+      "tips": [
+        "Let the casserole cool in the dish for 10 minutes — it won't fall apart when sliced."
+      ]
+    }
+  },
+  "baursaki": {
+    "kk": {
+      "name": "Баурсақ",
+      "steps": [
+        "Сүтті жылытып, ашытқы, қант пен тұзды ерітіп, 10 минут қойыңыз.",
+        "Ұн мен жұмыртқаны қосып қамыр илеп, 40–60 минут көтерілуге қойыңыз.",
+        "Шариктерге бөліп, алтын қабыршақ түскенше майда қуырыңыз."
+      ],
+      "tips": [
+        "Қуыруға май көп керек, бірақ оның көбін сүзіп алып, қайта қолдануға болады."
+      ]
+    },
+    "en": {
+      "name": "Baursaks (fried dough)",
+      "steps": [
+        "Warm the milk, dissolve the yeast, sugar, and salt in it, and let it sit for 10 minutes.",
+        "Knead the dough with flour and egg, then let it rise for 40–60 minutes.",
+        "Divide into balls and deep-fry until golden."
+      ],
+      "tips": [
+        "Deep-frying needs a lot of oil, but most of it can be strained and reused."
+      ]
+    }
+  },
+  "kakao-s-molokom": {
+    "kk": {
+      "name": "Сүтті какао",
+      "steps": [
+        "Сүтті қайнауға жақын дәрежеге дейін жылытыңыз.",
+        "Какаоны қантпен араластырып, аздаған сүтпен ерітіп, паста жасаңыз.",
+        "Қалған сүтті құйып, араластырыңыз."
+      ],
+      "tips": [
+        "Какаоны алдымен паста етіп ерітіңіз — сонда кесек қалмайды."
+      ]
+    },
+    "en": {
+      "name": "Hot cocoa with milk",
+      "steps": [
+        "Heat the milk almost to a boil.",
+        "Mix the cocoa with sugar and dilute with a little milk into a paste.",
+        "Pour in the rest of the milk and stir."
+      ],
+      "tips": [
+        "Dissolve the cocoa into a paste first — that way no lumps remain."
+      ]
+    }
+  },
+  "kofe-s-molokom": {
+    "kk": {
+      "name": "Сүтті кофе",
+      "steps": [
+        "Шәйнекте суды қайнатыңыз.",
+        "Кофе мен қантты аздаған қайнаған суда еритіңіз.",
+        "Жылы сүт қосыңыз."
+      ],
+      "tips": [
+        "Сүтті бөлек сәл жылытсаңыз, дәмі суық сүтке қарағанда жұмсақ болады."
+      ]
+    },
+    "en": {
+      "name": "Coffee with milk",
+      "steps": [
+        "Boil water in the kettle.",
+        "Dissolve the coffee and sugar in a little boiling water.",
+        "Add warm milk."
+      ],
+      "tips": [
+        "Warm the milk separately for a softer taste than with cold milk."
+      ]
+    }
+  },
+  "chai-s-molokom": {
+    "kk": {
+      "name": "Сүтті шай",
+      "steps": [
+        "Шайды қайнаған сумен демдеп, 3–4 минут қойыңыз.",
+        "Сүзіп, жылы сүт пен дәміне қарай қант қосыңыз."
+      ],
+      "tips": [
+        "Қазақша стиль — қайнаған су емес, нақ жылы сүт құйыңыз, сонда дәмі жұмсақ болады."
+      ]
+    },
+    "en": {
+      "name": "Tea with milk",
+      "steps": [
+        "Brew the tea with boiling water and let it sit for 3–4 minutes.",
+        "Strain, then add warm milk and sugar to taste."
+      ],
+      "tips": [
+        "Kazakh style — top up with warm milk, not boiling water, for a softer taste."
+      ]
+    }
+  },
+  "kompot-iz-suhofruktov": {
+    "kk": {
+      "name": "Құрғақ жемістерден жасалған компот",
+      "steps": [
+        "Құрғақ жемістерді жуып, суға салыңыз.",
+        "Қайнатып, қант қосыңыз.",
+        "Баяу отта 15 минут пісіріп, суытып, тұндырыңыз."
+      ],
+      "tips": [
+        "Бірден үлкен кастрюль пісіріңіз — компот тоңазытқышта бірнеше күн жақсы сақталады."
+      ]
+    },
+    "en": {
+      "name": "Dried fruit compote",
+      "steps": [
+        "Rinse the dried fruit and cover with water.",
+        "Bring to a boil and add sugar.",
+        "Simmer over low heat for 15 minutes, then let it cool and steep."
+      ],
+      "tips": [
+        "Make a big pot at once — the compote keeps well in the fridge for several days."
+      ]
+    }
+  },
+  "mors-iz-yagod": {
+    "kk": {
+      "name": "Мұздатылған жидектен жасалған морс",
+      "steps": [
+        "Жидекті суға салып, қайнатыңыз.",
+        "Қант қосып, 5 минут пісіріңіз.",
+        "Суытыңыз, қаласаңыз дәнектерден сүзіп алыңыз."
+      ],
+      "tips": [
+        "Жидекті тікелей кастрюльде ағаш қасықпен езіңіз — дәмі қанығырақ болады."
+      ]
+    },
+    "en": {
+      "name": "Frozen berry morse (fruit drink)",
+      "steps": [
+        "Cover the berries with water and bring to a boil.",
+        "Add sugar and cook for 5 minutes.",
+        "Let it cool, and strain out the pits if you like."
+      ],
+      "tips": [
+        "Mash the berries with a wooden spoon right in the pot — the flavor gets richer."
+      ]
+    }
+  },
+  "borsch-klassicheskii": {
+    "kk": {
+      "name": "Классикалық борщ",
+      "steps": [
+        "Етті суға салып, көбігін алып отырып, 50–60 минут сорпа қайнатыңыз.",
+        "Қызылша мен сәбізді пиязбен және томат пастасымен бөлек қуырыңыз.",
+        "Сорпаға картоп пен қырыққабатты салыңыз, 10 минуттан соң қуырылғанды қосып, тағы 10–15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Борщ екінші күні дәмдірек болады — кемінде бірнеше сағат тұндырыңыз."
+      ]
+    },
+    "en": {
+      "name": "Classic borscht",
+      "steps": [
+        "Cover the meat with water and simmer the broth for 50–60 minutes, skimming off the foam.",
+        "Sauté the beetroot and carrot separately with onion and tomato paste.",
+        "Add potatoes and cabbage to the broth; after 10 minutes add the sautéed vegetables, and cook for another 10–15 minutes."
+      ],
+      "tips": [
+        "Borscht tastes better the next day — let it rest for at least a few hours."
+      ]
+    }
+  },
+  "schi-iz-svezhei-kapusty": {
+    "kk": {
+      "name": "Жаңа қырыққабаттан ши көжесі",
+      "steps": [
+        "Тауықты піскенше қайнатып, алып, бөлшектеңіз.",
+        "Сорпаға картоп салыңыз, 10 минуттан соң қырыққабат, сәбіз бен пиязды қосыңыз.",
+        "15–20 минут пісіріп, тауықты қайтарыңыз, соңында томат пастасын қосыңыз."
+      ],
+      "tips": [
+        "Қырыққабатты картоптан кейін салыңыз — әйтпесе асып кетіп, қытырлығын жоғалтады."
+      ]
+    },
+    "en": {
+      "name": "Fresh cabbage shchi (cabbage soup)",
+      "steps": [
+        "Boil the chicken until done, remove it, and shred it into pieces.",
+        "Add potatoes to the broth, then after 10 minutes add cabbage, carrot, and onion.",
+        "Cook for 15–20 minutes, return the chicken, and add tomato paste at the end."
+      ],
+      "tips": [
+        "Add the cabbage after the potatoes — otherwise it overcooks and loses its crunch."
+      ]
+    }
+  },
+  "lagman-sup": {
+    "kk": {
+      "name": "Лагман (көже)",
+      "steps": [
+        "Қиыманы қазанда пиязбен қызарғанша қуырыңыз.",
+        "Сәбіз, бұрыш, қырыққабатты қосып, 5 минут қуырып, томат пастасы мен сарымсақты салыңыз.",
+        "Суды құйып қайнатыңыз, 15 минут пісіріңіз, кеспені бөлек қайнатып, беру алдында қосыңыз."
+      ],
+      "tips": [
+        "Кеспені сорпаның ішінде алдын ала қайнатпаңыз — ісініп кетіп, көже қоюланып қалады."
+      ]
+    },
+    "en": {
+      "name": "Lagman (soup)",
+      "steps": [
+        "Fry the minced meat in a kazan with onion until golden.",
+        "Add carrot, pepper, and cabbage, fry for 5 minutes, then add tomato paste and garlic.",
+        "Pour in water, bring to a boil, cook for 15 minutes; boil the noodles separately and add them right before serving."
+      ],
+      "tips": [
+        "Don't cook the noodles in advance inside the broth — they'll swell and turn the soup gluey."
+      ]
+    }
+  },
+  "shurpa": {
+    "kk": {
+      "name": "Шурпа",
+      "steps": [
+        "Қой етін суға салып, көбігін алып отырып, 60 минут сорпа қайнатыңыз.",
+        "Ірі туралған картоп, сәбіз, пияз, бұрыш пен қызанақты қосыңыз.",
+        "25–30 минут пісіріп, тұздаңыз, беру алдында көкпен себіңіз."
+      ],
+      "tips": [
+        "Көкөністерді ірі турайды — дәстүрлі шурпа ұсақ турауды көтермейді."
+      ]
+    },
+    "en": {
+      "name": "Shurpa",
+      "steps": [
+        "Cover the lamb with water and simmer the broth for 60 minutes, skimming off the foam.",
+        "Add coarsely chopped potatoes, carrot, onion, pepper, and tomatoes.",
+        "Cook for 25–30 minutes, season with salt, and sprinkle with herbs before serving."
+      ],
+      "tips": [
+        "Cut the vegetables in large pieces — traditional shurpa doesn't take well to fine chopping."
+      ]
+    }
+  },
+  "kurinyi-bulyon-s-lapshoi": {
+    "kk": {
+      "name": "Кеспелі тауық сорпасы",
+      "steps": [
+        "Тауықты суға салып, көбігін алып, 35–40 минут қайнатыңыз, етін алып бөлшектеңіз.",
+        "Сорпаға сәбіз бен пиязды салып, 10 минут пісіріңіз.",
+        "Макарон салып, 8–10 минут пісіріп, етті қайтарыңыз, көкпен себіңіз."
+      ],
+      "tips": [
+        "Суық тигенде көбірек көк пен дәмдеуіштер жиынтығынан бір түйір қара бұрыш қосыңыз."
+      ]
+    },
+    "en": {
+      "name": "Chicken broth with noodles",
+      "steps": [
+        "Cover the chicken with water, simmer for 35–40 minutes skimming the foam, then remove the meat and shred it.",
+        "Add carrot and onion to the broth and cook for 10 minutes.",
+        "Add pasta, cook for 8–10 minutes, return the meat, and sprinkle with herbs."
+      ],
+      "tips": [
+        "If you have a cold, add extra herbs and a pinch of black pepper from the spice set."
+      ]
+    }
+  },
+  "gorohovyi-sup": {
+    "kk": {
+      "name": "Шұжықты бұршақ көжесі",
+      "steps": [
+        "Бұршақты жуып, мүмкіндігінше бірнеше сағатқа езіп қойыңыз, жұмсарғанша 40–50 минут қайнатыңыз.",
+        "Пияз бен сәбізді қуырып, картоппен бірге бұршаққа қосыңыз.",
+        "15 минут пісіріп, туралған шұжықты салып, қайнатыңыз."
+      ],
+      "tips": [
+        "Алдын ала езілген бұршақ тезірек пісіп, нәзігірек пюре береді."
+      ]
+    },
+    "en": {
+      "name": "Pea soup with sausages",
+      "steps": [
+        "Rinse the peas, soak for a couple of hours if possible, and boil until soft for 40–50 minutes.",
+        "Sauté the onion and carrot and add them to the peas along with the potatoes.",
+        "Cook for 15 minutes, add sliced sausages, and bring to a boil."
+      ],
+      "tips": [
+        "Pre-soaked peas cook faster and give a smoother purée."
+      ]
+    }
+  },
+  "sup-s-frikadelkami": {
+    "kk": {
+      "name": "Фрикаделькалы көже",
+      "steps": [
+        "Қиыманы күріш пен аздаған тұзбен араластырып, кішкентай шариктер жасаңыз.",
+        "Қайнап тұрған көкөніс сорпасына (картоп, сәбіз, пияз) фрикаделькаларды салыңыз.",
+        "15–20 минут пісіріп, беру алдында көкпен себіңіз."
+      ],
+      "tips": [
+        "Фрикаделькаларды дымқыл қолмен жасаңыз — қиыма жабыспайды."
+      ]
+    },
+    "en": {
+      "name": "Meatball soup",
+      "steps": [
+        "Mix the minced meat with rice and a little salt, and shape into small balls.",
+        "Drop the meatballs into the boiling vegetable broth (potatoes, carrot, onion).",
+        "Cook for 15–20 minutes and sprinkle with herbs before serving."
+      ],
+      "tips": [
+        "Shape the meatballs with wet hands — the mince won't stick."
+      ]
+    }
+  },
+  "solyanka-ekonom": {
+    "kk": {
+      "name": "Үнемді солянка",
+      "steps": [
+        "Шұжық пен пиязды қуырып, томат пастасы мен тұздалған қиярды қосып, 5 минут бұқтырыңыз.",
+        "Картопты сорпаға қуырылғанды қосыңыз.",
+        "10–15 минут пісіріп, беру алдында бір тілім лимон қосыңыз."
+      ],
+      "tips": [
+        "Тұздалған қиярды тұздығымен бірге азғантай қосыңыз — дәмі күшейеді."
+      ]
+    },
+    "en": {
+      "name": "Budget solyanka",
+      "steps": [
+        "Fry the sausages and onion, add tomato paste and pickled cucumbers, and simmer for 5 minutes.",
+        "Add the sautéed mixture to the broth with potatoes.",
+        "Cook for 10–15 minutes and add a lemon slice before serving."
+      ],
+      "tips": [
+        "Add the pickled cucumbers with a little of their brine — it boosts the flavor."
+      ]
+    }
+  },
+  "harcho-stil": {
+    "kk": {
+      "name": "Харчо көжесі",
+      "steps": [
+        "Етті жұмсарғанша 50 минут қайнатып, алып, бөлшектеп турайды.",
+        "Сорпаға күріш, томат пастасы және сарымсақпен қуырылған пиязды салыңыз.",
+        "15 минут пісіріп, етті қайтарыңыз, дәмдеуіштер мен көк қосыңыз."
+      ],
+      "tips": [
+        "Харчо беру алдында неғұрлым ұзақ тұрса, дәмі соғұрлым қанық болады."
+      ]
+    },
+    "en": {
+      "name": "Kharcho soup",
+      "steps": [
+        "Boil the meat until tender for 50 minutes, remove it, and cut into pieces.",
+        "Add rice, tomato paste, and the onion sautéed with garlic to the broth.",
+        "Cook for 15 minutes, return the meat, and add spices and herbs."
+      ],
+      "tips": [
+        "The longer kharcho rests before serving, the richer its flavor."
+      ]
+    }
+  },
+  "rassolnik": {
+    "kk": {
+      "name": "Рассольник",
+      "steps": [
+        "Арпа жармасын бөлек жартылай піскенше қайнатыңыз.",
+        "Етті сорпада 40 минут қайнатып, картоп, сәбіз, пияз бен арпа жармасын қосыңыз.",
+        "15 минуттан соң тұздалған қиярды қосып, тағы 10 минут пісіріңіз."
+      ],
+      "tips": [
+        "Арпа жармасын міндетті түрде бөлек қайнатыңыз — әйтпесе сорпа лайланып, желімденіп қалады."
+      ]
+    },
+    "en": {
+      "name": "Rassolnik (pickle soup)",
+      "steps": [
+        "Boil the pearl barley separately until half-cooked.",
+        "Boil the meat in the broth for 40 minutes, then add potatoes, carrot, onion, and the barley.",
+        "After 15 minutes add the pickled cucumbers and cook for another 10 minutes."
+      ],
+      "tips": [
+        "Always boil the barley separately — otherwise the broth turns cloudy and sticky."
+      ]
+    }
+  },
+  "sup-pyure-tykvennyi": {
+    "kk": {
+      "name": "Асқабақ пюре-көжесі",
+      "steps": [
+        "Асқабақ, картоп пен пиязды жұмсарғанша 20 минут қайнатыңыз.",
+        "Кастрюльдің өзінде блендермен біркелкі болғанша ұсақтаңыз.",
+        "Май қосыңыз, қажет болса сорпамен қалаған қоюлыққа дейін сұйылтыңыз."
+      ],
+      "tips": [
+        "Блендер болмаса, көкөністерді езгішпен езуге болады — көже қоюрақ шығады."
+      ]
+    },
+    "en": {
+      "name": "Pumpkin purée soup",
+      "steps": [
+        "Boil the pumpkin, potatoes, and onion until soft for 20 minutes.",
+        "Blend right in the pot until smooth.",
+        "Add butter, and thin with broth to the desired consistency if needed."
+      ],
+      "tips": [
+        "Without a blender, you can mash the vegetables with a masher — the soup will be thicker."
+      ]
+    }
+  },
+  "sup-pyure-brokkoli": {
+    "kk": {
+      "name": "Брокколи пюре-көжесі",
+      "steps": [
+        "Брокколи мен картопты жұмсарғанша 10–12 минут қайнатыңыз.",
+        "Сорпаның бір бөлігімен блендермен ұсақтаңыз.",
+        "Қаймақ қосып, қайнатпай жылытыңыз."
+      ],
+      "tips": [
+        "Мұздатылған брокколиді алдын ала ерітудің қажеті жоқ — тікелей қайнаған суға салыңыз."
+      ]
+    },
+    "en": {
+      "name": "Broccoli purée soup",
+      "steps": [
+        "Boil the broccoli and potatoes for 10–12 minutes until soft.",
+        "Blend with some of the broth.",
+        "Stir in sour cream and warm through without boiling."
+      ],
+      "tips": [
+        "No need to thaw frozen broccoli first — drop it straight into the boiling water."
+      ]
+    }
+  },
+  "gribnoi-sup": {
+    "kk": {
+      "name": "Саңырауқұлақ көжесі",
+      "steps": [
+        "Саңырауқұлақты пияз бен сәбізбен 7–8 минут қуырыңыз.",
+        "Картопы бар кастрюльге қосып, су құйыңыз.",
+        "15–20 минут пісіріп, қаймақпен беріңіз."
+      ],
+      "tips": [
+        "Саңырауқұлақты қуырудан бұрын суда ұзақ жумаңыз — артық ылғал сіңіріп, қызармай қалады."
+      ]
+    },
+    "en": {
+      "name": "Mushroom soup",
+      "steps": [
+        "Fry the mushrooms with onion and carrot for 7–8 minutes.",
+        "Add to the pot with potatoes and cover with water.",
+        "Cook for 15–20 minutes and serve with sour cream."
+      ],
+      "tips": [
+        "Don't soak mushrooms in water for long before frying — they'll absorb extra moisture and won't brown."
+      ]
+    }
+  },
+  "chechevichnyi-sup": {
+    "kk": {
+      "name": "Жасымық көжесі",
+      "steps": [
+        "Пияз, сәбіз бен сарымсақты қуырып, томат пастасын қосыңыз.",
+        "Жасымық пен картопты салып, су құйыңыз.",
+        "Жасымық жұмсарғанша 25–30 минут пісіріңіз."
+      ],
+      "tips": [
+        "Жасымықты алдын ала езудің қажеті жоқ — көже тез әрі үнемді пісіп шығады."
+      ]
+    },
+    "en": {
+      "name": "Lentil soup",
+      "steps": [
+        "Sauté the onion, carrot, and garlic, and add tomato paste.",
+        "Add the lentils and potatoes, and cover with water.",
+        "Cook for 25–30 minutes until the lentils are soft."
+      ],
+      "tips": [
+        "Lentils don't need pre-soaking — the soup cooks quickly and cheaply."
+      ]
+    }
+  },
+  "svekolnik-holodnyi": {
+    "kk": {
+      "name": "Суық қызылша көжесі (свекольник)",
+      "steps": [
+        "Қызылшаны жұмсарғанша қайнатыңыз немесе пісіріңіз, суытып, текшелеп турайды.",
+        "Жұмыртқаны қайнатыңыз, қиярды текшелеп турайды.",
+        "Барлығын кефирмен араластырып, тұздап, көкпен себіп, суық күйінде беріңіз."
+      ],
+      "tips": [
+        "Қызылшаны кешке алдын ала қайнатып қоюға болады — жазда көже 5 минутта жиналады."
+      ]
+    },
+    "en": {
+      "name": "Cold beetroot soup (svekolnik)",
+      "steps": [
+        "Boil or bake the beetroot until soft, let it cool, and dice it.",
+        "Boil the egg and dice the cucumbers.",
+        "Mix everything with kefir, season with salt, sprinkle with herbs, and serve chilled."
+      ],
+      "tips": [
+        "You can boil the beetroot the evening before — in summer the soup comes together in 5 minutes."
+      ]
+    }
+  },
+  "okroshka-na-kefire": {
+    "kk": {
+      "name": "Кефирлі окрошка",
+      "steps": [
+        "Картоп пен жұмыртқаны қайнатып, суытып, текшелеп турайды.",
+        "Қияр мен шұжықты да дәл солай ұсақ турайды.",
+        "Барлығын араластырып, кефир құйып, көкпен себіңіз."
+      ],
+      "tips": [
+        "Кефирді суық сумен тең мөлшерде сұйылтуға болады — окрошка жеңілірек болады."
+      ]
+    },
+    "en": {
+      "name": "Kefir okroshka",
+      "steps": [
+        "Boil the potatoes and egg, cool, and dice them.",
+        "Dice the cucumbers and sausages the same way.",
+        "Mix everything together, pour in kefir, and sprinkle with herbs."
+      ],
+      "tips": [
+        "You can dilute the kefir with cold water in equal parts — the okroshka will be lighter."
+      ]
+    }
+  },
+  "uha-iz-rechnoi-ryby": {
+    "kk": {
+      "name": "Өзен балығынан ұйқа (балық көжесі)",
+      "steps": [
+        "Балықты тазалап, суға салыңыз, көбігін алып 20 минут сорпа қайнатыңыз, сосын сүйектерін алыңыз.",
+        "Сорпаға картоп, сәбіз бен пиязды салыңыз.",
+        "15–20 минут пісіріп, балық кесектерін қайтарыңыз, көкпен себіңіз."
+      ],
+      "tips": [
+        "Балық сорпасын 20 минуттан артық қайнатпаңыз — ащылануы мүмкін."
+      ]
+    },
+    "en": {
+      "name": "River fish ukha (fish soup)",
+      "steps": [
+        "Clean the fish, cover with water, simmer the broth for 20 minutes skimming the foam, then remove the bones.",
+        "Add potatoes, carrot, and onion to the broth.",
+        "Cook for 15–20 minutes, return the fish pieces, and sprinkle with herbs."
+      ],
+      "tips": [
+        "Don't simmer fish broth for longer than 20 minutes — it can start to taste bitter."
+      ]
+    }
+  },
+  "uha-iz-mintaya": {
+    "kk": {
+      "name": "Минтайдан ұйқа",
+      "steps": [
+        "Минтайды ерітіп, ірі кесектерге турайды.",
+        "Картоп, сәбіз бен пиязды 15 минут қайнатыңыз.",
+        "Балықты қосып, піскенше тағы 8–10 минут пісіріңіз."
+      ],
+      "tips": [
+        "Минтай тез пісетін балық — артық пісірмеңіз, әйтпесе филесі ыдырап кетеді."
+      ]
+    },
+    "en": {
+      "name": "Pollock ukha (fish soup)",
+      "steps": [
+        "Thaw the pollock and cut it into large chunks.",
+        "Boil the potatoes, carrot, and onion for 15 minutes.",
+        "Add the fish and cook for another 8–10 minutes until done."
+      ],
+      "tips": [
+        "Pollock cooks quickly — don't overcook it or the fillet will fall apart."
+      ]
+    }
+  },
+  "sup-fasolevyi": {
+    "kk": {
+      "name": "Лобиялы көже",
+      "steps": [
+        "Пияз бен сәбізді қуырып, томат пастасын қосыңыз.",
+        "Картопы бар кастрюльге қуырылғанды және сұйықтығымен бірге лобияны қосыңыз.",
+        "Картоп піскенше 15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Консервіленген лобия бір сағат уақыт үнемдейді — банкідегі сұйықтықты да пайдаланыңыз, дәмі мол."
+      ]
+    },
+    "en": {
+      "name": "Bean soup",
+      "steps": [
+        "Sauté the onion and carrot, and add tomato paste.",
+        "Add the sautéed mix and the canned beans with their liquid to the pot with potatoes.",
+        "Cook for 15 minutes until the potatoes are done."
+      ],
+      "tips": [
+        "Canned beans save an hour of cooking — use the liquid from the can too, it's full of flavor."
+      ]
+    }
+  },
+  "sorpa": {
+    "kk": {
+      "name": "Сорпа",
+      "steps": [
+        "Етті суық суға салып, қайнатыңыз, көбігін алып, баяу отта 1,5 сағат пісіріңіз.",
+        "Картоп, пияз бен сәбізді қосып, 20–25 минут пісіріңіз.",
+        "Сорпаны етімен бірге көкпен себіп беріңіз."
+      ],
+      "tips": [
+        "Сорпа көбіне бешбармақтың алдында беріледі — сорпаны бірден екі тағамға жетерлік қайнатыңыз."
+      ]
+    },
+    "en": {
+      "name": "Sorpa (meat broth)",
+      "steps": [
+        "Cover the meat with cold water, bring to a boil, skim the foam, and simmer over low heat for 1.5 hours.",
+        "Add potatoes, onion, and carrot, and cook for 20–25 minutes.",
+        "Serve the broth with the meat, sprinkled with herbs."
+      ],
+      "tips": [
+        "Sorpa is often served before beshbarmak — cook enough broth for both dishes at once."
+      ]
+    }
+  },
+  "sup-ovoschnoi-legkii": {
+    "kk": {
+      "name": "Жеңіл көкөніс көжесі",
+      "steps": [
+        "Барлық көкөністерді орташа текшелеп турайды.",
+        "Пияз бен сәбізді сәл қуырып, қалған көкөністер мен суды қосыңыз.",
+        "Жұмсарғанша 20 минут пісіріңіз."
+      ],
+      "tips": [
+        "Бұл көже келесі сауда алдында қалған көкөністерді пайдаланудың жақсы тәсілі."
+      ]
+    },
+    "en": {
+      "name": "Light vegetable soup",
+      "steps": [
+        "Cut all the vegetables into medium cubes.",
+        "Lightly sauté the onion and carrot, then add the rest of the vegetables and water.",
+        "Cook for 20 minutes until soft."
+      ],
+      "tips": [
+        "This soup is a good way to use up leftover vegetables before your next shopping trip."
+      ]
+    }
+  },
+  "sup-kartofelnyi-s-kuritsei": {
+    "kk": {
+      "name": "Тауықты картоп көжесі",
+      "steps": [
+        "Филені текшелеп турап, суы бар кастрюльге салып қайнатыңыз.",
+        "Картоп, сәбіз бен пиязды қосыңыз.",
+        "20 минут пісіріп, көкпен себіңіз."
+      ],
+      "tips": [
+        "Тауық филесін оңай асырып жіберуге болады — оны қайнап тұрған суға салыңыз."
+      ]
+    },
+    "en": {
+      "name": "Potato soup with chicken",
+      "steps": [
+        "Dice the fillet, put it in a pot of water, and bring to a boil.",
+        "Add potatoes, carrot, and onion.",
+        "Cook for 20 minutes and sprinkle with herbs."
+      ],
+      "tips": [
+        "Chicken fillet is easy to overcook — add it to water that's already boiling."
+      ]
+    }
+  },
+  "molochnyi-sup-s-vermishelyu": {
+    "kk": {
+      "name": "Қиярша сүтті көже",
+      "steps": [
+        "Сүтті аздаған сумен сұйылтып, қайнатыңыз.",
+        "Қиярша салып, баяу отта 8–10 минут пісіріңіз.",
+        "Беру алдында қант пен май қосыңыз."
+      ],
+      "tips": [
+        "Сүт төгіліп кетпеуі үшін плитадан ұзап кетпей, орташа отты ұстаңыз."
+      ]
+    },
+    "en": {
+      "name": "Milk soup with vermicelli",
+      "steps": [
+        "Dilute the milk with a little water and bring to a boil.",
+        "Add the vermicelli and cook over low heat for 8–10 minutes.",
+        "Add sugar and butter before serving."
+      ],
+      "tips": [
+        "To keep the milk from boiling over, stay near the stove and keep the heat medium."
+      ]
+    }
+  },
+  "sup-pyure-kartofelnyi-s-zelenyu": {
+    "kk": {
+      "name": "Көкті картоп пюре-көжесі",
+      "steps": [
+        "Картоп пен пиязды жұмсарғанша қайнатыңыз.",
+        "Сорпаның бір бөлігімен блендермен біркелкі болғанша ұсақтаңыз.",
+        "Қаймақ пен май қосып, көкпен себіңіз."
+      ],
+      "tips": [
+        "Мәзірдегі ең арзан көже — апта соңында бюджет аяқталып қалғанда жақсы көмектеседі."
+      ]
+    },
+    "en": {
+      "name": "Potato purée soup with herbs",
+      "steps": [
+        "Boil the potatoes and onion until soft.",
+        "Blend with some of the broth until smooth.",
+        "Add sour cream and butter, and sprinkle with herbs."
+      ],
+      "tips": [
+        "The cheapest soup on the menu — a lifesaver at the end of the week when the budget is running low."
+      ]
+    }
+  },
+  "sup-nutovyi-s-ovoschami": {
+    "kk": {
+      "name": "Көкөністі нұт көжесі",
+      "steps": [
+        "Нұтты алдын ала бірнеше сағатқа (немесе түнге) езіп қойып, жұмсарғанша 40 минут қайнатыңыз.",
+        "Қуырылған пияз, сәбіз, сарымсақ пен томат пастасын қосыңыз.",
+        "Картопты салып, тағы 15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Нұт алдын ала езілмесе, кемінде бір сағат қайнатыңыз — әйтпесе қатты болып қалады."
+      ]
+    },
+    "en": {
+      "name": "Chickpea soup with vegetables",
+      "steps": [
+        "Soak the chickpeas in advance for a few hours (or overnight), then boil until soft for 40 minutes.",
+        "Add the sautéed onion, carrot, garlic, and tomato paste.",
+        "Add the potatoes and cook for another 15 minutes."
+      ],
+      "tips": [
+        "If the chickpeas weren't pre-soaked, boil them for at least an hour — otherwise they'll stay tough."
+      ]
+    }
+  },
+  "kuritsa-tushenaya-v-smetane": {
+    "kk": {
+      "name": "Қаймақта бұқтырылған тауық",
+      "steps": [
+        "Тауықты пиязбен алтын түске дейін қуырыңыз.",
+        "Қаймақ пен аздаған су қосып, араластырыңыз.",
+        "Қақпақпен жауып, баяу отта 20 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Тұздық тым сұйық болса, соңында қақпағын алып, артық ылғалын буландырыңыз."
+      ]
+    },
+    "en": {
+      "name": "Chicken stewed in sour cream",
+      "steps": [
+        "Fry the chicken with onion until golden.",
+        "Add sour cream and a little water, and stir.",
+        "Simmer covered over low heat for 20 minutes."
+      ],
+      "tips": [
+        "If the sauce is too thin, remove the lid at the end and let the extra liquid evaporate."
+      ]
+    }
+  },
+  "kurinye-kotlety": {
+    "kk": {
+      "name": "Тауық котлеттері",
+      "steps": [
+        "Нанды суға езіп, сығыңыз, қиыма, пияз бен жұмыртқамен араластырыңыз.",
+        "Котлет жасап, панировка ұнтағына аунатыңыз.",
+        "Піскенше әр жағынан 4–5 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Қалыптаудан бұрын қиыманы тостақанда соғыңыз — котлеттер пішінін жақсырақ сақтайды."
+      ]
+    },
+    "en": {
+      "name": "Chicken cutlets",
+      "steps": [
+        "Soak the bread in water, squeeze it out, and mix with the minced meat, onion, and egg.",
+        "Shape into cutlets and coat in breadcrumbs.",
+        "Fry for 4–5 minutes on each side until done."
+      ],
+      "tips": [
+        "Beat the mince against the bowl before shaping — the cutlets will hold together better."
+      ]
+    }
+  },
+  "pechen-kurinaya-tushenaya": {
+    "kk": {
+      "name": "Пиязды тауық бауыры",
+      "steps": [
+        "Пиязды мөлдір болғанша қуырып, бауырды қосып, 5 минут қуырыңыз.",
+        "Ұн себіп, араластырыңыз, қаймақ пен аздаған су қосыңыз.",
+        "Қақпақпен жауып, 7–8 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Бауырды 10 минуттан артық пісірмеңіз — қатты әрі құрғақ болып қалады."
+      ]
+    },
+    "en": {
+      "name": "Chicken liver stewed with onion",
+      "steps": [
+        "Fry the onion until translucent, add the liver, and fry for 5 minutes.",
+        "Stir in flour, then add sour cream and a little water.",
+        "Simmer covered for 7–8 minutes."
+      ],
+      "tips": [
+        "Don't cook liver for more than 10 minutes — it becomes tough and dry."
+      ]
+    }
+  },
+  "kuritsa-zapechennaya-s-ovoschami": {
+    "kk": {
+      "name": "Көкөністермен пісірілген тауық",
+      "steps": [
+        "Көкөністерді ірі кесектерге турап, тауықты тұзбен сылаңыз.",
+        "Барлығын табаққа салып, маймен құйыңыз.",
+        "200°C жылуда алтын қабыршақ пайда болғанша 40–45 минут пісіріңіз."
+      ],
+      "tips": [
+        "Картопты ұсақтау турайды — сонда тауықпен бірге дәл уақытында пісіп шығады."
+      ]
+    },
+    "en": {
+      "name": "Chicken baked with vegetables",
+      "steps": [
+        "Cut the vegetables into large pieces and rub the chicken with salt.",
+        "Arrange everything on a baking tray and drizzle with oil.",
+        "Bake at 200°C for 40–45 minutes until golden."
+      ],
+      "tips": [
+        "Cut the potatoes small enough so they finish baking in the same time as the chicken."
+      ]
+    }
+  },
+  "plov-s-kuritsei": {
+    "kk": {
+      "name": "Тауықты палау",
+      "steps": [
+        "Тауықты қазанда алтын қабыршақ түскенше қуырып, пияз бен сәбізді қосып, 5–7 минут қуырыңыз.",
+        "Су құйып, қайнатыңыз, тұздап, 15 минут бұқтырыңыз.",
+        "Жуылған күрішті үстіне төсеп, тегістеңіз, су деңгейін күріш деңгейіне дейін толтырыңыз, қақпақпен жауып, араластырмай баяу отта 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Күрішті салғаннан кейін беруге дейін араластырмаңыз — сонда зирвак күріштен бұрын араласып кетпейді."
+      ]
+    },
+    "en": {
+      "name": "Chicken plov",
+      "steps": [
+        "Fry the chicken in a kazan until golden, add onion and carrot, and fry for 5–7 minutes.",
+        "Add water, bring to a boil, season with salt, and simmer for 15 minutes.",
+        "Spread the rinsed rice on top, level it, top up water to the level of the rice, cover, and cook over low heat for 20–25 minutes without stirring."
+      ],
+      "tips": [
+        "Don't stir the rice after adding it until serving — that way the zirvak doesn't mix into the rice too early."
+      ]
+    }
+  },
+  "kurinoe-file-gril": {
+    "kk": {
+      "name": "Грильде пісірілген тауық филесі",
+      "steps": [
+        "Филені май, сарымсақ пен тұзда 10 минут маринадтаңыз.",
+        "Аэрогрильге немесе табаға салыңыз.",
+        "Бір рет аударып, піскенше 8–10 минут пісіріңіз."
+      ],
+      "tips": [
+        "Пісірер алдында филені 1,5 см-ден қалың турамаңыз — әйтпесе ортасы шикі қалады."
+      ]
+    },
+    "en": {
+      "name": "Grilled chicken fillet",
+      "steps": [
+        "Marinate the fillet in oil, garlic, and salt for 10 minutes.",
+        "Place it in the air fryer or a frying pan.",
+        "Cook for 8–10 minutes, flipping once, until done."
+      ],
+      "tips": [
+        "Don't cut the fillet thicker than 1.5 cm before cooking — otherwise the middle stays raw."
+      ]
+    }
+  },
+  "kuritsa-v-kislo-sladkom-souse": {
+    "kk": {
+      "name": "Қышқыл-тәтті тұздықтағы тауық",
+      "steps": [
+        "Филені текшелеп турап, қызарғанша қуырыңыз.",
+        "Бұрышты қосып, 3 минут қуырыңыз.",
+        "Томат пастасы, қант, сірке суы мен соя соусын араластырып, табаға құйыңыз, 5 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Тұздық отта сәл қоюлануы керек — сонда ол тауықты әдемі қаптайды."
+      ]
+    },
+    "en": {
+      "name": "Chicken in sweet and sour sauce",
+      "steps": [
+        "Dice the fillet and fry until golden.",
+        "Add the pepper and fry for 3 minutes.",
+        "Mix tomato paste, sugar, vinegar, and soy sauce, pour into the pan, and simmer for 5 minutes."
+      ],
+      "tips": [
+        "The sauce should thicken slightly on the heat — that way it coats the chicken nicely."
+      ]
+    }
+  },
+  "kurinye-naggetsy-domashnie": {
+    "kk": {
+      "name": "Үйде жасалған тауық наггеттері",
+      "steps": [
+        "Филені кішкентай бөліктерге турайды.",
+        "Ұнға, сосын жұмыртқаға, сосын панировка ұнтағына аунатыңыз.",
+        "Алтын қабыршақ түскенше әр жағынан 2–3 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Артық майсыз қытырлақ қабыршақ үшін наггеттерді духовкада 200°C жылуда 15 минут пісіріңіз."
+      ]
+    },
+    "en": {
+      "name": "Homemade chicken nuggets",
+      "steps": [
+        "Cut the fillet into small pieces.",
+        "Coat in flour, then egg, then breadcrumbs.",
+        "Fry until golden, 2–3 minutes on each side."
+      ],
+      "tips": [
+        "For a crispy crust without extra oil, bake the nuggets in the oven at 200°C for 15 minutes."
+      ]
+    }
+  },
+  "zharkoe-iz-kuritsy-s-kartofelem": {
+    "kk": {
+      "name": "Картопты тауық жаркосы",
+      "steps": [
+        "Тауықты қызарғанша қуырып, пияз бен сәбізді қосыңыз.",
+        "Картопты қосып, барлығын бірге 5 минут қуырыңыз.",
+        "Аздаған су құйып, қақпақпен жауып, 25–30 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Жарко үшін картопты бірдей кесектерге турайды — сонда бірдей пісіп шығады."
+      ]
+    },
+    "en": {
+      "name": "Chicken and potato jarkoe (braise)",
+      "steps": [
+        "Fry the chicken until browned, then add onion and carrot.",
+        "Add the potatoes and fry everything together for 5 minutes.",
+        "Add a little water and simmer covered for 25–30 minutes."
+      ],
+      "tips": [
+        "Cut the potatoes into equal pieces for the braise — they'll cook evenly that way."
+      ]
+    }
+  },
+  "befstroganov": {
+    "kk": {
+      "name": "Бефстроганов",
+      "steps": [
+        "Етті жіңішке жолақтарға турап, күшті отта қызарғанша қуырыңыз.",
+        "Пияз қосып, 3 минут қуырыңыз, ұн себіңіз.",
+        "Қаймақты аздаған сумен құйып, 10–12 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Етті талшығына көлденең турайды — сонда қуырғаннан кейін жұмсақ болады."
+      ]
+    },
+    "en": {
+      "name": "Beef Stroganoff",
+      "steps": [
+        "Cut the meat into thin strips and fry over high heat until browned.",
+        "Add onion, fry for 3 minutes, then stir in flour.",
+        "Pour in sour cream mixed with a little water, and simmer for 10–12 minutes."
+      ],
+      "tips": [
+        "Cut the meat against the grain — it will stay tender after frying."
+      ]
+    }
+  },
+  "gulyash-govyazhii": {
+    "kk": {
+      "name": "Сиыр етінен гуляш",
+      "steps": [
+        "Етті кесектеп қызарғанша қуырып, пияз бен сәбізді қосыңыз.",
+        "Ұн себіп, томат пастасын қосып, араластырыңыз.",
+        "Су құйып, ет жұмсарғанша баяу отта 40–45 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Гуляшты күшті емес, ең баяу отта ұзағырақ бұқтырсаңыз, нәзігірек болады."
+      ]
+    },
+    "en": {
+      "name": "Beef goulash",
+      "steps": [
+        "Fry the meat in pieces until browned, then add onion and carrot.",
+        "Stir in flour, add tomato paste, and mix.",
+        "Add water and simmer over low heat for 40–45 minutes until the meat is tender."
+      ],
+      "tips": [
+        "Goulash turns out more tender if simmered longer on the lowest heat rather than high."
+      ]
+    }
+  },
+  "govyadina-tushenaya-s-ovoschami": {
+    "kk": {
+      "name": "Көкөністермен бұқтырылған сиыр еті",
+      "steps": [
+        "Етті қызарғанша қуырып, пияз бен сәбізді қосыңыз.",
+        "Картоп пен томат пастасын қосып, су құйыңыз.",
+        "Картоп піскенше қақпақпен жауып 35–40 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Бұл тағам қорға дайындауға өте қолайлы — екінші күні дәмі тіпті жақсарады."
+      ]
+    },
+    "en": {
+      "name": "Beef stewed with vegetables",
+      "steps": [
+        "Fry the meat until browned, then add onion and carrot.",
+        "Add potatoes and tomato paste, and cover with water.",
+        "Simmer covered for 35–40 minutes until the potatoes are done."
+      ],
+      "tips": [
+        "This dish is great for cooking ahead — it tastes even better the next day."
+      ]
+    }
+  },
+  "plov-s-govyadinoi": {
+    "kk": {
+      "name": "Сиыр етінен палау",
+      "steps": [
+        "Етті қазанда қызарғанша қуырып, пияз бен сәбізді қосып, 7–8 минут қуырыңыз.",
+        "Су құйып, тұздап, ет жұмсарғанша зирвакты 30 минут бұқтырыңыз.",
+        "Жуылған күрішті төсеп, тегістеңіз, су деңгейін күріш деңгейіне жеткізіп, қақпақпен жауып, араластырмай 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Үгілмелі палау үшін күрішті пісірер алдында су мөлдір болғанша жуыңыз — артық крахмал кетеді."
+      ]
+    },
+    "en": {
+      "name": "Beef plov",
+      "steps": [
+        "Fry the meat in a kazan until browned, add onion and carrot, and fry for 7–8 minutes.",
+        "Add water, season with salt, and simmer the zirvak for 30 minutes until the meat is tender.",
+        "Add the rinsed rice, level it, top up the water to the rice level, and cook covered for 20–25 minutes without stirring."
+      ],
+      "tips": [
+        "For fluffy plov, rinse the rice until the water runs clear before cooking — this removes excess starch."
+      ]
+    }
+  },
+  "beshbarmak": {
+    "kk": {
+      "name": "Бешбармақ",
+      "steps": [
+        "Етті жұмсарғанша 1,5–2 сағат қайнатыңыз, сорпасын сүзіңіз.",
+        "Ұн, жұмыртқа мен судан қою қамыр илеп, жұқа жайып, ірі ромб пішіндес турайды, сорпада қайнатыңыз.",
+        "Пиязды жарты шеңберлеп турап, ыстық сорпамен құйыңыз. Қамыр, ет пен пиязды бірге, сорпаны бөлек беріңіз."
+      ],
+      "tips": [
+        "Қамырды өте жұқа жайыңыз — бұл тағамда ол дерлік мөлдір болуы керек."
+      ]
+    },
+    "en": {
+      "name": "Beshbarmak",
+      "steps": [
+        "Boil the meat until tender for 1.5–2 hours, then strain the broth.",
+        "Knead a stiff dough from flour, egg, and water, roll it out thin, cut into large diamonds, and boil in the broth.",
+        "Slice the onion into half-rings and pour hot broth over it. Serve the dough, meat, and onion together, with the broth on the side."
+      ],
+      "tips": [
+        "Roll the dough very thin — in this dish it should be almost translucent."
+      ]
+    }
+  },
+  "kuyrdak": {
+    "kk": {
+      "name": "Құйрдақ",
+      "steps": [
+        "Етті кесектеп турап, қазанда қызыл қоңыр қабыршақ түскенше қуырыңыз.",
+        "Ірі текшеленген картопты қосып, етпен бірге 10 минут қуырыңыз.",
+        "Пияз қосып, тұздап, қақпақпен жауып 15–20 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Құйрдақты жиі араластырмаңыз — ет пен картоптың барлық жағы қызаруына мүмкіндік беріңіз."
+      ]
+    },
+    "en": {
+      "name": "Kuyrdak",
+      "steps": [
+        "Cut the meat into pieces and fry in a kazan until golden-brown.",
+        "Add large-cubed potatoes and fry together with the meat for 10 minutes.",
+        "Add onion, season with salt, and simmer covered for 15–20 minutes."
+      ],
+      "tips": [
+        "Don't stir kuyrdak too often — let the meat and potatoes brown on all sides."
+      ]
+    }
+  },
+  "manty-s-govyadinoi-i-tykvoi": {
+    "kk": {
+      "name": "Сиыр еті мен асқабақты манты",
+      "steps": [
+        "Ұн, жұмыртқа, су мен тұздан қамыр илеп, 20 минут тыныштандырыңыз.",
+        "Асқабақ пен пиязды ұсақтап турап, қиымамен араластырып, дәмдеңіз.",
+        "Қамырды жайып, ішін салып, манты жасап, буда 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Асқабақ шырынын береді — пісіруден бұрын ішінің дымқыл көрінуінен алаңдамаңыз."
+      ]
+    },
+    "en": {
+      "name": "Manty with beef and pumpkin",
+      "steps": [
+        "Knead a dough from flour, egg, water, and salt, and let it rest for 20 minutes.",
+        "Finely chop the pumpkin and onion, mix with the minced meat, and season.",
+        "Roll out the dough, add the filling, shape the manty, and steam for 35–40 minutes."
+      ],
+      "tips": [
+        "The pumpkin adds juiciness — don't worry if the filling looks wet before cooking."
+      ]
+    }
+  },
+  "myasnye-kotlety": {
+    "kk": {
+      "name": "Еттен жасалған котлеттер",
+      "steps": [
+        "Нанды езіп, сығып, қиыма, пияз бен жұмыртқамен араластырыңыз.",
+        "Котлет жасап, панировка ұнтағына аунатыңыз.",
+        "Орташа отта әр жағынан 4–5 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Бірден екі еселік порция дайындаңыз — шикі котлеттер мұздатқышта жақсы сақталады."
+      ]
+    },
+    "en": {
+      "name": "Meat cutlets",
+      "steps": [
+        "Soak the bread, squeeze it out, and mix with the minced meat, onion, and egg.",
+        "Shape into cutlets and coat in breadcrumbs.",
+        "Fry over medium heat for 4–5 minutes on each side."
+      ],
+      "tips": [
+        "Make a double batch at once — raw cutlets keep well in the freezer."
+      ]
+    }
+  },
+  "tefteli-v-tomatnom-souse": {
+    "kk": {
+      "name": "Томат тұздығындағы тефтели",
+      "steps": [
+        "Қиыманы қайнатылған күріш пен пиязбен араластырып, шариктер жасаңыз.",
+        "Тефтелилерді барлық жағынан қызарғанша қуырыңыз.",
+        "Томат пастасы, қаймақ пен судан жасалған тұздықпен құйып, 15 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Тефтели үшін күрішті сәл шала пісіріңіз — ол бұқтыру кезінде толық жетіледі."
+      ]
+    },
+    "en": {
+      "name": "Meatballs in tomato sauce",
+      "steps": [
+        "Mix the mince with boiled rice and onion, and shape into balls.",
+        "Fry the meatballs on all sides until browned.",
+        "Pour over a sauce of tomato paste, sour cream, and water, and simmer for 15 minutes."
+      ],
+      "tips": [
+        "Slightly undercook the rice for the meatballs — it will finish cooking while simmering."
+      ]
+    }
+  },
+  "golubtsy": {
+    "kk": {
+      "name": "Қырыққабатқа оралған қиыма (голубцы)",
+      "steps": [
+        "Қырыққабат жапырақтарын бөлек алып, жұмсарғанша қайнаған суда 2–3 минут бланштаңыз.",
+        "Қиыманы жартылай пісірілген күріш пен пиязбен араластырып, жапыраққа ораңыз.",
+        "Кастрюльге салып, томат пастасы, қаймақ пен судан тұздықпен құйып, 40 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Қырыққабаттың қатты сабағын кесіп алуға болады — сонда жапырақтары тұтас оңай ажырайды."
+      ]
+    },
+    "en": {
+      "name": "Cabbage rolls (golubtsy)",
+      "steps": [
+        "Separate the cabbage leaves and blanch in boiling water for 2–3 minutes until soft.",
+        "Mix the mince with half-cooked rice and onion, and wrap it in the leaves.",
+        "Place in a pot, pour over a sauce of tomato paste, sour cream, and water, and simmer for 40 minutes."
+      ],
+      "tips": [
+        "You can trim the thick core — the leaves come off whole more easily that way."
+      ]
+    }
+  },
+  "perets-farshirovannyi": {
+    "kk": {
+      "name": "Фаршталған бұрыш",
+      "steps": [
+        "Бұрыштың дәнін алып тастаңыз, қиыманы күріш, пияз бен сәбізбен араластырыңыз.",
+        "Бұрыштарды ішін толтырып, кастрюльге салыңыз.",
+        "Томат пастасы, қаймақ пен судан тұздықпен құйып, 35–40 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Бірдей мөлшердегі бұрыштарды таңдаңыз — сонда барлығы бір мезгілде пісіп шығады."
+      ]
+    },
+    "en": {
+      "name": "Stuffed bell peppers",
+      "steps": [
+        "Remove the seeds from the peppers, and mix the mince with rice, onion, and carrot.",
+        "Stuff the peppers and place them in a pot.",
+        "Pour over a sauce of tomato paste, sour cream, and water, and simmer for 35–40 minutes."
+      ],
+      "tips": [
+        "Choose peppers of the same size — they'll all cook in the same amount of time."
+      ]
+    }
+  },
+  "manty-s-myasom": {
+    "kk": {
+      "name": "Еттен манты",
+      "steps": [
+        "Ұн, жұмыртқа, су мен тұздан қамыр илеп, 20 минутқа қойыңыз.",
+        "Қиыманы ұсақ туралған пиязбен араластырып, дәмдеңіз.",
+        "Манты жасап, буда 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Бірден екі еселік порция жасап, жартысын мұздатыңыз — манты шикі күйінде мұздатқышта жақсы сақталады."
+      ]
+    },
+    "en": {
+      "name": "Manty with meat",
+      "steps": [
+        "Knead a dough from flour, egg, water, and salt, and let it rest for 20 minutes.",
+        "Mix the mince with finely chopped onion and season.",
+        "Shape the manty and steam for 35–40 minutes."
+      ],
+      "tips": [
+        "Make a double batch and freeze half — manty keep well raw in the freezer."
+      ]
+    }
+  },
+  "pelmeni-domashnie": {
+    "kk": {
+      "name": "Үйде жасалған пельмень",
+      "steps": [
+        "Ұн, жұмыртқа, су мен тұздан қамыр илеп, 15–20 минутқа қойыңыз.",
+        "Қиыманы ұсақ туралған пияз бен тұзбен араластырыңыз.",
+        "Қамырды жайып, дөңгелектер кесіп алыңыз, пельмень жасап, қайнаған суда 7–8 минут қайнатыңыз. Қаймақпен беріңіз."
+      ],
+      "tips": [
+        "Бірден көп жасап, тақтайға ұнмен себіп мұздатыңыз — кейін тікелей мұздатқыштан қайнатыңыз."
+      ]
+    },
+    "en": {
+      "name": "Homemade pelmeni",
+      "steps": [
+        "Knead a dough from flour, egg, water, and salt, and let it rest for 15–20 minutes.",
+        "Mix the mince with finely chopped onion and salt.",
+        "Roll out the dough, cut out circles, shape the pelmeni, and boil in boiling water for 7–8 minutes. Serve with sour cream."
+      ],
+      "tips": [
+        "Make a big batch and freeze them on a board dusted with flour — later you can boil them straight from the freezer."
+      ]
+    }
+  },
+  "plov-s-baraninoi": {
+    "kk": {
+      "name": "Қой еті палауы",
+      "steps": [
+        "Қой етін қазанда қызарғанша қуырыңыз, пияз бен сәбізді қосыңыз.",
+        "Су құйып, тұздап, зирвакты 25–30 минут бұқтырыңыз.",
+        "Жуылған күрішті салыңыз, суды күріш деңгейіне дейін қосып, қақпағын жауып, араластырмай 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Палау үшін қой етін азғантай майы барын алыңыз — ол зирваққа қажетті дәм береді."
+      ]
+    },
+    "en": {
+      "name": "Lamb Pilaf",
+      "steps": [
+        "Brown the lamb in a cauldron until crusty, then add onion and carrot.",
+        "Add water, salt, and simmer the zirvak (broth base) for 25–30 minutes.",
+        "Add the rinsed rice, top up water to the level of the rice, and cook covered for 20–25 minutes without stirring."
+      ],
+      "tips": [
+        "Choose lamb with a little fat for pilaf — it gives the zirvak the right flavor."
+      ]
+    }
+  },
+  "baranina-tushenaya-s-ovoschami": {
+    "kk": {
+      "name": "Көкөністермен бұқтырылған қой еті",
+      "steps": [
+        "Етті қызарғанша қуырыңыз, пияз бен сәбізді қосып, 5 минут қуырыңыз.",
+        "Картопты және томат пастасын қосыңыз, су құйыңыз.",
+        "Қақпағын жауып, ет пен картоп жұмсарғанша 35–40 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Қой еті майлы болса, беруден бұрын сорпадан артық майды қасықпен алып тастаңыз."
+      ]
+    },
+    "en": {
+      "name": "Lamb Stewed with Vegetables",
+      "steps": [
+        "Brown the meat until crusty, add onion and carrot, and fry for 5 minutes.",
+        "Add potatoes and tomato paste, then pour in water.",
+        "Cover and simmer for 35–40 minutes until the meat and potatoes are tender."
+      ],
+      "tips": [
+        "Skim off excess fat from the broth with a spoon before serving if the lamb was fatty."
+      ]
+    }
+  },
+  "manty-s-baraninoi-i-tykvoi": {
+    "kk": {
+      "name": "Қой еті мен асқабақты манты",
+      "steps": [
+        "Қой етін ұсақтап турайды немесе ірі торлы ет тартқыштан өткізіңіз.",
+        "Пияз бен асқабақты қосып, ұннан, жұмыртқадан, судан және тұздан қамыр жұғырыңыз.",
+        "Мантыны пішіндеп, буда 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Пышақпен турап кескен ет манты үшін ет тартқыштан өткізілген еттен гөрі шырынды болады."
+      ]
+    },
+    "en": {
+      "name": "Manty with Lamb and Pumpkin",
+      "steps": [
+        "Finely chop the lamb by hand or mince it using a coarse grinder plate.",
+        "Mix with onion and pumpkin, then knead dough from flour, egg, water, and salt.",
+        "Shape the manty and steam for 35–40 minutes."
+      ],
+      "tips": [
+        "Meat chopped by knife makes juicier manty than meat passed through a grinder."
+      ]
+    }
+  },
+  "shashlyk-iz-baraniny-na-skovorode": {
+    "kk": {
+      "name": "Табада қуырылған қой еті шашлығы",
+      "steps": [
+        "Етті бөлшектеп кесіп, пияз, сірке суы және тұзбен 2–3 сағатқа (немесе түні бойы) маринадтаңыз.",
+        "Шишке тізіңіз немесе жай ғана табаға жайып қойыңыз.",
+        "Күшті отта барлық жағынан қызарғанша 10–12 минут қуырыңыз."
+      ],
+      "tips": [
+        "Етті таңертең алдын ала маринадтап қойыңыз — кешке тек қуыру ғана қалады."
+      ]
+    },
+    "en": {
+      "name": "Pan-Fried Lamb Shashlik",
+      "steps": [
+        "Cut the meat into pieces and marinate with onion, vinegar, and salt for 2–3 hours (or overnight).",
+        "Thread onto skewers or simply lay the pieces out in the pan.",
+        "Fry over high heat until golden-brown on all sides, 10–12 minutes."
+      ],
+      "tips": [
+        "Marinate the meat in the morning — by evening all that's left is to fry it."
+      ]
+    }
+  },
+  "konina-tushenaya-s-kartofelem": {
+    "kk": {
+      "name": "Картоппен бұқтырылған жылқы еті",
+      "steps": [
+        "Етті қызарғанша қуырыңыз, пияз бен сәбізді қосыңыз.",
+        "Картопты қосып, су құйыңыз.",
+        "Қақпағын жауып, жұмсарғанша 40 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Жылқы еті сиыр етіне қарағанда ұзағырақ пісіріледі — оттан мезгілінен бұрын алуға асықпаңыз."
+      ]
+    },
+    "en": {
+      "name": "Horse Meat Stewed with Potatoes",
+      "steps": [
+        "Brown the meat until crusty, then add onion and carrot.",
+        "Add potatoes and pour in water.",
+        "Cover and simmer for 40 minutes until tender."
+      ],
+      "tips": [
+        "Horse meat cooks longer than beef — don't rush to take it off the heat too early."
+      ]
+    }
+  },
+  "bitochki-v-smetannom-souse": {
+    "kk": {
+      "name": "Қаймақ соусындағы биточка",
+      "steps": [
+        "Пиязы бар қиымнан дөңгелек биточка пішіндеп, ұнға аунаңыз.",
+        "Екі жағынан қызарғанша қуырыңыз.",
+        "Суға сұйылтылған қаймақты құйып, қақпағын жауып 10 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Биточкадағы ұн соусты өз бетінше қоюландырады — қосымша крахмал қажет емес."
+      ]
+    },
+    "en": {
+      "name": "Meat Patties in Sour Cream Sauce",
+      "steps": [
+        "Shape round patties from the onion-mixed mince and coat them in flour.",
+        "Fry until crusty on both sides.",
+        "Pour in sour cream diluted with water, cover, and simmer for 10 minutes."
+      ],
+      "tips": [
+        "The flour on the patties naturally thickens the sauce — no need for extra starch."
+      ]
+    }
+  },
+  "makarony-po-flotski": {
+    "kk": {
+      "name": "Теңізшіше қиымды макарон",
+      "steps": [
+        "Макаронды дайын болғанша қайнатыңыз, суын сүзіп алыңыз.",
+        "Пиязы бар қиымды кесектерін уатып, дайын болғанша қуырыңыз.",
+        "Макаронды қиыммен табада араластырыңыз, бірге 2–3 минут қыздырыңыз."
+      ],
+      "tips": [
+        "Бос күнге арналған классика — үйде әрдайым дерлік бар өнімдерден дайындалады."
+      ]
+    },
+    "en": {
+      "name": "Navy-Style Macaroni with Minced Meat",
+      "steps": [
+        "Boil the macaroni until done and drain the water.",
+        "Fry the mince with onion until cooked, breaking up any lumps.",
+        "Mix the macaroni with the mince in the pan and heat together for 2–3 minutes."
+      ],
+      "tips": [
+        "A classic for a busy day — made from ingredients almost always on hand."
+      ]
+    }
+  },
+  "lagman-zharenyi-po-domashnemu": {
+    "kk": {
+      "name": "Үйде жасалған лагман (қуырылған)",
+      "steps": [
+        "Кеспені дайын болғанша қайнатыңыз, суын сүзіп алыңыз.",
+        "Қиымды пиязбен қуырыңыз, бұрыш пен сәбізді қосып, 5 минут қуырыңыз.",
+        "Томат пастасы мен сарымсақты қосыңыз, кеспемен араластырып, бәрін бірге қыздырыңыз."
+      ],
+      "tips": [
+        "Лагман кеспесін артық қайнатпаңыз — ол морт күйінде қалуы керек."
+      ]
+    },
+    "en": {
+      "name": "Homestyle Lagman (Fried)",
+      "steps": [
+        "Boil the noodles until done and drain the water.",
+        "Fry the mince with onion, add pepper and carrot, and fry for 5 minutes.",
+        "Add tomato paste and garlic, mix with the noodles, and heat everything together."
+      ],
+      "tips": [
+        "Don't overcook the noodles for lagman — they should stay firm and springy."
+      ]
+    }
+  },
+  "farshirovannye-kabachki": {
+    "kk": {
+      "name": "Қиыммен толтырылған кабачки",
+      "steps": [
+        "Кабачкиді ұзынынан кесіп, ортасын алып тастап, қайық пішін қалдырыңыз.",
+        "Қиымды күрішпен, пиязбен және кабачки етінің бір бөлігімен араластырыңыз, қайықшаларды толтырыңыз.",
+        "Қаймақпен майлап, ірімшік сеуіп, 190°C-та 30–35 минут пісіріңіз."
+      ],
+      "tips": [
+        "Кабачки жас болса, қабығын аршудың қажеті жоқ — ол пісіру кезінде жұмсарады."
+      ]
+    },
+    "en": {
+      "name": "Stuffed Zucchini",
+      "steps": [
+        "Cut the zucchini lengthwise and scoop out the flesh, leaving boats.",
+        "Mix the mince with rice, onion, and part of the scooped zucchini flesh, then fill the boats.",
+        "Brush with sour cream, sprinkle with cheese, and bake at 190°C for 30–35 minutes."
+      ],
+      "tips": [
+        "If the zucchini is young, you don't need to peel it — the skin softens during baking."
+      ]
+    }
+  },
+  "rybnye-kotlety": {
+    "kk": {
+      "name": "Балық котлеттері",
+      "steps": [
+        "Балықты мұздан шығарып, ет тартқыштан өткізіңіз немесе пышақпен ұсақтап турайды.",
+        "Суға малынған наумен, пиязбен және жұмыртқамен араластырыңыз.",
+        "Котлет пішіндеп, ұнтақталған нанға аунап, екі жағынан 4 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Балық қиымы ет қиымынан гөрі суланғырақ — котлет пішіндеу кезінде қолыңызды сумен дымқылдап отырыңыз."
+      ]
+    },
+    "en": {
+      "name": "Fish Cutlets",
+      "steps": [
+        "Thaw the fish and mince it in a grinder or chop finely with a knife.",
+        "Mix with soaked bread, onion, and egg.",
+        "Shape into cutlets, coat in breadcrumbs, and fry for 4 minutes on each side."
+      ],
+      "tips": [
+        "Fish mince is wetter than meat mince — wet your hands with water while shaping the cutlets."
+      ]
+    }
+  },
+  "ryba-zapechennaya-v-duhovke": {
+    "kk": {
+      "name": "Пеште пісірілген балық",
+      "steps": [
+        "Балықты тазалап, ішін-сыртын тұзбен сылаңыз.",
+        "Пияз бен сәбізді дөңгелектеп кесіп, табаққа жайыңыз, үстіне балықты қойыңыз.",
+        "190°C-та 30–35 минут пісіріңіз."
+      ],
+      "tips": [
+        "Көкөніс астары балықтың табаққа жабысуына жол бермейді және оны шырынмен сулайды."
+      ]
+    },
+    "en": {
+      "name": "Oven-Baked Fish",
+      "steps": [
+        "Clean the fish and rub it with salt inside and out.",
+        "Slice onion and carrot into rings, lay them on the baking sheet, and place the fish on top.",
+        "Bake at 190°C for 30–35 minutes."
+      ],
+      "tips": [
+        "The vegetable bed keeps the fish from sticking to the tray and soaks it with juice."
+      ]
+    }
+  },
+  "ryba-zharenaya-na-skovorode": {
+    "kk": {
+      "name": "Табада қуырылған балық",
+      "steps": [
+        "Балықты бөлшектеп кесіп, тұздаңыз.",
+        "Ұнға аунаңыз.",
+        "Жақсы қызған табада екі жағынан 4–5 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Балықты тым ертерек аударма — қабыршағы қатайғанша күтіңіз, әйтпесе кесек бөлініп кетеді."
+      ]
+    },
+    "en": {
+      "name": "Pan-Fried Fish",
+      "steps": [
+        "Cut the fish into portions and salt it.",
+        "Coat it in flour.",
+        "Fry in a well-heated pan for 4–5 minutes on each side."
+      ],
+      "tips": [
+        "Don't flip the fish too early — let the crust set first, or the piece will fall apart."
+      ]
+    }
+  },
+  "mintai-v-klyare": {
+    "kk": {
+      "name": "Қамырға малынған минтай",
+      "steps": [
+        "Балықты мұздан шығарып, бөлшектеп кесіп, тұздаңыз.",
+        "Ұн, жұмыртқа, сүт және бір түйір тұзды біртекті қамыр болғанша араластырыңыз.",
+        "Балық кесектерін қамырға малып, екі жағынан 3 минуттан қызарғанша қуырыңыз."
+      ],
+      "tips": [
+        "Балықты қамырға малудан бұрын қағаз сүлгімен міндетті түрде сүртіп кептіріңіз — қамыр жақсырак ұстайды."
+      ]
+    },
+    "en": {
+      "name": "Battered Pollock",
+      "steps": [
+        "Thaw the fish, cut into portions, and salt it.",
+        "Mix flour, egg, milk, and a pinch of salt into a smooth batter.",
+        "Dip the fish pieces in the batter and fry until golden, 3 minutes on each side."
+      ],
+      "tips": [
+        "Pat the fish dry with a paper towel before dipping it in batter — it will hold better."
+      ]
+    }
+  },
+  "ryba-tushenaya-s-ovoschami": {
+    "kk": {
+      "name": "Көкөністермен бұқтырылған балық",
+      "steps": [
+        "Пияз бен сәбізді 3 минут қуырыңыз, қызанақты қосыңыз.",
+        "Балық кесектерін үстіне қойып, тұздаңыз.",
+        "Қақпағын жауып, баяу отта 15–20 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Балықты көкөністің үстіне қойыңыз, араластырмаңыз — сол арқылы кесектер бүтін қалады."
+      ]
+    },
+    "en": {
+      "name": "Fish Stewed with Vegetables",
+      "steps": [
+        "Fry the onion and carrot for 3 minutes, then add tomatoes.",
+        "Place the fish pieces on top and salt them.",
+        "Cover and simmer over low heat for 15–20 minutes."
+      ],
+      "tips": [
+        "Place the fish on top of the vegetables rather than stirring it in — this keeps the pieces intact."
+      ]
+    }
+  },
+  "kotlety-iz-mintaya": {
+    "kk": {
+      "name": "Көкөністермен минтай котлеттері",
+      "steps": [
+        "Балықты ұсақтап, сәбізді ұсақ үккілеп, пиязды ұсақтап турайды.",
+        "Барлығын жұмыртқа мен ұнмен араластырыңыз.",
+        "Қасықпен табаға салып, екі жағынан 3 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Үккіленген сәбіз котлеттерді шырынды және ашық түсті етеді — көкөністерді балаларға білдірмейтін ыңғайлы тәсіл."
+      ]
+    },
+    "en": {
+      "name": "Pollock Cutlets with Vegetables",
+      "steps": [
+        "Mince the fish, finely grate the carrot, and finely chop the onion.",
+        "Mix everything with egg and flour.",
+        "Drop spoonfuls into the pan and fry for 3 minutes on each side."
+      ],
+      "tips": [
+        "Grated carrot makes the cutlets juicier and brighter — a handy way to sneak vegetables past kids."
+      ]
+    }
+  },
+  "ovoschnoe-ragu": {
+    "kk": {
+      "name": "Көкөніс рагуы",
+      "steps": [
+        "Барлық көкөністі ұсақ кубикше кесіңіз.",
+        "Пияз бен сәбізді қуырыңыз, қалған көкөністерді қосыңыз.",
+        "Қақпағын жауып, жұмсарғанша 25–30 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Баклажанды бұқтырмас бұрын сәл тұздап, 10 минутке қалдыруға болады — ащылығы кетеді."
+      ]
+    },
+    "en": {
+      "name": "Vegetable Ragout",
+      "steps": [
+        "Cut all the vegetables into small cubes.",
+        "Fry the onion and carrot, then add the remaining vegetables.",
+        "Cover and simmer for 25–30 minutes until tender."
+      ],
+      "tips": [
+        "Before stewing, you can lightly salt the eggplant and let it sit for 10 minutes to remove the bitterness."
+      ]
+    }
+  },
+  "chechevichnye-kotlety": {
+    "kk": {
+      "name": "Жасымық котлеттері",
+      "steps": [
+        "Жасымықты 20 минут жұмсарғанша қайнатыңыз, суын сүзіп алыңыз.",
+        "Пюре етіп езіңіз, қуырылған пиязды және ұнды қосыңыз.",
+        "Котлет пішіндеп, екі жағынан 3 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Ораза немесе ет жемейтін күндерде ет котлеттерінің тамаша үнемді балама нұсқасы."
+      ]
+    },
+    "en": {
+      "name": "Lentil Cutlets",
+      "steps": [
+        "Boil the lentils until soft, about 20 minutes, and drain the water.",
+        "Mash into a puree and add fried onion and flour.",
+        "Shape into cutlets and fry for 3 minutes on each side."
+      ],
+      "tips": [
+        "A great budget-friendly substitute for meat cutlets on meat-free days."
+      ]
+    }
+  },
+  "nutovye-kotlety": {
+    "kk": {
+      "name": "Нұт котлеттері (үйдегі фалафель)",
+      "steps": [
+        "Нұтты түні бойы суға малыңыз, 40–50 минут жұмсарғанша қайнатыңыз.",
+        "Пияз, сарымсақ және дәмдеуіштермен блендерде немесе түйгішпен ұсақтаңыз, ұн қосыңыз.",
+        "Шар пішіндеп, қызғылт сары қабыршаққа дейін қуырыңыз."
+      ],
+      "tips": [
+        "Нұт жеткілікті малынбаса, котлеттердің пішінін ұстап тұру үшін ұнды сәл көбірек қосыңыз."
+      ]
+    },
+    "en": {
+      "name": "Chickpea Cutlets (Homemade Falafel)",
+      "steps": [
+        "Soak the chickpeas overnight and boil until soft, 40–50 minutes.",
+        "Blend or mash with onion, garlic, and spices, then add flour.",
+        "Shape into balls and fry until golden brown."
+      ],
+      "tips": [
+        "If the chickpeas weren't soaked long enough, add a bit more flour so the cutlets hold their shape."
+      ]
+    }
+  },
+  "shakshuka": {
+    "kk": {
+      "name": "Шакшука (томат соусындағы жұмыртқа)",
+      "steps": [
+        "Пияз, бұрыш және сарымсақты жұмсарғанша қуырыңыз.",
+        "Кесектелген қызанақты қосып, соус қоюланғанша 10 минут бұқтырыңыз.",
+        "Соуста шұңқыр жасап, жұмыртқаны құйыңыз, қақпағын жауып 5–7 минут пісіріңіз."
+      ],
+      "tips": [
+        "Қақпағын жауып, баяу отта пісіріңіз — сол кезде ағы қатайып, сарысы жұмсақ қалады."
+      ]
+    },
+    "en": {
+      "name": "Shakshuka (Eggs in Tomato Sauce)",
+      "steps": [
+        "Fry the onion, pepper, and garlic until soft.",
+        "Add the chopped tomatoes and simmer for 10 minutes until the sauce thickens.",
+        "Make wells in the sauce, crack in the eggs, and cook covered for 5–7 minutes."
+      ],
+      "tips": [
+        "Cook over low heat with the lid on — this sets the whites while keeping the yolks soft."
+      ]
+    }
+  },
+  "zapekanka-ovoschnaya": {
+    "kk": {
+      "name": "Көкөніс запеканкасы",
+      "steps": [
+        "Картоп пен кабачкиды жұқа дөңгелектеп кесіп, формаға қабатша-қабатша жайыңыз.",
+        "Жұмыртқаны сүтпен шайқап, көкөністерге құйыңыз.",
+        "Ірімшік сеуіп, 190°C-та 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Көкөністерді бірдей қалыңдықта кесіңіз — сонда запеканка біркелкі пісіп шығады."
+      ]
+    },
+    "en": {
+      "name": "Vegetable Casserole",
+      "steps": [
+        "Slice the potatoes and zucchini into thin rounds and layer them in a baking dish.",
+        "Whisk the eggs with milk and pour over the vegetables.",
+        "Sprinkle with cheese and bake at 190°C for 35–40 minutes."
+      ],
+      "tips": [
+        "Cut the vegetables to the same thickness so the casserole bakes evenly."
+      ]
+    }
+  },
+  "griby-v-smetannom-souse": {
+    "kk": {
+      "name": "Қаймақ соусындағы саңырауқұлақ",
+      "steps": [
+        "Саңырауқұлақ пен пиязды күшті отта ылғалы буланғанша 7–8 минут қуырыңыз.",
+        "Ұн себіп, араластырыңыз, сумен сұйылтылған қаймақты қосыңыз.",
+        "Соус қоюланғанша 5–7 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Қарақұмық немесе картоп пюресімен беріңіз — соус жақсы сіңеді."
+      ]
+    },
+    "en": {
+      "name": "Mushrooms in Sour Cream Sauce",
+      "steps": [
+        "Fry the mushrooms and onion over high heat until the liquid evaporates, 7–8 minutes.",
+        "Sprinkle in flour, stir, and add sour cream diluted with water.",
+        "Simmer for 5–7 minutes until the sauce thickens."
+      ],
+      "tips": [
+        "Serve with buckwheat or mashed potatoes — the sauce soaks in beautifully."
+      ]
+    }
+  },
+  "kartofelnaya-zapekanka-s-farshem": {
+    "kk": {
+      "name": "Қиыммен картоп запеканкасы",
+      "steps": [
+        "Картопты қайнатып, сүт пен жұмыртқамен пюре етіп езіңіз.",
+        "Қиымды пиязбен дайын болғанша қуырыңыз.",
+        "Пюренің жартысын формаға салыңыз, үстіне қиымды қойыңыз, қалған пюремен жабыңыз, ірімшік сеуіп, 190°C-та 25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Кешегі пюре мен қиым қалдықтарын пайдаланудың тамаша тәсілі."
+      ]
+    },
+    "en": {
+      "name": "Potato Casserole with Minced Meat",
+      "steps": [
+        "Boil the potatoes and mash with milk and egg.",
+        "Fry the mince with onion until cooked.",
+        "Spread half the mash in a baking dish, add the mince, cover with the remaining mash, sprinkle with cheese, and bake at 190°C for 25 minutes."
+      ],
+      "tips": [
+        "A great way to use up leftover mash and mince from the day before."
+      ]
+    }
+  },
+  "kuritsa-s-risom-v-odnoi-skovorode": {
+    "kk": {
+      "name": "Бір табада күріші бар тауық",
+      "steps": [
+        "Тауықты қызарғанша қуырыңыз, пияз бен сәбізді қосыңыз.",
+        "Томат пастасы мен жуылған күрішті қосыңыз, 1:2 қатынасында су құйыңыз.",
+        "Қақпағын жауып, баяу отта араластырмай 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Бір табада пісіру — жуылатын ыдыс аз, жұмыс күнінің кешіне өте қолайлы."
+      ]
+    },
+    "en": {
+      "name": "One-Pan Chicken with Rice",
+      "steps": [
+        "Brown the chicken, then add onion and carrot.",
+        "Add tomato paste and rinsed rice, pouring in water at a 1:2 ratio.",
+        "Cover and cook over low heat for 20–25 minutes without stirring."
+      ],
+      "tips": [
+        "One pan means minimal dishes to wash — perfect for a busy weekday evening."
+      ]
+    }
+  },
+  "grechka-otvarnaya": {
+    "kk": {
+      "name": "Қайнатылған қарақұмық",
+      "steps": [
+        "Қарақұмықты жуып, 1:2 қатынасында суға салып, тұздаңыз.",
+        "Қайнағанға дейін қыздырып, қақпақпен жабып, баяу отта 12–15 минут пісіріңіз.",
+        "Оттан алып, май қосыңыз да, 5 минут тұндырыңыз."
+      ],
+      "tips": [
+        "Пісіру кезінде қақпақты ашпаңыз — қарақұмық буға пісіп жетіледі."
+      ]
+    },
+    "en": {
+      "name": "Boiled buckwheat",
+      "steps": [
+        "Rinse the buckwheat, add water in a 1:2 ratio, and season with salt.",
+        "Bring to a boil, then simmer over low heat, covered, for 12–15 minutes.",
+        "Remove from heat, stir in butter, and let it rest for 5 minutes."
+      ],
+      "tips": [
+        "Don't lift the lid while cooking — the buckwheat finishes steaming on its own."
+      ]
+    }
+  },
+  "ris-otvarnoi": {
+    "kk": {
+      "name": "Қайнатылған күріш",
+      "steps": [
+        "Күрішті су мөлдір болғанша жуыңыз.",
+        "1:1,5 қатынасында су құйып, тұздап, қайнатыңыз.",
+        "Қақпақпен жабып, баяу отта 12–15 минут пісіріп, тұндырыңыз."
+      ],
+      "tips": [
+        "Күрішті жуу артық крахмалды кетіреді — дәндер бір-біріне жабыспайды."
+      ]
+    },
+    "en": {
+      "name": "Boiled rice",
+      "steps": [
+        "Rinse the rice until the water runs clear.",
+        "Add water in a 1:1.5 ratio, season with salt, and bring to a boil.",
+        "Cover and simmer over low heat for 12–15 minutes, then let it rest."
+      ],
+      "tips": [
+        "Rinsing the rice removes excess starch so the grains don't stick together."
+      ]
+    }
+  },
+  "kartofelnoe-pyure": {
+    "kk": {
+      "name": "Картоп пюресі",
+      "steps": [
+        "Картопты жұмсарғанша 20 минут пісіріп, суын төгіңіз.",
+        "Езгішпен езіп, жылы сүт пен сары май қосыңыз.",
+        "Біркелкі әрі көпшіген массаға дейін шайқаңыз."
+      ],
+      "tips": [
+        "Сүтті қосар алдында жылытыңыз — суық сүт пюрені сұр және крахмалды етеді."
+      ]
+    },
+    "en": {
+      "name": "Mashed potatoes",
+      "steps": [
+        "Boil the potatoes until soft, about 20 minutes, then drain.",
+        "Mash with a potato masher and add warm milk and butter.",
+        "Whip until smooth and fluffy."
+      ],
+      "tips": [
+        "Warm the milk before adding it — cold milk makes the mash gray and starchy."
+      ]
+    }
+  },
+  "kartofel-otvarnoi": {
+    "kk": {
+      "name": "Қайнатылған картоп",
+      "steps": [
+        "Картопты үлкен бөліктерге кесіп, суға салып, тұздаңыз.",
+        "Жұмсарғанша 15–18 минут пісіріңіз.",
+        "Суын төгіп, май мен көк дәмдеуіш қосыңыз."
+      ],
+      "tips": [
+        "Жас картопты қабығымен пісіруге болады — сол кезде дәмі жақсырақ сақталады."
+      ]
+    },
+    "en": {
+      "name": "Boiled potatoes",
+      "steps": [
+        "Cut the potatoes into large chunks, add water, and season with salt.",
+        "Cook for 15–18 minutes until tender.",
+        "Drain, then add butter and fresh herbs."
+      ],
+      "tips": [
+        "Young potatoes can be boiled unpeeled — this keeps more of their flavor."
+      ]
+    }
+  },
+  "kartofel-zharenyi": {
+    "kk": {
+      "name": "Қуырылған картоп",
+      "steps": [
+        "Картопты жұқа таяқша етіп кесіп, қағаз сүлгімен сүртіп құрғатыңыз.",
+        "Жақсы қызған табада қақпақсыз алғашқы 10 минут қуырыңыз.",
+        "Пияз қосып, тағы 5–7 минут қуырыңыз, соңында тұздаңыз."
+      ],
+      "tips": [
+        "Қуырылған картопты соңында тұздаңыз — әйтпесе шырын шығарып, қызарыңқы болмайды."
+      ]
+    },
+    "en": {
+      "name": "Fried potatoes",
+      "steps": [
+        "Cut the potatoes into thin sticks and pat them dry with a paper towel.",
+        "Fry in a well-heated skillet, uncovered, for the first 10 minutes.",
+        "Add the onion and fry for another 5–7 minutes, salting at the end."
+      ],
+      "tips": [
+        "Salt fried potatoes at the end — otherwise they'll release juice and won't brown properly."
+      ]
+    }
+  },
+  "makarony-otvarnye-s-maslom": {
+    "kk": {
+      "name": "Майы қосылған қайнатылған макарон",
+      "steps": [
+        "Суды қайнатып, тұздаңыз.",
+        "Макаронды қаптағы уақытқа сай, әдетте 8–10 минут пісіріңіз.",
+        "Суын төгіп, май қосып, араластырыңыз."
+      ],
+      "tips": [
+        "Уақыт мүлде болмаған кезге ең жылдам гарнир."
+      ]
+    },
+    "en": {
+      "name": "Boiled pasta with butter",
+      "steps": [
+        "Bring water to a boil and season with salt.",
+        "Cook the pasta according to the package instructions, usually 8–10 minutes.",
+        "Drain and stir in butter."
+      ],
+      "tips": [
+        "The fastest side dish for when there's absolutely no time to spare."
+      ]
+    }
+  },
+  "perlovka-otvarnaya-garnir": {
+    "kk": {
+      "name": "Қайнатылған арпа жармасы",
+      "steps": [
+        "Арпа жармасын жуып, мүмкіндік болса бір сағат суға жібітіп қойыңыз.",
+        "1:3 қатынасында су құйып, тұздаңыз.",
+        "Жұмсарғанша 35–40 минут пісіріп, май қосыңыз."
+      ],
+      "tips": [
+        "Ең арзан жарма — бұқтырылған етке тамаша гарнир."
+      ]
+    },
+    "en": {
+      "name": "Boiled pearl barley",
+      "steps": [
+        "Rinse the pearl barley and soak it for an hour if possible.",
+        "Add water in a 1:3 ratio and season with salt.",
+        "Cook for 35–40 minutes until tender, then stir in butter."
+      ],
+      "tips": [
+        "The most budget-friendly grain — a great side for stewed meat."
+      ]
+    }
+  },
+  "psheno-otvarnoe-garnir": {
+    "kk": {
+      "name": "Қайнатылған тары жармасы",
+      "steps": [
+        "Тары жармасын бірнеше рет ыстық суда жуыңыз.",
+        "1:2 қатынасында су құйып, тұздап, 18–20 минут пісіріңіз.",
+        "Беруден бұрын май қосыңыз."
+      ],
+      "tips": [
+        "Бұқтырылған бауыр немесе көкөніс рагуымен жақсы үйлеседі."
+      ]
+    },
+    "en": {
+      "name": "Boiled millet",
+      "steps": [
+        "Rinse the millet in hot water several times.",
+        "Add water in a 1:2 ratio, season with salt, and cook for 18–20 minutes.",
+        "Stir in butter before serving."
+      ],
+      "tips": [
+        "Pairs well with stewed liver or vegetable ragout."
+      ]
+    }
+  },
+  "bulgur-otvarnoi-s-ovoschami": {
+    "kk": {
+      "name": "Көкөністермен қайнатылған бульгур",
+      "steps": [
+        "Пияз мен сәбізді 3 минут қуырыңыз.",
+        "Бульгурды қосып, 1 минут қуырып, 1:2 қатынасында су құйыңыз.",
+        "Қақпақпен жабып, дайын болғанша 12–15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Бульгурды ұзақ пісірудің қажеті жоқ — асып кетпеуін қадағалаңыз."
+      ]
+    },
+    "en": {
+      "name": "Boiled bulgur with vegetables",
+      "steps": [
+        "Fry the onion and carrot for 3 minutes.",
+        "Add the bulgur, fry for 1 minute, then add water in a 1:2 ratio.",
+        "Cover and cook for 12–15 minutes until done."
+      ],
+      "tips": [
+        "Bulgur doesn't need long cooking — watch it so it doesn't turn mushy."
+      ]
+    }
+  },
+  "tushenaya-kapusta-garnir": {
+    "kk": {
+      "name": "Бұқтырылған қырыққабат",
+      "steps": [
+        "Қырыққабатты ұсақтап турап, пияз мен сәбізді кесіңіз.",
+        "Пияз мен сәбізді қуырып, қырыққабат пен томат пастасын қосыңыз.",
+        "Қақпақпен жабып, араластырып, 20 минут бұқтырыңыз."
+      ],
+      "tips": [
+        "Қырыққабат құрғақтау көрінсе, бұқтыру ортасында аздап су қосыңыз."
+      ]
+    },
+    "en": {
+      "name": "Stewed cabbage",
+      "steps": [
+        "Shred the cabbage and slice the onion and carrot.",
+        "Fry the onion and carrot, then add the cabbage and tomato paste.",
+        "Cover and stew for 20 minutes, stirring occasionally."
+      ],
+      "tips": [
+        "If the cabbage looks dry, add a little water halfway through cooking."
+      ]
+    }
+  },
+  "kabachki-na-skovorode-garnir": {
+    "kk": {
+      "name": "Табада қуырылған кабачки",
+      "steps": [
+        "Кабачкиді дөңгелек немесе жарты сақина етіп кесіңіз.",
+        "Орташа отта екі жағынан да қызғылт түске дейін қуырыңыз.",
+        "Соңында сарымсақ қосып, тұздаңыз."
+      ],
+      "tips": [
+        "Сарымсақты ең соңында қосыңыз — күшті отта ол тез ащыланады."
+      ]
+    },
+    "en": {
+      "name": "Pan-fried zucchini",
+      "steps": [
+        "Slice the zucchini into rounds or half-rounds.",
+        "Fry over medium heat until golden on both sides.",
+        "Add garlic at the end and season with salt."
+      ],
+      "tips": [
+        "Add the garlic right at the end — over high heat it quickly turns bitter."
+      ]
+    }
+  },
+  "ovoschi-na-paru": {
+    "kk": {
+      "name": "Буда пісірілген көкөністер",
+      "steps": [
+        "Сәбізді дөңгелектеп кесіңіз.",
+        "Сәбіз мен брокколиді буда пісіретін құрылғыға салыңыз.",
+        "Жұмсарғанша 10–12 минут буда пісіріңіз."
+      ],
+      "tips": [
+        "Буда пісіретін құрылғы болмаса, қақпақпен жауып, аз мөлшерде суда пісіріңіз — нәтижесі дәл сондай болады."
+      ]
+    },
+    "en": {
+      "name": "Steamed vegetables",
+      "steps": [
+        "Slice the carrot into rounds.",
+        "Place the carrot and broccoli in a steamer.",
+        "Steam for 10–12 minutes until tender."
+      ],
+      "tips": [
+        "Without a steamer, cook covered in a small amount of water — the result is almost the same."
+      ]
+    }
+  },
+  "kartofel-zapechennyi-dolkami": {
+    "kk": {
+      "name": "Бөлікке кесіп пісірілген картоп",
+      "steps": [
+        "Картопты қабығын аршымай, бөліктерге кесіңіз.",
+        "Май, сарымсақ және тұзбен араластырыңыз.",
+        "Табаққа жайып, 200°C температурада 30–35 минут пісіріңіз."
+      ],
+      "tips": [
+        "Бөліктерді бір-біріне тақап қоймай жайыңыз — сол кезде олар булы пісіп кетпей, қызарады."
+      ]
+    },
+    "en": {
+      "name": "Baked potato wedges",
+      "steps": [
+        "Cut the potatoes into wedges without peeling.",
+        "Toss with oil, garlic, and salt.",
+        "Spread on a baking sheet and bake at 200°C for 30–35 minutes."
+      ],
+      "tips": [
+        "Arrange the wedges without overlapping — this lets them brown instead of steaming."
+      ]
+    }
+  },
+  "ris-s-ovoschami-garnir": {
+    "kk": {
+      "name": "Көкөністермен күріш",
+      "steps": [
+        "Күрішті бөлек дайын болғанша пісіріңіз.",
+        "Сәбізді қуырып, бұршақ қосып, 3 минут қыздырыңыз.",
+        "Берместен бұрын күрішпен араластырыңыз."
+      ],
+      "tips": [
+        "Балалар әдеттегі күрішке қарағанда бұл түрлі-түсті гарнирді тәбетпен жейді."
+      ]
+    },
+    "en": {
+      "name": "Rice with vegetables",
+      "steps": [
+        "Cook the rice separately until done.",
+        "Fry the carrot, add the peas, and heat for 3 minutes.",
+        "Mix with the rice before serving."
+      ],
+      "tips": [
+        "A colorful side dish that kids eat more willingly than plain rice."
+      ]
+    }
+  },
+  "nut-otvarnoi-s-chesnokom": {
+    "kk": {
+      "name": "Сарымсақпен қайнатылған нұт",
+      "steps": [
+        "Нұтты алдын ала бірнеше сағат суға жібітіп, жұмсарғанша 40 минут пісіріңіз.",
+        "Суын төгіп, майда сарымсақпен бірге 3–4 минут қуырыңыз.",
+        "Беруден бұрын тұздаңыз."
+      ],
+      "tips": [
+        "Құрамында өсімдік ақуызы көп, тойымды оразалық гарнир."
+      ]
+    },
+    "en": {
+      "name": "Boiled chickpeas with garlic",
+      "steps": [
+        "Soak the chickpeas for a few hours in advance, then boil until tender for 40 minutes.",
+        "Drain and fry with garlic in oil for 3–4 minutes.",
+        "Season with salt before serving."
+      ],
+      "tips": [
+        "A filling, meat-free side dish rich in plant protein."
+      ]
+    }
+  },
+  "salat-iz-kapusty-s-morkovyu": {
+    "kk": {
+      "name": "Қырыққабат-сәбіз салаты",
+      "steps": [
+        "Қырыққабатты жұқалап тураңыз, сәбізді қырғышпен қырыңыз.",
+        "Қырыққабатты тұзбен қолмен сәл езіңіз, сол кезде ол жұмсарады.",
+        "Майы мен сірке суын қосып, жақсылап араластырыңыз."
+      ],
+      "tips": [
+        "Қырыққабатты тұзбен бірнеше минут қолмен езсеңіз, ол жұмсарып, дәмі тәттірек болады."
+      ]
+    },
+    "en": {
+      "name": "Cabbage and Carrot Salad",
+      "steps": [
+        "Thinly shred the cabbage and grate the carrot.",
+        "Lightly mash the cabbage with your hands and a little salt so it softens.",
+        "Dress with oil and vinegar, then mix well."
+      ],
+      "tips": [
+        "If you massage the cabbage with salt for a couple of minutes by hand, it becomes softer and tastes better."
+      ]
+    }
+  },
+  "salat-ogurtsy-pomidory": {
+    "kk": {
+      "name": "Жаңа қияр-қызанақ салаты",
+      "steps": [
+        "Қиярды мен қызанақты текшелеп немесе жарты шеңбершелеп тураңыз.",
+        "Пиязды жұқалап тураңыз, көк дәмдеуіштерді ұсақтап тураңыз.",
+        "Майын қосып, араластырыңыз."
+      ],
+      "tips": [
+        "Бұл салатты тек беруге дайындаған кезде тұздаңыз — әйтпесе көкөністер шырынын көп шығарады."
+      ]
+    },
+    "en": {
+      "name": "Fresh Cucumber and Tomato Salad",
+      "steps": [
+        "Cut the cucumbers and tomatoes into cubes or half-moons.",
+        "Thinly slice the onion and chop the herbs.",
+        "Dress with oil and mix."
+      ],
+      "tips": [
+        "Salt this salad only right before serving — otherwise the vegetables will release a lot of juice."
+      ]
+    }
+  },
+  "salat-ogurtsy-so-smetanoi": {
+    "kk": {
+      "name": "Қаймақты қияр салаты",
+      "steps": [
+        "Қиярды жұқа жарты шеңбершелеп тураңыз.",
+        "Қаймақ пен ұсақталған сарымсақты қосып араластырыңыз.",
+        "Беруден бұрын көк дәмдеуіштермен сеуіп беріңіз."
+      ],
+      "tips": [
+        "Дәмін жеңілдету үшін қаймақты бір шай қасық сумен сұйылтыңыз."
+      ]
+    },
+    "en": {
+      "name": "Cucumber Salad with Sour Cream",
+      "steps": [
+        "Cut the cucumbers into thin half-moons.",
+        "Mix with sour cream and finely chopped garlic.",
+        "Sprinkle with herbs before serving."
+      ],
+      "tips": [
+        "For a lighter taste, thin the sour cream with a teaspoon of water."
+      ]
+    }
+  },
+  "vinegret": {
+    "kk": {
+      "name": "Винегрет",
+      "steps": [
+        "Қызылша, картоп және сәбізді жұмсарғанша қайнатып, суытып, аршыңыз.",
+        "Барлық көкөністерді бірдей мөлшерде текшелеп тураңыз.",
+        "Бұршақ пен пиязды қосып, майымен дәмдеңіз."
+      ],
+      "tips": [
+        "Винегрет үшін көкөністерді кешке дайындап қойыңыз — таңертең құрастыруға небәрі 5 минут кетеді."
+      ]
+    },
+    "en": {
+      "name": "Vinegret",
+      "steps": [
+        "Boil the beetroot, potatoes, and carrot until soft, then cool and peel.",
+        "Cut all the vegetables into even-sized cubes.",
+        "Mix in the peas and onion, then dress with oil."
+      ],
+      "tips": [
+        "Boil the vegetables for the vinegret the night before — assembling it in the morning will only take 5 minutes."
+      ]
+    }
+  },
+  "salat-s-krabovymi-palochkami": {
+    "kk": {
+      "name": "Крабтық таяқшалары мен жүгерісі бар салат",
+      "steps": [
+        "Күріш пен жұмыртқаны қайнатып, суытыңыз, содан соң ұсақ текшелеп тураңыз.",
+        "Крабтық таяқшаларды текшелеп тураңыз.",
+        "Барлық құрамдас бөліктерді жүгері мен майонезге қосып араластырыңыз."
+      ],
+      "tips": [
+        "Балалар жақсы көретін салат — майонезді азайтып, орнына бір қасық қаймақ қосуға болады."
+      ]
+    },
+    "en": {
+      "name": "Crab Stick and Corn Salad",
+      "steps": [
+        "Boil the rice and eggs, cool them, then cut into small cubes.",
+        "Cut the crab sticks into cubes.",
+        "Mix all the ingredients with the corn and mayonnaise."
+      ],
+      "tips": [
+        "A salad kids love — you can cut back on the mayonnaise and add a spoonful of sour cream instead."
+      ]
+    }
+  },
+  "seledka-pod-shuboi": {
+    "kk": {
+      "name": "Шубадағы майшабақ",
+      "steps": [
+        "Картоп, сәбіз және қызылшаны бөлек-бөлек жұмсарғанша қайнатып, суытып, қырыңыз.",
+        "Майшабақтың сүйегін аршып, бөлшектеп тураңыз, пиязды ұсақтап тураңыз.",
+        "Қабаттап салыңыз: майшабақ, пияз, картоп, сәбіз, қызылша — әр қабатты майонезбен майлаңыз."
+      ],
+      "tips": [
+        "Салатты беруден бірнеше сағат бұрын құрастырыңыз — қабаттардың сіңуіне уақыт керек."
+      ]
+    },
+    "en": {
+      "name": "Dressed Herring",
+      "steps": [
+        "Boil the potatoes, carrot, and beetroot separately until soft, cool them, then grate.",
+        "Remove the bones from the herring and cut it into pieces, finely chop the onion.",
+        "Layer them: herring, onion, potatoes, carrot, beetroot — coating each layer with mayonnaise."
+      ],
+      "tips": [
+        "Assemble the salad a few hours before serving — the layers need time to soak in."
+      ]
+    }
+  },
+  "salat-redis-ogurets": {
+    "kk": {
+      "name": "Редиска-қияр салаты",
+      "steps": [
+        "Редиска мен қиярды жұқа дөңгелекшелеп тураңыз.",
+        "Көк дәмдеуіштерді ұсақтап тураңыз.",
+        "Майымен дәмдеп, дәміне қарай тұздаңыз."
+      ],
+      "tips": [
+        "Көктемгі қолжетімді салат — редиска ең арзан әрі қытырлақ көкөністердің бірі."
+      ]
+    },
+    "en": {
+      "name": "Radish and Cucumber Salad",
+      "steps": [
+        "Cut the radishes and cucumbers into thin rounds.",
+        "Finely chop the herbs.",
+        "Dress with oil and salt to taste."
+      ],
+      "tips": [
+        "A budget-friendly spring salad — radish is one of the cheapest crunchy vegetables around."
+      ]
+    }
+  },
+  "salat-svekla-s-chesnokom": {
+    "kk": {
+      "name": "Сарымсақты қызылша салаты",
+      "steps": [
+        "Қызылшаны жұмсарғанша қайнатыңыз немесе пеште пісіріңіз, суытып, аршыңыз.",
+        "Ірі қырғышпен қырыңыз.",
+        "Езілген сарымсақ пен майонезді қосып араластырыңыз."
+      ],
+      "tips": [
+        "Салаттар үшін қызылшаны бірден бір аптаға жетерлік қайнатып қоюға болады — 5 күнге дейін сақталады."
+      ]
+    },
+    "en": {
+      "name": "Beetroot and Garlic Salad",
+      "steps": [
+        "Boil the beetroot until soft or bake it in the oven, then cool and peel.",
+        "Grate it on a coarse grater.",
+        "Mix with crushed garlic and mayonnaise."
+      ],
+      "tips": [
+        "You can boil beetroot for salads in bulk for the whole week — it keeps for up to 5 days."
+      ]
+    }
+  },
+  "salat-ovoschnoi-s-pertsem": {
+    "kk": {
+      "name": "Бұрышты көкөніс салаты",
+      "steps": [
+        "Барлық көкөністерді шағын текшелеп тураңыз.",
+        "Пиязды жұқа жарты шеңбершелеп тураңыз.",
+        "Майымен дәмдеп, араластырыңыз."
+      ],
+      "tips": [
+        "Жарқын жазғы салат, кез келген екінші тағамға жарасымды."
+      ]
+    },
+    "en": {
+      "name": "Vegetable Salad with Bell Pepper",
+      "steps": [
+        "Cut all the vegetables into small cubes.",
+        "Cut the onion into thin half-moons.",
+        "Dress with oil and mix."
+      ],
+      "tips": [
+        "A bright summer salad that pairs well with any main dish."
+      ]
+    }
+  },
+  "salat-s-fasolyu-i-kukuruzoi": {
+    "kk": {
+      "name": "Лобия мен жүгерісі бар салат",
+      "steps": [
+        "Лобия мен жүгеріні артық сұйықтықтан арылту үшін електен өткізіңіз.",
+        "Пияз бен қызанақты текшелеп тураңыз.",
+        "Барлық құрамдас бөліктерді араластырып, майымен дәмдеңіз."
+      ],
+      "tips": [
+        "Пісірместен 10 минутта дайын болады — аптаның ең жүк толы күні үшін өте тиімді."
+      ]
+    },
+    "en": {
+      "name": "Bean and Corn Salad",
+      "steps": [
+        "Drain the beans and corn in a colander to remove excess liquid.",
+        "Cut the onion and tomatoes into cubes.",
+        "Mix all the ingredients together and dress with oil."
+      ],
+      "tips": [
+        "Ready in 10 minutes with no cooking — handy on the busiest day of the week."
+      ]
+    }
+  },
+  "morkov-po-koreiski-prostaya": {
+    "kk": {
+      "name": "Корей сәбізі (қарапайым нұсқа)",
+      "steps": [
+        "Сәбізді корей сәбізіне арналған қырғышпен немесе жұқа жолақтап қырыңыз.",
+        "Қант пен тұз сеуіп, қолмен сәл езіңіз.",
+        "Майды түтін шыға бастағанша қыздырып, сарымсақ қосылған сәбізге құйыңыз, сірке суын қосып, араластырып, бір сағат қойыңыз."
+      ],
+      "tips": [
+        "Ыстық май міндетті түрде керек — ол сәбізді сәл буландырып, сарымсақтың дәмін күшейтеді."
+      ]
+    },
+    "en": {
+      "name": "Korean-Style Carrot (Simple Version)",
+      "steps": [
+        "Grate the carrot with a Korean-carrot grater or cut it into thin strips.",
+        "Sprinkle with sugar and salt, then lightly mash with your hands.",
+        "Heat the oil until it almost smokes, pour it over the carrot and garlic, add vinegar, mix, and let it sit for an hour."
+      ],
+      "tips": [
+        "Hot oil is essential — it lightly scalds the carrot and intensifies the garlic flavor."
+      ]
+    }
+  },
+  "salat-kartofelnyi-s-yaitsom": {
+    "kk": {
+      "name": "Жұмыртқалы картоп салаты",
+      "steps": [
+        "Картоп пен жұмыртқаны қайнатып, суытып, текшелеп тураңыз.",
+        "Тұздалған қияр мен пиязды ұсақтап тураңыз.",
+        "Барлығын майонезмен араластырыңыз."
+      ],
+      "tips": [
+        "Қоректі салат, оны жеңіл дербес тағам ретінде де беруге болады."
+      ]
+    },
+    "en": {
+      "name": "Potato and Egg Salad",
+      "steps": [
+        "Boil the potatoes and eggs, cool them, then cut into cubes.",
+        "Finely chop the pickled cucumbers and onion.",
+        "Mix everything with mayonnaise."
+      ],
+      "tips": [
+        "A filling salad that can also be served as a light meal on its own."
+      ]
+    }
+  },
+  "salat-kapusta-s-yablokom": {
+    "kk": {
+      "name": "Алмалы қырыққабат салаты",
+      "steps": [
+        "Қырыққабатты жұқалап тураңыз, аздаған тұзбен қолмен езіңіз.",
+        "Алма мен сәбізді жұқа жолақтап тураңыз.",
+        "Барлығын араластырып, майымен дәмдеңіз."
+      ],
+      "tips": [
+        "Алма артық қант қоспай-ақ тәттілік береді — балалар мәзіріне жақсы келеді."
+      ]
+    },
+    "en": {
+      "name": "Cabbage and Apple Salad",
+      "steps": [
+        "Thinly shred the cabbage, then mash it by hand with a little salt.",
+        "Cut the apple and carrot into thin strips.",
+        "Mix everything together and dress with oil."
+      ],
+      "tips": [
+        "The apple adds sweetness without extra sugar — good for a children's menu."
+      ]
+    }
+  },
+  "salat-letnii-s-zelenyu": {
+    "kk": {
+      "name": "Көк дәмдеуіштері бар жазғы салат",
+      "steps": [
+        "Қиярды мен қызанақты текшелеп тураңыз.",
+        "Көк дәмдеуіштерді ірілеп турап, ірімшікті ұсақ текшелеп тураңыз.",
+        "Барлығын араластырып, майымен дәмдеңіз."
+      ],
+      "tips": [
+        "Көп мөлшердегі жаңа көк дәмдеуіш ең қарапайым салатты да хош иісті етеді."
+      ]
+    },
+    "en": {
+      "name": "Summer Herb Salad",
+      "steps": [
+        "Cut the cucumbers and tomatoes into cubes.",
+        "Roughly chop the herbs and cut the cheese into small cubes.",
+        "Mix everything together and dress with oil."
+      ],
+      "tips": [
+        "Plenty of fresh herbs makes even a simple salad noticeably more fragrant."
+      ]
+    }
+  },
+  "teplyi-salat-s-pechenyu": {
+    "kk": {
+      "name": "Тауық бауыры мен сәбізі бар жылы салат",
+      "steps": [
+        "Сәбізді жұқа жолақтап турап, жұмсарғанша қуырыңыз.",
+        "Бауырды жолақтап турап, бөлек 5 минут қуырыңыз.",
+        "Жылы күйінде араластырып, бірден дастарханға тартыңыз."
+      ],
+      "tips": [
+        "Салатты міндетті түрде жылы күйінде беріңіз — сол кезде бауыр жұмсақ болып қалады."
+      ]
+    },
+    "en": {
+      "name": "Warm Chicken Liver and Carrot Salad",
+      "steps": [
+        "Cut the carrot into thin strips and fry until soft.",
+        "Cut the liver into strips and fry it separately for 5 minutes.",
+        "Mix while still warm and serve immediately."
+      ],
+      "tips": [
+        "Serve the salad warm — this keeps the liver tender."
+      ]
+    }
+  },
+  "yabloko-pechenoe-s-koritsei": {
+    "kk": {
+      "name": "Дәмбалмен пісірілген алма",
+      "steps": [
+        "Алманың өзегін түбіне дейін тесіп жібермей кесіп алыңыз.",
+        "Балмен құйып, дәмдеуіштер жиынтығындағы дәмбалмен себіңіз.",
+        "180°C-де жұмсарғанша 15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Мұндай алма - балалар үшін сатылымдағы тәттілерге арзан әрі тиімді балама."
+      ]
+    },
+    "en": {
+      "name": "Baked apple with cinnamon",
+      "steps": [
+        "Cut out the apple's core without cutting all the way through.",
+        "Drizzle with honey and sprinkle with cinnamon from the spice set.",
+        "Bake at 180°C for 15 minutes until soft."
+      ],
+      "tips": [
+        "This baked apple is a good budget-friendly alternative to store-bought sweets for kids."
+      ]
+    }
+  },
+  "grusha-pechenaya-s-medom": {
+    "kk": {
+      "name": "Балмен пісірілген алмұрт",
+      "steps": [
+        "Алмұртты екіге бөліп, тұқым бөлігін алып тастаңыз.",
+        "Балмен құйыңыз.",
+        "180°C-де 12–15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Тым жұмсақ емес алмұртты таңдаңыз - олар пісіру кезінде пішінін жақсырақ сақтайды."
+      ]
+    },
+    "en": {
+      "name": "Baked pear with honey",
+      "steps": [
+        "Cut the pear in half and remove the core.",
+        "Drizzle with honey.",
+        "Bake at 180°C for 12-15 minutes."
+      ],
+      "tips": [
+        "Choose pears that aren't too soft - they hold their shape better when baked."
+      ]
+    }
+  },
+  "sendvich-s-syrom-i-ogurtsom": {
+    "kk": {
+      "name": "Ірімшік пен қиярлы сэндвич",
+      "steps": [
+        "Нанды сары маймен жағыңыз.",
+        "Ірімшік пен жұқа кесілген қиярды қойыңыз."
+      ],
+      "tips": [
+        "Жұмысқа немесе оқуға алып жүруге ыңғайлы - уатылмайды."
+      ]
+    },
+    "en": {
+      "name": "Cheese and cucumber sandwich",
+      "steps": [
+        "Spread butter on the bread.",
+        "Top with cheese and thinly sliced cucumber."
+      ],
+      "tips": [
+        "Convenient to take to work or school - it doesn't crumble."
+      ]
+    }
+  },
+  "fruktovyi-salat": {
+    "kk": {
+      "name": "Жеміс салаты",
+      "steps": [
+        "Барлық жемісті кубик етіп кесіңіз.",
+        "Араластырып, бірден дастарханға тартыңыз."
+      ],
+      "tips": [
+        "Лимон сөлімен шашыратыңыз - жемістер ұзағырақ қарайып кетпейді."
+      ]
+    },
+    "en": {
+      "name": "Fruit salad",
+      "steps": [
+        "Dice all the fruit.",
+        "Mix and serve immediately."
+      ],
+      "tips": [
+        "Drizzle with lemon juice - the fruit will stay fresh-looking longer without browning."
+      ]
+    }
+  },
+  "stakan-kefira": {
+    "kk": {
+      "name": "Бір стакан кефир",
+      "steps": [
+        "Кефирді стаканға құйып, салқын күйінде беріңіз."
+      ],
+      "tips": [
+        "Ұйықтар алдындағы жеңіл тағам - бюджетке дерлік салмақ салмайды."
+      ]
+    },
+    "en": {
+      "name": "A glass of kefir",
+      "steps": [
+        "Pour the kefir into a glass and serve chilled."
+      ],
+      "tips": [
+        "A light snack before bed - it barely costs anything."
+      ]
+    }
+  },
+  "tost-s-varenyem": {
+    "kk": {
+      "name": "Тосапты тост",
+      "steps": [
+        "Нанды тостерде қызарғанша қуырыңыз.",
+        "Тосаппен жағыңыз."
+      ],
+      "tips": [
+        "Дерлік еш күш жұмсамай жасалатын тез тәтті тағам."
+      ]
+    },
+    "en": {
+      "name": "Toast with jam",
+      "steps": [
+        "Toast the bread until golden in a toaster.",
+        "Spread with jam."
+      ],
+      "tips": [
+        "A quick sweet snack that takes almost no effort."
+      ]
+    }
+  },
+  "orehovo-suhofruktovaya-smes": {
+    "kk": {
+      "name": "Жаңғақ-құрғақ жеміс қоспасы",
+      "steps": [
+        "Жаңғақ пен құрғақ жемісті бір порциялық ыдысқа араластырыңыз."
+      ],
+      "tips": [
+        "Бірнеше күнге жететіндей бірден кішкентай пакеттерге бөліп салыңыз - алып жүруге ыңғайлы."
+      ]
+    },
+    "en": {
+      "name": "Nut and dried fruit mix",
+      "steps": [
+        "Mix nuts and dried fruit in one portioned container."
+      ],
+      "tips": [
+        "Divide it into small bags for several days at once - convenient to take with you."
+      ]
+    }
+  },
+  "morkovnye-palochki-s-souse": {
+    "kk": {
+      "name": "Йогурт соусымен сәбіз таяқшалары",
+      "steps": [
+        "Сәбізді ұзын таяқшалар етіп кесіңіз.",
+        "Йогуртты ұсақталған сарымсақпен араластырыңыз.",
+        "Сәбізді батыруға арналған соуспен бірге беріңіз."
+      ],
+      "tips": [
+        "Балаға көкөністерді пісірмей-ақ жегізудің жақсы тәсілі."
+      ]
+    },
+    "en": {
+      "name": "Carrot sticks with yogurt sauce",
+      "steps": [
+        "Cut the carrot into long sticks.",
+        "Mix yogurt with finely crushed garlic.",
+        "Serve the carrots with the sauce for dipping."
+      ],
+      "tips": [
+        "A good way to get a child to eat vegetables without any cooking."
+      ]
+    }
+  },
+  "tvorozhnyi-krem-s-yagodami": {
+    "kk": {
+      "name": "Жидекті сүзбе кремі",
+      "steps": [
+        "Жидекті сәл жібітіп алыңыз.",
+        "Сүзбе, жидек және қантты блендерде біркелкі болғанша араластырыңыз."
+      ],
+      "tips": [
+        "Блендер болмаса, жидекті шанышқымен езіңіз - крем түйіршіктірек болады, бірақ дәмі кем түспейді."
+      ]
+    },
+    "en": {
+      "name": "Cottage cheese cream with berries",
+      "steps": [
+        "Thaw the berries slightly.",
+        "Blend the cottage cheese, berries, and sugar until smooth."
+      ],
+      "tips": [
+        "Without a blender, mash the berries with a fork - the cream will be a bit grainier but just as tasty."
+      ]
+    }
+  },
+  "koktel-molochno-bananovyi": {
+    "kk": {
+      "name": "Сүтті-банан коктейлі",
+      "steps": [
+        "Бананды кесектерге бөліп кесіңіз.",
+        "Сүт пен қантпен бірге блендерде біркелкі болғанша араластырыңыз."
+      ],
+      "tips": [
+        "Суық коктейль үшін тоңазытқыштан шыққан сүтті тікелей пайдаланыңыз."
+      ]
+    },
+    "en": {
+      "name": "Milk and banana cocktail",
+      "steps": [
+        "Cut the banana into pieces.",
+        "Blend with milk and sugar until smooth."
+      ],
+      "tips": [
+        "For a cold drink, use milk straight from the fridge."
+      ]
+    }
+  },
+  "smuzi-yagodnyi": {
+    "kk": {
+      "name": "Жидекті смузи",
+      "steps": [
+        "Жидекті сәл жібітіп алыңыз.",
+        "Йогурт пен балмен бірге блендерде біркелкі болғанша араластырыңыз."
+      ],
+      "tips": [
+        "Мұздатылған жидек смузиге мұзсыз-ақ салқын әрі қою құрылым береді."
+      ]
+    },
+    "en": {
+      "name": "Berry smoothie",
+      "steps": [
+        "Thaw the berries slightly.",
+        "Blend with yogurt and honey until smooth."
+      ],
+      "tips": [
+        "Frozen berries give the smoothie a pleasant cold thickness without needing ice."
+      ]
+    }
+  },
+  "syrnaya-tarelka-s-hlebom": {
+    "kk": {
+      "name": "Нанмен ірімшік тақтасы",
+      "steps": [
+        "Ірімшікті кішкентай кесектерге кесіңіз.",
+        "Кесілген нанмен бірге беріңіз."
+      ],
+      "tips": [
+        "Пісірместен жасалатын қарапайым әрі тойымды тағам."
+      ]
+    },
+    "en": {
+      "name": "Cheese plate with bread",
+      "steps": [
+        "Cut the cheese into small pieces.",
+        "Serve with sliced bread."
+      ],
+      "tips": [
+        "A simple, filling snack with no cooking required."
+      ]
+    }
+  },
+  "yaitso-vkrutuyu": {
+    "kk": {
+      "name": "Қатты пісірілген жұмыртқа",
+      "steps": [
+        "Жұмыртқаны салқын суға салып, қайнатыңыз.",
+        "Қайнағаннан кейін 8–9 минут пісіріңіз.",
+        "Салқын суда суытып, жеуден бұрын тұздаңыз."
+      ],
+      "tips": [
+        "Ең арзан нәруыз тағамы - бірден 5–6 данасын бірнеше күнге пісіріп алыңыз."
+      ]
+    },
+    "en": {
+      "name": "Hard-boiled egg",
+      "steps": [
+        "Cover the eggs with cold water and bring to a boil.",
+        "Boil for 8-9 minutes after it starts boiling.",
+        "Cool in cold water and salt before eating."
+      ],
+      "tips": [
+        "The cheapest protein snack - boil 5-6 eggs at once to last several days."
+      ]
+    }
+  },
+  "tykva-pechenaya-s-medom": {
+    "kk": {
+      "name": "Балмен пісірілген асқабақ",
+      "steps": [
+        "Асқабақты бөліктерге кесіп, табаққа жайыңыз.",
+        "Балмен құйыңыз.",
+        "190°C-де жұмсарғанша 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Асқабақ - күз мен қыста тәтті тағам жасаудың ең арзан негіздерінің бірі."
+      ]
+    },
+    "en": {
+      "name": "Baked pumpkin with honey",
+      "steps": [
+        "Cut the pumpkin into wedges and place on a baking tray.",
+        "Drizzle with honey.",
+        "Bake at 190°C for 20-25 minutes until soft."
+      ],
+      "tips": [
+        "Pumpkin is one of the cheapest bases for a sweet snack in autumn and winter."
+      ]
+    }
+  },
+  "chesnochnye-grenki": {
+    "kk": {
+      "name": "Сарымсақты қытырлақ нан",
+      "steps": [
+        "Нанды кішкентай кесектерге кесіңіз.",
+        "Майды ұсақталған сарымсақпен араластырып, нанды майлаңыз.",
+        "Пешке 200°C-де қытырлақ болғанша 7–8 минут құрғатыңыз."
+      ],
+      "tips": [
+        "Сатылымдағы крутондардың орнына сорпаға қосуға тамаша."
+      ]
+    },
+    "en": {
+      "name": "Garlic croutons",
+      "steps": [
+        "Cut the bread into small pieces.",
+        "Mix butter with finely crushed garlic and spread onto the bread.",
+        "Dry in the oven at 200°C for 7-8 minutes until crispy."
+      ],
+      "tips": [
+        "A great addition to soup instead of store-bought croutons."
+      ]
+    }
+  },
+  "suhariki-domashnie": {
+    "kk": {
+      "name": "Үйде жасалған крутон",
+      "steps": [
+        "Нанды кішкентай кубиктерге кесіңіз.",
+        "Майы мен тұзды қосып араластырыңыз.",
+        "Пешке 180°C-де қытырлақ болғанша 10 минут құрғатыңыз."
+      ],
+      "tips": [
+        "Сәл қуаңданған нанды тастамаудың тамаша тәсілі."
+      ]
+    },
+    "en": {
+      "name": "Homemade croutons",
+      "steps": [
+        "Cut the bread into small cubes.",
+        "Mix with oil and salt.",
+        "Dry in the oven at 180°C for 10 minutes until crispy."
+      ],
+      "tips": [
+        "A great way to use up slightly stale bread instead of throwing it out."
+      ]
+    }
+  },
+  "iogurt-s-bananom-i-medom": {
+    "kk": {
+      "name": "Банан мен балы бар йогурт",
+      "steps": [
+        "Бананды дөңгелек етіп кесіңіз.",
+        "Йогурт пен балмен араластырыңыз."
+      ],
+      "tips": [
+        "Жаттығу алдында немесе одан кейін жеуге жақсы тойымды тағам."
+      ]
+    },
+    "en": {
+      "name": "Yogurt with banana and honey",
+      "steps": [
+        "Cut the banana into rounds.",
+        "Mix with yogurt and honey."
+      ],
+      "tips": [
+        "A good filling snack before or after a workout."
+      ]
+    }
+  },
+  "buterbrod-s-krabovymi-palochkami": {
+    "kk": {
+      "name": "Крабтық таяқша мен жұмыртқалы бутерброд",
+      "steps": [
+        "Жұмыртқаны пісіріп, суытып, ұсақтап турайыңыз.",
+        "Крабтық таяқшаларды ұсақтап кесіп, жұмыртқа мен майонезбен араластырыңыз.",
+        "Нанға жайыңыз."
+      ],
+      "tips": [
+        "Қоспаны тоңазытқышта бір тәулікке дейін сақтап, шығар алдында бутерброд жинауға болады."
+      ]
+    },
+    "en": {
+      "name": "Sandwich with crab sticks and egg",
+      "steps": [
+        "Boil the egg, cool it, and chop finely.",
+        "Finely chop the crab sticks and mix with the egg and mayonnaise.",
+        "Spread onto the bread."
+      ],
+      "tips": [
+        "The mixture can be kept in the fridge for up to a day, so you can assemble the sandwich right before heading out."
+      ]
+    }
+  },
+  "redis-s-maslom-i-solyu": {
+    "kk": {
+      "name": "Май мен тұзы бар редиска",
+      "steps": [
+        "Редискені жуып, сүртіп кептіріңіз, қалауыңыз бойынша екіге бөліп кесіңіз.",
+        "Батыруға арналған сары май мен тұзбен бірге беріңіз."
+      ],
+      "tips": [
+        "Әдеттен тыс, бірақ өте арзан және қытырлақ үйлесім."
+      ]
+    },
+    "en": {
+      "name": "Radish with butter and salt",
+      "steps": [
+        "Wash and dry the radish, and cut in half if you like.",
+        "Serve with butter and salt for dipping."
+      ],
+      "tips": [
+        "An unusual but very budget-friendly and crunchy combination."
+      ]
+    }
+  },
+  "pechenye-ovsyanoe-domashnee": {
+    "kk": {
+      "name": "Үйде пісірілген сұлы печенье",
+      "steps": [
+        "Жұмсартылған сары майды қант пен жұмыртқамен шайқаңыз.",
+        "Сұлы жармасын, ұн мен қамыр көтергішті қосып, қамыр илеңіз.",
+        "Қасықпен табаққа салып, 180°C-та 15–18 минут пісіріңіз."
+      ],
+      "tips": [
+        "Печенье пештен шыққаннан кейін де қатая береді — жұмсақ текстураны ұнатсаңыз, артық уақыт ұстамаңыз."
+      ]
+    },
+    "en": {
+      "name": "Homemade oatmeal cookies",
+      "steps": [
+        "Beat the softened butter with sugar and egg.",
+        "Add the oats, flour and baking powder, and knead the dough.",
+        "Spoon onto a baking tray and bake at 180°C for 15–18 minutes."
+      ],
+      "tips": [
+        "Cookies keep firming up after baking — don't overbake if you like a soft texture."
+      ]
+    }
+  },
+  "keks-na-kefire": {
+    "kk": {
+      "name": "Кефирлі кекс",
+      "steps": [
+        "Жұмыртқаны қантпен шайқап, кефир мен сары майды қосыңыз.",
+        "Қамыр көтергіші бар ұнды себіп, біркелкі болғанша араластырыңыз.",
+        "Қалыпқа құйып, 180°C-та 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Дайындығын ағаш таяқшамен тексеріңіз — ол құрғақ болып шығуы керек."
+      ]
+    },
+    "en": {
+      "name": "Kefir cake",
+      "steps": [
+        "Beat the eggs with sugar, then add the kefir and butter.",
+        "Stir in the flour with baking powder and mix until smooth.",
+        "Pour into a baking pan and bake at 180°C for 35–40 minutes."
+      ],
+      "tips": [
+        "Check for doneness with a wooden skewer — it should come out dry."
+      ]
+    }
+  },
+  "sharlotka-s-yablokami": {
+    "kk": {
+      "name": "Алмалы шарлотка",
+      "steps": [
+        "Алманы жұқа тілімдерге кесіп, майланған қалыпқа салыңыз.",
+        "Жұмыртқаны қантпен қалың көбік түзілгенше шайқап, ұн мен қамыр көтергішті қосыңыз.",
+        "Алманың үстіне қамырды құйып, 180°C-та 35–40 минут пісіріңіз."
+      ],
+      "tips": [
+        "Жұмыртқаны әдеттегіден ұзағырақ шайқаңыз — осылай шарлотка қамыр көтергішін көбейтпей-ақ жоғары көтеріледі."
+      ]
+    },
+    "en": {
+      "name": "Apple charlotte",
+      "steps": [
+        "Cut the apples into thin slices and arrange them in a greased baking pan.",
+        "Beat the eggs with sugar until thick and foamy, then add the flour and baking powder.",
+        "Pour the batter over the apples and bake at 180°C for 35–40 minutes."
+      ],
+      "tips": [
+        "Beat the eggs longer than usual — this helps the charlotte rise higher without extra baking powder."
+      ]
+    }
+  },
+  "bulochki-s-izyumom": {
+    "kk": {
+      "name": "Мейізді бөлке",
+      "steps": [
+        "Сүтті жылытып, ашытқы мен қантты ерітіп, 10 минутқа қалдырыңыз.",
+        "Жұмыртқа, сары май және ұн қосып, қамыр илеп, 50–60 минут көтерілуге қалдырыңыз.",
+        "Мейізді қосып араластырып, бөлке пішіндеп, 180°C-та 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Пішіндеу алдында қамыр екі есе көтерілуі керек — бұл кезеңді асықтырмаңыз."
+      ]
+    },
+    "en": {
+      "name": "Raisin buns",
+      "steps": [
+        "Warm the milk, dissolve the yeast and sugar in it, and let stand for 10 minutes.",
+        "Add the egg, butter and flour, knead the dough, and let it rise for 50–60 minutes.",
+        "Mix in the raisins, shape into buns, and bake at 180°C for 20–25 minutes."
+      ],
+      "tips": [
+        "The dough should double in size before shaping — don't rush this stage."
+      ]
+    }
+  },
+  "pirozhki-s-kapustoi-pechenye": {
+    "kk": {
+      "name": "Пештен пісірілген қырыққабат пирожкісі",
+      "steps": [
+        "Ұн, сүт, ашытқы және жұмыртқадан ашытқылы қамыр илеп, бір сағат көтерілуге қалдырыңыз.",
+        "Қырыққабатты уатып, пиязбен бірге майда 15 минут қуырып, суытыңыз.",
+        "Қамырды бөліктерге бөліп, қырыққабатпен толтырып, пирожки пішіндеп, 190°C-та 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Пирожкіні қалыптастырмас бұрын толтырманы міндетті түрде суытыңыз — ыстық толтырма қамырды жыртады."
+      ]
+    },
+    "en": {
+      "name": "Baked cabbage pirozhki",
+      "steps": [
+        "Knead a yeast dough from flour, milk, yeast and egg, and let it rise for an hour.",
+        "Shred the cabbage, braise it with onion in oil for 15 minutes, and let it cool.",
+        "Divide the dough into pieces, fill with the cabbage, shape into pirozhki, and bake at 190°C for 20–25 minutes."
+      ],
+      "tips": [
+        "Be sure to cool the filling before shaping the pirozhki — hot filling tears the dough."
+      ]
+    }
+  },
+  "pirozhki-s-kartofelem-pechenye": {
+    "kk": {
+      "name": "Пештен пісірілген картоп пирожкісі",
+      "steps": [
+        "Ұн, сүт, ашытқы және жұмыртқадан ашытқылы қамыр илеп, бір сағат көтерілуге қалдырыңыз.",
+        "Картопты пісіріп, қуырылған пиязбен бірге езіп пюре жасаңыз.",
+        "Қамырды бөліктерге бөліп, картоп пюресімен толтырып, 190°C-та 20–25 минут пісіріңіз."
+      ],
+      "tips": [
+        "Пирожкіге ең арзан толтырма — апта соңында жақсы көмектеседі."
+      ]
+    },
+    "en": {
+      "name": "Baked potato pirozhki",
+      "steps": [
+        "Knead a yeast dough from flour, milk, yeast and egg, and let it rise for an hour.",
+        "Boil the potatoes and mash them into a puree with fried onion.",
+        "Divide the dough, fill with mashed potato, and bake at 190°C for 20–25 minutes."
+      ],
+      "tips": [
+        "The most budget-friendly pirozhki filling — a lifesaver at the end of the week."
+      ]
+    }
+  },
+  "vatrushki-s-tvorogom": {
+    "kk": {
+      "name": "Сүзбелі ватрушка",
+      "steps": [
+        "Ұн, сүт, ашытқы, жұмыртқа және қанттың жартысынан ашытқылы қамыр илеп, бір сағат көтерілуге қалдырыңыз.",
+        "Сүзбені қалған қант пен жұмыртқамен араластырыңыз.",
+        "Ортасы ойық дәмдіш пішіндеп, үстіне сүзбе салыңыз, аздап тосап қосып, 190°C-та 18–20 минут пісіріңіз."
+      ],
+      "tips": [
+        "Толтырма үшін ойықты стаканмен жасаңыз — сонда барлық ватрушка бірдей болады."
+      ]
+    },
+    "en": {
+      "name": "Cottage cheese vatrushki",
+      "steps": [
+        "Knead a yeast dough from flour, milk, yeast, egg and half the sugar, and let it rise for an hour.",
+        "Mix the cottage cheese with the remaining sugar and egg.",
+        "Shape flat buns with a dimple in the center, fill with cottage cheese, add a little jam on top, and bake at 190°C for 18–20 minutes."
+      ],
+      "tips": [
+        "Make the indentation for the filling with a glass — this way all the vatrushki turn out the same size."
+      ]
+    }
+  },
+  "pesochnoe-pechenye-prostoe": {
+    "kk": {
+      "name": "Қарапайым құм печеньесі",
+      "steps": [
+        "Жұмсартылған сары майды қант пен ваниль қантымен үгітіп араластырыңыз.",
+        "Жұмыртқа мен ұнды қосып, қамырды тез илеп, 15 минутқа тоңазытқышқа қойыңыз.",
+        "Қамырды жайып, қалыпшалармен кесіп алып, 180°C-та 12–15 минут пісіріңіз."
+      ],
+      "tips": [
+        "Сары майды қыздырып жібермеңіз — суық қамыр пісіру кезінде пішінін жақсырақ сақтайды."
+      ]
+    },
+    "en": {
+      "name": "Simple shortbread cookies",
+      "steps": [
+        "Cream the softened butter with sugar and vanilla sugar.",
+        "Add the egg and flour, quickly knead the dough, and chill it for 15 minutes.",
+        "Roll out, cut out shapes with cookie cutters, and bake at 180°C for 12–15 minutes."
+      ],
+      "tips": [
+        "Don't let the butter get too warm — cold dough holds its shape better while baking."
+      ]
+    }
+  },
+  "pirog-s-tykvoi": {
+    "kk": {
+      "name": "Асқабақты пирог",
+      "steps": [
+        "Асқабақты ұсақ текшелеп кесіңіз немесе үгіп алыңыз.",
+        "Жұмыртқаны қант пен сары маймен шайқап, қамыр көтергіші бар ұн мен асқабақты қосыңыз.",
+        "Қалыпқа құйып, 180°C-та 40–45 минут пісіріңіз."
+      ],
+      "tips": [
+        "Асқабақты алдын ала қабығынан аршудың қажеті жоқ — пісірілгеннен кейін ол жұмсақ әрі байқалмайтын болады."
+      ]
+    },
+    "en": {
+      "name": "Pumpkin pie",
+      "steps": [
+        "Cut the pumpkin into small cubes or grate it.",
+        "Beat the eggs with sugar and butter, then add the flour with baking powder and the pumpkin.",
+        "Pour into a baking pan and bake at 180°C for 40–45 minutes."
+      ],
+      "tips": [
+        "You don't need to peel the pumpkin beforehand — after baking the skin softens and becomes unnoticeable."
+      ]
+    }
+  },
+  "lepeshki-na-skovorode": {
+    "kk": {
+      "name": "Ашытқысыз таба лепёшкасы",
+      "steps": [
+        "Кефирді содамен араластырып, 2 минут тұрсын.",
+        "Ұн мен тұз қосып, жұмсақ қамыр илеңіз.",
+        "Лепёшкаларды жайып, құрғақ немесе аздап майланған табада екі жағынан 2–3 минуттан қуырыңыз."
+      ],
+      "tips": [
+        "Пешсіз және ашытқысыз — сатылымдағы нанға жылдам балама."
+      ]
+    },
+    "en": {
+      "name": "No-yeast skillet flatbread",
+      "steps": [
+        "Mix the kefir with baking soda and let it stand for 2 minutes.",
+        "Add the flour and salt, and knead a soft dough.",
+        "Roll out flatbreads and fry in a dry or lightly oiled skillet for 2–3 minutes on each side."
+      ],
+      "tips": [
+        "No oven or yeast needed — a quick substitute for store-bought bread."
+      ]
+    }
+  },
+  "keks-shokoladnyi": {
+    "kk": {
+      "name": "Шоколадты кекс",
+      "steps": [
+        "Жұмыртқаны қантпен шайқап, кефир мен сары майды қосыңыз.",
+        "Ұн, какао ұнтағы мен қамыр көтергішті себіп, біркелкі болғанша араластырыңыз.",
+        "Қалыпқа құйып, 180°C-та 40–45 минут пісіріңіз."
+      ],
+      "tips": [
+        "Үйде пісірілген шоколадты кекс сол мөлшердегі дүкен тортынан бірнеше есе арзанға түседі."
+      ]
+    },
+    "en": {
+      "name": "Chocolate cake",
+      "steps": [
+        "Beat the eggs with sugar, then add the kefir and butter.",
+        "Stir in the flour, cocoa powder and baking powder, and mix until smooth.",
+        "Pour into a baking pan and bake at 180°C for 40–45 minutes."
+      ],
+      "tips": [
+        "A homemade chocolate cake costs several times less than a store-bought cake for the same number of servings."
+      ]
+    }
+  }
+}

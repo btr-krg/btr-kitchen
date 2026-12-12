@@ -1,0 +1,4100 @@
+[
+  {
+    "id": "ovsyanka-na-moloke",
+    "name": "Овсяная каша на молоке",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "ovsyanye-hlopya", "amount": 50 },
+      { "productId": "moloko", "amount": 200 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["микроволновка"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Молоко влить в кастрюлю, довести до кипения.",
+      "Всыпать хлопья, соль и сахар, перемешать.",
+      "Варить 5–7 минут на слабом огне, помешивая."
+    ],
+    "tips": ["Если каша загустела слишком сильно, разбавьте горячим молоком или водой."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "ovsyanka-na-vode-s-yablokom",
+    "name": "Овсяная каша на воде с яблоком",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "ovsyanye-hlopya", "amount": 50 },
+      { "productId": "yabloki", "amount": 80 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["микроволновка"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Яблоко нарезать мелкими кубиками.",
+      "Хлопья залить водой, добавить яблоко и сахар.",
+      "Варить 7 минут, помешивая, до мягкости."
+    ],
+    "tips": ["Добавьте щепотку корицы из набора специй — вкус станет ярче почти бесплатно."],
+    "tags": ["бюджетное", "быстрое", "детское", "постное"]
+  },
+  {
+    "id": "grechnevaya-kasha-na-moloke",
+    "name": "Гречневая каша на молоке",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "grechka", "amount": 60 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "maslo-slivochnoe", "amount": 5 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Гречку промыть, залить водой 1:2, варить 10 минут.",
+      "Влить молоко, добавить сахар и соль, варить ещё 5–7 минут.",
+      "Снять с огня, положить масло, дать настояться 5 минут."
+    ],
+    "tips": ["Сварите сразу двойную порцию — остывшую гречку легко разогреть утром следующего дня."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "risovaya-kasha-s-medom",
+    "name": "Рисовая каша на молоке с мёдом",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "ris", "amount": 50 },
+      { "productId": "moloko", "amount": 200 },
+      { "productId": "med", "amount": 15 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Рис промыть, залить молоком и небольшим количеством воды.",
+      "Варить на слабом огне 15–18 минут, помешивая, чтобы не пригорело.",
+      "Снять с огня, добавить мёд перед подачей."
+    ],
+    "tips": ["Мёд класть именно в тёплую, а не кипящую кашу — так сохранится больше вкуса."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "pshennaya-kasha-s-tykvoi",
+    "name": "Пшённая каша на молоке с тыквой",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "psheno", "amount": 55 },
+      { "productId": "tykva", "amount": 100 },
+      { "productId": "moloko", "amount": 180 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "maslo-slivochnoe", "amount": 5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Тыкву нарезать мелким кубиком и отварить в молоке 10 минут.",
+      "Пшено промыть горячей водой несколько раз, всыпать в кастрюлю.",
+      "Варить 15 минут на слабом огне, в конце добавить сахар и масло."
+    ],
+    "tips": ["Пшено обязательно промывайте горячей водой — иначе каша будет горчить."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "mannaya-kasha-klassicheskaya",
+    "name": "Манная каша классическая",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "manka", "amount": 35 },
+      { "productId": "moloko", "amount": 220 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "maslo-slivochnoe", "amount": 5 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Молоко довести до кипения, добавить сахар и соль.",
+      "Тонкой струйкой всыпать манку, постоянно помешивая венчиком, чтобы не было комков.",
+      "Варить 3–4 минуты, снять с огня, добавить масло."
+    ],
+    "tips": ["Всыпайте манку только в кипящее молоко тонкой струйкой — это главный секрет каши без комков."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "perlovaya-kasha-na-moloke",
+    "name": "Перловая каша на молоке",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "perlovka", "amount": 60 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "maslo-slivochnoe", "amount": 5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 45,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Перловку промыть и замочить в воде на 20–30 минут (если есть время).",
+      "Отварить в воде 30 минут до мягкости.",
+      "Влить молоко и сахар, варить ещё 5 минут, добавить масло."
+    ],
+    "tips": ["Замоченная заранее перловка варится почти в два раза быстрее."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "bulgur-na-moloke-s-kuragoi",
+    "name": "Булгур на молоке с мёдом и курагой",
+    "mealTypes": ["завтрак"],
+    "category": "каша",
+    "ingredients": [
+      { "productId": "bulgur", "amount": 50 },
+      { "productId": "moloko", "amount": 180 },
+      { "productId": "kuraga", "amount": 20 },
+      { "productId": "med", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Курагу мелко нарезать.",
+      "Булгур залить молоком, довести до кипения и варить 12–15 минут.",
+      "Добавить курагу, снять с огня, перед подачей полить мёдом."
+    ],
+    "tips": ["Курагу можно заранее залить тёплой водой на 10 минут — станет мягче."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "yaichnitsa-iz-dvuh-yaits",
+    "name": "Яичница из двух яиц",
+    "mealTypes": ["завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 7,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Разогреть масло на сковороде.",
+      "Разбить яйца на сковороду, посолить.",
+      "Готовить 3–5 минут на среднем огне до желаемой степени готовности желтка."
+    ],
+    "tips": ["Солите белок, а не желток — так он не покроется белыми пятнами."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "omlet-s-molokom",
+    "name": "Омлет с молоком",
+    "mealTypes": ["завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "moloko", "amount": 50 },
+      { "productId": "maslo-podsolnechnoe", "amount": 5 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["микроволновка"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Яйца взбить с молоком и солью вилкой до однородности.",
+      "Вылить на разогретую сковороду с маслом.",
+      "Готовить на слабом огне под крышкой 5–6 минут."
+    ],
+    "tips": ["Крышка на сковороде — секрет пышного омлета без лишнего масла."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "omlet-s-syrom-i-zelenyu",
+    "name": "Омлет с сыром и зеленью",
+    "mealTypes": ["завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "moloko", "amount": 40 },
+      { "productId": "syr", "amount": 30 },
+      { "productId": "zelen", "amount": 0.3 },
+      { "productId": "maslo-podsolnechnoe", "amount": 5 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Яйца взбить с молоком и солью.",
+      "Сыр натереть, зелень мелко порубить.",
+      "Вылить яйца на сковороду, через минуту посыпать сыром и зеленью, готовить под крышкой 5 минут."
+    ],
+    "tips": ["Сыр добавляйте не сразу — иначе он пригорит снизу, пока верх не схватился."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "varenye-yaitsa-s-hlebom",
+    "name": "Варёные яйца с хлебом и маслом",
+    "mealTypes": ["завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "maslo-slivochnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Яйца залить холодной водой, довести до кипения.",
+      "Варить 7–9 минут для сваренных вкрутую яиц.",
+      "Остудить, почистить, подать с хлебом и маслом."
+    ],
+    "tips": ["Если сразу после варки опустить яйца в холодную воду, они легче чистятся."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "buterbrod-s-syrom-i-maslom",
+    "name": "Бутерброд с сыром и маслом",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "syr", "amount": 30 }
+    ],
+    "appliances": ["тостер"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["сковорода", "плита_электро"]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Хлеб слегка подрумянить в тостере.",
+      "Намазать маслом, положить сыр."
+    ],
+    "tips": ["Без тостера хлеб можно подрумянить на сухой сковороде по 1 минуте с каждой стороны."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "buterbrod-s-yaitsom-i-zelenyu",
+    "name": "Бутерброд с яйцом и зеленью",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "maionez", "amount": 10 },
+      { "productId": "zelen", "amount": 0.3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Яйцо отварить вкрутую, остудить и порубить.",
+      "Смешать с майонезом и мелко порезанной зеленью.",
+      "Выложить на хлеб."
+    ],
+    "tips": ["Сварите сразу 4–5 яиц на несколько завтраков — хранятся в холодильнике до 3 дней."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "syrniki-klassicheskie",
+    "name": "Сырники классические",
+    "mealTypes": ["завтрак", "полдник"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "tvorog-5-9", "amount": 200 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "muka-1-sorta", "amount": 40 },
+      { "productId": "sahar", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["аэрогриль"]],
+    "cookTimeMin": 20,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Творог размять с яйцом и сахаром, добавить половину муки, замесить тесто.",
+      "Сформировать шарики, обвалять в оставшейся муке.",
+      "Обжарить на среднем огне по 3 минуты с каждой стороны под крышкой."
+    ],
+    "tips": ["Если тесто липнет к рукам, смочите руки холодной водой, а не добавляйте лишнюю муку."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "bliny-na-moloke",
+    "name": "Блины на молоке",
+    "mealTypes": ["завтрак", "полдник"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 120 },
+      { "productId": "moloko", "amount": 300 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "sahar", "amount": 15 },
+      { "productId": "sol", "amount": 2 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Смешать яйца, сахар, соль и половину молока.",
+      "Всыпать муку, размешать без комков, влить оставшееся молоко и масло.",
+      "Выпекать на раскалённой сковороде по 1 минуте с каждой стороны."
+    ],
+    "tips": ["Первой блин комом — сковороду нужно хорошо прогреть перед первой порцией теста."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "oladyi-na-kefire",
+    "name": "Оладьи на кефире",
+    "mealTypes": ["завтрак", "полдник"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "kefir-2-3", "amount": 250 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sahar", "amount": 20 },
+      { "productId": "soda-pischevaya", "amount": 3 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Кефир смешать с содой, оставить на 2 минуты, пока не появится пена.",
+      "Добавить яйцо и сахар, всыпать муку, размешать до густоты сметаны.",
+      "Жарить ложкой на среднем огне по 2 минуты с каждой стороны."
+    ],
+    "tips": ["Соду обязательно гасите кефиром заранее — так оладьи получатся пышнее."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "tvorog-so-smetanoi-i-medom",
+    "name": "Творог со сметаной и мёдом",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "tvorog-5-9", "amount": 150 },
+      { "productId": "smetana", "amount": 30 },
+      { "productId": "med", "amount": 15 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 3,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": ["Смешать творог со сметаной и мёдом."],
+    "tips": ["Мёд можно заменить ложкой варенья — тоже вкусно и дешевле."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "tvorog-s-bananom",
+    "name": "Творог с бананом",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "tvorog-5-9", "amount": 150 },
+      { "productId": "banany", "amount": 80 },
+      { "productId": "sahar", "amount": 10 }
+    ],
+    "appliances": ["блендер"],
+    "applianceAlternatives": [[]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Банан размять вилкой или измельчить блендером.",
+      "Смешать с творогом и сахаром."
+    ],
+    "tips": ["Без блендера банан легко размять обычной вилкой — результат почти такой же."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "iogurt-s-kuragoi-i-orehami",
+    "name": "Йогурт с курагой и орехами",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "iogurt-naturalnyi", "amount": 150 },
+      { "productId": "kuraga", "amount": 20 },
+      { "productId": "orehi-gretskie", "amount": 15 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 3,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Курагу нарезать мелкими кусочками.",
+      "Смешать йогурт, курагу и измельчённые орехи."
+    ],
+    "tips": ["Орехи кладите перед подачей, а не заранее — так они останутся хрустящими."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "tosty-s-maslom-i-medom",
+    "name": "Тосты с маслом и мёдом",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "med", "amount": 15 }
+    ],
+    "appliances": ["тостер"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["духовка"]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Хлеб подрумянить в тостере.",
+      "Смазать маслом, сверху полить мёдом."
+    ],
+    "tips": ["Горячий тост слегка растапливает мёд — получается ароматнее."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "molochnaya-vermishel",
+    "name": "Молочная вермишель",
+    "mealTypes": ["завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "makarony-rozhki", "amount": 60 },
+      { "productId": "moloko", "amount": 250 },
+      { "productId": "sahar", "amount": 15 },
+      { "productId": "maslo-slivochnoe", "amount": 5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 15,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Молоко довести до кипения, посолить слегка и добавить сахар.",
+      "Всыпать макароны, варить на слабом огне 8–10 минут, помешивая.",
+      "Добавить масло перед подачей."
+    ],
+    "tips": ["Используйте мелкие макароны — рожки или паутинку, так получится более нежная текстура."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "grenki-s-yaitsom",
+    "name": "Гренки с яйцом (французские тосты)",
+    "mealTypes": ["завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 80 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "moloko", "amount": 50 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Яйцо взбить с молоком и сахаром.",
+      "Обмакнуть ломтики хлеба в смесь.",
+      "Обжарить на среднем огне по 2 минуты с каждой стороны до золотистой корочки."
+    ],
+    "tips": ["Берите слегка подсохший хлеб — он лучше впитывает смесь и не разваливается."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "zapekanka-tvorozhnaya",
+    "name": "Запеканка творожная",
+    "mealTypes": ["завтрак", "полдник"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "tvorog-5-9", "amount": 400 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "manka", "amount": 40 },
+      { "productId": "sahar", "amount": 50 },
+      { "productId": "izyum", "amount": 20 },
+      { "productId": "maslo-slivochnoe", "amount": 10 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 45,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Творог смешать с яйцами, сахаром и манкой, оставить на 10 минут набухнуть.",
+      "Добавить изюм, перемешать, выложить в смазанную маслом форму.",
+      "Выпекать при 180°C 35–40 минут до золотистой корочки."
+    ],
+    "tips": ["Дайте запеканке остыть в форме 10 минут — так она не развалится при нарезке."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "baursaki",
+    "name": "Баурсаки",
+    "mealTypes": ["завтрак", "полдник"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 300 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "drozhzhi-suhie", "amount": 5 },
+      { "productId": "sahar", "amount": 20 },
+      { "productId": "sol", "amount": 3 },
+      { "productId": "maslo-podsolnechnoe", "amount": 300 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["сковорода", "плита_электро"]],
+    "cookTimeMin": 90,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Молоко подогреть, растворить дрожжи, сахар и соль, дать постоять 10 минут.",
+      "Замесить тесто с мукой и яйцом, оставить подняться на 40–60 минут.",
+      "Разделить на шарики, обжарить во фритюре до золотистой корочки."
+    ],
+    "tips": ["Масла для фритюра нужно много, но большую его часть можно процедить и использовать повторно."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "kakao-s-molokom",
+    "name": "Какао с молоком",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "moloko", "amount": 200 },
+      { "productId": "kakao-poroshok", "amount": 10 },
+      { "productId": "sahar", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["микроволновка"]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Молоко подогреть почти до кипения.",
+      "Какао смешать с сахаром, развести небольшим количеством молока до пасты.",
+      "Влить оставшееся молоко, перемешать."
+    ],
+    "tips": ["Какао сначала разводите пастой — так не останется комочков."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "kofe-s-molokom",
+    "name": "Кофе с молоком",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "kofe-rastvorimyi", "amount": 4 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "sahar", "amount": 10 }
+    ],
+    "appliances": ["чайник"],
+    "applianceAlternatives": [["кастрюля", "плита_газ"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Вскипятить воду в чайнике.",
+      "Растворить кофе и сахар в небольшом количестве кипятка.",
+      "Добавить тёплое молоко."
+    ],
+    "tips": ["Молоко можно слегка подогреть отдельно — вкус будет мягче, чем с холодным."],
+    "tags": ["быстрое"]
+  },
+  {
+    "id": "chai-s-molokom",
+    "name": "Чай с молоком",
+    "mealTypes": ["завтрак", "перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "chai-chernyi", "amount": 3 },
+      { "productId": "moloko", "amount": 100 },
+      { "productId": "sahar", "amount": 10 }
+    ],
+    "appliances": ["чайник"],
+    "applianceAlternatives": [["кастрюля", "плита_газ"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Заварить чай кипятком, дать постоять 3–4 минуты.",
+      "Процедить, добавить тёплое молоко и сахар по вкусу."
+    ],
+    "tips": ["Казахский стиль — долить не кипяток, а именно тёплое молоко, тогда вкус мягче."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "kompot-iz-suhofruktov",
+    "name": "Компот из сухофруктов",
+    "mealTypes": ["перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "kuraga", "amount": 40 },
+      { "productId": "izyum", "amount": 20 },
+      { "productId": "sahar", "amount": 30 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Сухофрукты промыть, залить водой.",
+      "Довести до кипения, добавить сахар.",
+      "Варить на слабом огне 15 минут, дать остыть и настояться."
+    ],
+    "tips": ["Сварите сразу большую кастрюлю — компот хорошо хранится несколько дней в холодильнике."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "mors-iz-yagod",
+    "name": "Морс из замороженных ягод",
+    "mealTypes": ["перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "yagody-zamorozhennye", "amount": 100 },
+      { "productId": "sahar", "amount": 30 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Ягоды залить водой, довести до кипения.",
+      "Добавить сахар, варить 5 минут.",
+      "Остудить, при желании процедить от косточек."
+    ],
+    "tips": ["Разминайте ягоды деревянной ложкой прямо в кастрюле — вкус станет насыщеннее."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "borsch-klassicheskii",
+    "name": "Борщ классический",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "govyadina-na-kosti", "amount": 100 },
+      { "productId": "kapusta-belokochannaya", "amount": 100 },
+      { "productId": "svekla", "amount": 80 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 90,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Мясо залить водой, варить бульон 50–60 минут, снимая пену.",
+      "Свёклу и морковь обжарить отдельно с луком и томатной пастой.",
+      "В бульон добавить картофель и капусту, через 10 минут — обжарку, варить ещё 10–15 минут."
+    ],
+    "tips": ["Борщ вкуснее на второй день — дайте ему настояться хотя бы несколько часов."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "schi-iz-svezhei-kapusty",
+    "name": "Щи из свежей капусты",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 120 },
+      { "productId": "kapusta-belokochannaya", "amount": 150 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 60,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Курицу отварить до готовности, достать и разобрать на кусочки.",
+      "В бульон положить картофель, через 10 минут капусту, морковь и лук.",
+      "Варить 15–20 минут, вернуть курицу, в конце добавить томатную пасту."
+    ],
+    "tips": ["Капусту закладывайте позже картофеля — иначе она переварится и потеряет хруст."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "lagman-sup",
+    "name": "Лагман (суп)",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 100 },
+      { "productId": "lapsha-dlya-lagmana", "amount": 80 },
+      { "productId": "perets-bolgarskii", "amount": 50 },
+      { "productId": "kapusta-belokochannaya", "amount": 60 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 20 },
+      { "productId": "chesnok", "amount": 5 },
+      { "productId": "soevyi-sous", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_газ"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 50,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Фарш обжарить в казане с луком до румяности.",
+      "Добавить морковь, перец, капусту, обжарить 5 минут, положить томатную пасту и чеснок.",
+      "Залить водой, довести до кипения, варить 15 минут, отдельно отварить лапшу и добавить перед подачей."
+    ],
+    "tips": ["Лапшу не варите заранее в общем бульоне — она разбухнет и суп станет киселеобразным."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "shurpa",
+    "name": "Шурпа",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "baranina", "amount": 120 },
+      { "productId": "kartofel", "amount": 120 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "perets-bolgarskii", "amount": 40 },
+      { "productId": "pomidory", "amount": 60 },
+      { "productId": "zelen", "amount": 0.5 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_газ"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 90,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Баранину залить водой, варить бульон 60 минут, снимая пену.",
+      "Добавить крупно нарезанные картофель, морковь, лук, перец и помидоры.",
+      "Варить 25–30 минут, посолить, перед подачей посыпать зеленью."
+    ],
+    "tips": ["Овощи режьте крупно — традиционная шурпа не терпит мелкой нарезки."],
+    "tags": []
+  },
+  {
+    "id": "kurinyi-bulyon-s-lapshoi",
+    "name": "Куриный бульон с лапшой",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 120 },
+      { "productId": "makarony-rozhki", "amount": 40 },
+      { "productId": "morkov", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "zelen", "amount": 0.3 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 50,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Курицу залить водой, варить 35–40 минут, снимая пену, достать мясо и разобрать.",
+      "В бульон положить морковь и лук, варить 10 минут.",
+      "Добавить макароны, варить 8–10 минут, вернуть мясо, посыпать зеленью."
+    ],
+    "tips": ["При простуде добавьте больше зелени и щепотку чёрного перца из набора специй."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "gorohovyi-sup",
+    "name": "Гороховый суп с сосисками",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "goroh-suhoi", "amount": 100 },
+      { "productId": "sosiski", "amount": 80 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 70,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Горох промыть, при возможности замочить на пару часов, отварить до мягкости 40–50 минут.",
+      "Лук и морковь обжарить, добавить к гороху вместе с картофелем.",
+      "Варить 15 минут, положить нарезанные сосиски, довести до кипения."
+    ],
+    "tips": ["Замоченный заранее горох варится быстрее и даёт более нежное пюре."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "sup-s-frikadelkami",
+    "name": "Суп с фрикадельками",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 120 },
+      { "productId": "ris", "amount": 20 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "zelen", "amount": 0.3 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Фарш смешать с рисом и небольшим количеством соли, сформировать маленькие шарики.",
+      "В кипящий овощной бульон (картофель, морковь, лук) опустить фрикадельки.",
+      "Варить 15–20 минут, посыпать зеленью перед подачей."
+    ],
+    "tips": ["Фрикадельки лепите мокрыми руками — фарш не будет липнуть."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "solyanka-ekonom",
+    "name": "Солянка эконом",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "sosiski", "amount": 100 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "ogurtsy-solenye", "amount": 60 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 20 },
+      { "productId": "limony", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 45,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Сосиски и лук обжарить, добавить томатную пасту и солёные огурцы, потушить 5 минут.",
+      "В бульон с картофелем добавить обжарку.",
+      "Варить 10–15 минут, перед подачей положить ломтик лимона."
+    ],
+    "tips": ["Солёные огурцы кладите вместе с рассолом по чуть-чуть — это усилит вкус."],
+    "tags": []
+  },
+  {
+    "id": "harcho-stil",
+    "name": "Суп харчо",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "govyadina-bez-kosti", "amount": 120 },
+      { "productId": "ris", "amount": 30 },
+      { "productId": "tomatnaya-pasta", "amount": 25 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "chesnok", "amount": 8 },
+      { "productId": "spetsii-suhie-nabor", "amount": 3 },
+      { "productId": "zelen", "amount": 0.5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 70,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Мясо отварить до мягкости 50 минут, достать и порезать кусочками.",
+      "В бульон положить рис, томатную пасту, обжаренный лук с чесноком.",
+      "Варить 15 минут, вернуть мясо, добавить специи и зелень."
+    ],
+    "tips": ["Чем дольше харчо настаивается перед подачей, тем насыщеннее вкус."],
+    "tags": []
+  },
+  {
+    "id": "rassolnik",
+    "name": "Рассольник",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "govyadina-bez-kosti", "amount": 100 },
+      { "productId": "perlovka", "amount": 40 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "ogurtsy-solenye", "amount": 70 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 80,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Перловку отдельно отварить до полуготовности.",
+      "Мясо отварить в бульоне 40 минут, добавить картофель, морковь, лук и перловку.",
+      "Через 15 минут добавить солёные огурцы, варить ещё 10 минут."
+    ],
+    "tips": ["Перловку обязательно варите отдельно — иначе бульон станет мутным и клейким."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "sup-pyure-tykvennyi",
+    "name": "Суп-пюре тыквенный",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "tykva", "amount": 200 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-slivochnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ", "блендер"],
+    "applianceAlternatives": [["кастрюля", "плита_электро", "блендер"], ["мультиварка", "блендер"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Тыкву, картофель и лук отварить до мягкости 20 минут.",
+      "Измельчить блендером прямо в кастрюле до однородности.",
+      "Добавить масло, при необходимости разбавить бульоном до нужной густоты."
+    ],
+    "tips": ["Если нет блендера, можно размять овощи толкушкой — суп получится более густым."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "sup-pyure-brokkoli",
+    "name": "Суп-пюре из брокколи",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "brokkoli-zamorozhennaya", "amount": 200 },
+      { "productId": "kartofel", "amount": 60 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "smetana", "amount": 30 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ", "блендер"],
+    "applianceAlternatives": [["кастрюля", "плита_электро", "блендер"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Брокколи и картофель отварить 10–12 минут до мягкости.",
+      "Измельчить блендером с частью бульона.",
+      "Добавить сметану, прогреть, не доводя до кипения."
+    ],
+    "tips": ["Замороженную брокколи не нужно размораживать заранее — кладите прямо в кипяток."],
+    "tags": ["постное"]
+  },
+  {
+    "id": "gribnoi-sup",
+    "name": "Грибной суп",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "shampinony", "amount": 150 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "smetana", "amount": 30 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Грибы обжарить с луком и морковью 7–8 минут.",
+      "Добавить в кастрюлю с картофелем, залить водой.",
+      "Варить 15–20 минут, подавать со сметаной."
+    ],
+    "tips": ["Грибы перед обжаркой не мойте долго в воде — они впитают лишнюю влагу и не подрумянятся."],
+    "tags": ["постное"]
+  },
+  {
+    "id": "chechevichnyi-sup",
+    "name": "Чечевичный суп",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "chechevitsa", "amount": 100 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "chesnok", "amount": 5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Лук, морковь и чеснок обжарить, добавить томатную пасту.",
+      "Всыпать чечевицу и картофель, залить водой.",
+      "Варить 25–30 минут до мягкости чечевицы."
+    ],
+    "tips": ["Чечевица не требует предварительного замачивания — суп варится быстро и бюджетно."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "svekolnik-holodnyi",
+    "name": "Свекольник холодный",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "svekla", "amount": 150 },
+      { "productId": "ogurtsy", "amount": 80 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "kefir-2-3", "amount": 200 },
+      { "productId": "zelen", "amount": 0.5 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Свёклу отварить или испечь до мягкости, остудить и нарезать кубиком.",
+      "Яйцо отварить, огурцы нарезать кубиком.",
+      "Смешать всё с кефиром, посолить, посыпать зеленью, подавать охлаждённым."
+    ],
+    "tips": ["Свёклу можно отварить заранее с вечера — летом суп собирается за 5 минут."],
+    "tags": ["быстрое"]
+  },
+  {
+    "id": "okroshka-na-kefire",
+    "name": "Окрошка на кефире",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "ogurtsy", "amount": 80 },
+      { "productId": "sosiski", "amount": 60 },
+      { "productId": "kefir-2-3", "amount": 250 },
+      { "productId": "zelen", "amount": 0.5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Картофель и яйцо отварить, остудить и нарезать кубиком.",
+      "Огурцы и сосиски нарезать так же мелко.",
+      "Смешать всё, залить кефиром, посыпать зеленью."
+    ],
+    "tips": ["Кефир можно разбавить холодной водой пополам — так окрошка будет легче."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "uha-iz-rechnoi-ryby",
+    "name": "Уха из речной рыбы",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "ryba-rechnaya-lesch-karp-sudak", "amount": 200 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "zelen", "amount": 0.5 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Рыбу очистить, залить водой, варить бульон 20 минут, снимая пену, затем вынуть кости.",
+      "В бульон положить картофель, морковь и лук.",
+      "Варить 15–20 минут, вернуть кусочки рыбы, посыпать зеленью."
+    ],
+    "tips": ["Рыбный бульон не стоит варить дольше 20 минут — он может начать горчить."],
+    "tags": []
+  },
+  {
+    "id": "uha-iz-mintaya",
+    "name": "Уха из минтая",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "mintai-file-zamorozhennoe", "amount": 200 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "zelen", "amount": 0.3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Минтай разморозить, нарезать крупными кусками.",
+      "Картофель, морковь и лук отварить 15 минут.",
+      "Добавить рыбу, варить ещё 8–10 минут до готовности."
+    ],
+    "tips": ["Минтай готовится быстро — не переварите, иначе филе развалится."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "sup-fasolevyi",
+    "name": "Суп фасолевый",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "fasol-konservirovannaya", "amount": 150 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Лук и морковь обжарить, добавить томатную пасту.",
+      "В кастрюлю с картофелем добавить обжарку и фасоль с жидкостью.",
+      "Варить 15 минут до готовности картофеля."
+    ],
+    "tips": ["Консервированная фасоль экономит час варки — используйте жидкость из банки, в ней много вкуса."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "sorpa",
+    "name": "Сорпа",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "konina", "amount": 150 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "zelen", "amount": 0.5 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["казан", "плита_газ"]],
+    "cookTimeMin": 100,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Мясо залить холодной водой, довести до кипения, снять пену и варить на слабом огне 1,5 часа.",
+      "Добавить картофель, лук и морковь, варить 20–25 минут.",
+      "Подавать бульон с мясом, посыпав зеленью."
+    ],
+    "tips": ["Сорпу часто подают как первое блюдо перед бешбармаком — сварите бульон сразу на два блюда."],
+    "tags": []
+  },
+  {
+    "id": "sup-ovoschnoi-legkii",
+    "name": "Суп овощной лёгкий",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "kapusta-belokochannaya", "amount": 80 },
+      { "productId": "pomidory", "amount": 60 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Все овощи нарезать некрупным кубиком.",
+      "Лук и морковь слегка обжарить, добавить остальные овощи и воду.",
+      "Варить 20 минут до мягкости."
+    ],
+    "tips": ["Этот суп — хороший способ использовать остатки овощей перед следующей закупкой."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "sup-kartofelnyi-s-kuritsei",
+    "name": "Суп картофельный с курицей",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "kurinoe-file", "amount": 120 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "zelen", "amount": 0.3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Филе нарезать кубиком, положить в кастрюлю с водой, довести до кипения.",
+      "Добавить картофель, морковь и лук.",
+      "Варить 20 минут, посыпать зеленью."
+    ],
+    "tips": ["Куриное филе легко переварить — закладывайте его в уже закипевшую воду."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "molochnyi-sup-s-vermishelyu",
+    "name": "Молочный суп с вермишелью",
+    "mealTypes": ["обед", "завтрак"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "makarony-rozhki", "amount": 50 },
+      { "productId": "moloko", "amount": 300 },
+      { "productId": "sahar", "amount": 15 },
+      { "productId": "maslo-slivochnoe", "amount": 5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 15,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Молоко разбавить небольшим количеством воды, довести до кипения.",
+      "Всыпать макароны, варить 8–10 минут на слабом огне.",
+      "Добавить сахар и масло перед подачей."
+    ],
+    "tips": ["Чтобы молоко не убежало, не отходите от плиты и держите средний огонь."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "sup-pyure-kartofelnyi-s-zelenyu",
+    "name": "Суп-пюре картофельный с зеленью",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 250 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "smetana", "amount": 30 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "zelen", "amount": 0.5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ", "блендер"],
+    "applianceAlternatives": [["кастрюля", "плита_электро", "блендер"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель и лук отварить до мягкости.",
+      "Измельчить блендером с частью бульона до однородности.",
+      "Добавить сметану и масло, посыпать зеленью."
+    ],
+    "tips": ["Самый дешёвый суп в меню — хорошо выручает в конце недели, когда бюджет на исходе."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "sup-nutovyi-s-ovoschami",
+    "name": "Суп нутовый с овощами",
+    "mealTypes": ["обед"],
+    "category": "суп",
+    "ingredients": [
+      { "productId": "nut", "amount": 100 },
+      { "productId": "kartofel", "amount": 80 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "chesnok", "amount": 5 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 60,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Нут заранее замочить на несколько часов (или ночь), затем отварить до мягкости 40 минут.",
+      "Добавить обжаренные лук, морковь, чеснок и томатную пасту.",
+      "Положить картофель, варить ещё 15 минут."
+    ],
+    "tips": ["Если нут не замочен заранее, варите его минимум час — иначе останется жёстким."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "kuritsa-tushenaya-v-smetane",
+    "name": "Курица тушёная в сметане",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 180 },
+      { "productId": "smetana", "amount": 60 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Курицу обжарить с луком до золотистого цвета.",
+      "Добавить сметану и немного воды, перемешать.",
+      "Тушить под крышкой на слабом огне 20 минут."
+    ],
+    "tips": ["Если соус слишком жидкий, снимите крышку в конце и дайте выпариться лишней влаге."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "kurinye-kotlety",
+    "name": "Куриные котлеты",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-kurinyi", "amount": 200 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 30 },
+      { "productId": "panirovochnye-suhari", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["духовка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Хлеб размочить в воде, отжать, смешать с фаршем, луком и яйцом.",
+      "Сформировать котлеты, обвалять в сухарях.",
+      "Обжарить по 4–5 минут с каждой стороны до готовности."
+    ],
+    "tips": ["Фарш перед формовкой отбейте в миске — котлеты будут держать форму лучше."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "pechen-kurinaya-tushenaya",
+    "name": "Куриная печень тушёная с луком",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "pechen-kurinaya", "amount": 220 },
+      { "productId": "luk", "amount": 60 },
+      { "productId": "smetana", "amount": 40 },
+      { "productId": "muka-1-sorta", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Лук обжарить до прозрачности, добавить печень, обжарить 5 минут.",
+      "Всыпать муку, перемешать, добавить сметану и немного воды.",
+      "Тушить под крышкой 7–8 минут."
+    ],
+    "tips": ["Печень не готовьте дольше 10 минут — она станет жёсткой и сухой."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "kuritsa-zapechennaya-s-ovoschami",
+    "name": "Курица запечённая с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 200 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"], ["мультиварка"]],
+    "cookTimeMin": 55,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Овощи нарезать крупными кусками, курицу натереть солью.",
+      "Выложить всё на противень, полить маслом.",
+      "Запекать при 200°C 40–45 минут до золотистой корочки."
+    ],
+    "tips": ["Картофель режьте некрупно — тогда он успеет пропечься за то же время, что и курица."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "plov-s-kuritsei",
+    "name": "Плов с курицей",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 150 },
+      { "productId": "ris", "amount": 100 },
+      { "productId": "morkov", "amount": 80 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "chesnok", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 30 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 60,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Курицу обжарить в казане до золотистой корочки, добавить лук и морковь, обжарить 5–7 минут.",
+      "Залить водой, довести до кипения, посолить, тушить 15 минут.",
+      "Промытый рис выложить сверху, разровнять, добавить воды до уровня риса, закрыть крышкой и варить на слабом огне 20–25 минут, не перемешивая."
+    ],
+    "tips": ["Рис после закладки не перемешивайте до самой подачи — так зирвак не смешается с рисом раньше времени."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "kurinoe-file-gril",
+    "name": "Куриное филе гриль",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kurinoe-file", "amount": 180 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "chesnok", "amount": 5 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["аэрогриль"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["духовка"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Филе замариновать в масле, чесноке и соли на 10 минут.",
+      "Выложить в аэрогриль или на сковороду.",
+      "Готовить 8–10 минут, перевернув один раз, до готовности."
+    ],
+    "tips": ["Не нарезайте филе до готовки толще 1,5 см — иначе середина останется сырой."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "kuritsa-v-kislo-sladkom-souse",
+    "name": "Курица в кисло-сладком соусе",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kurinoe-file", "amount": 180 },
+      { "productId": "perets-bolgarskii", "amount": 60 },
+      { "productId": "tomatnaya-pasta", "amount": 25 },
+      { "productId": "sahar", "amount": 10 },
+      { "productId": "uksus-9", "amount": 5 },
+      { "productId": "soevyi-sous", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["казан", "плита_газ"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Филе нарезать кубиком, обжарить до румяности.",
+      "Добавить перец, обжарить 3 минуты.",
+      "Смешать томатную пасту, сахар, уксус и соевый соус, влить в сковороду, тушить 5 минут."
+    ],
+    "tips": ["Соус должен слегка загустеть на огне — тогда он красиво обволакивает курицу."],
+    "tags": ["быстрое"]
+  },
+  {
+    "id": "kurinye-naggetsy-domashnie",
+    "name": "Куриные наггетсы домашние",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kurinoe-file", "amount": 200 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "muka-1-sorta", "amount": 20 },
+      { "productId": "panirovochnye-suhari", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 30 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["духовка"], ["аэрогриль"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Филе нарезать небольшими кусочками.",
+      "Обвалять в муке, затем в яйце, затем в сухарях.",
+      "Обжарить до золотистой корочки по 2–3 минуты с каждой стороны."
+    ],
+    "tips": ["Для хрустящей корочки без лишнего масла запекайте наггетсы в духовке при 200°C 15 минут."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "zharkoe-iz-kuritsy-s-kartofelem",
+    "name": "Жаркое из курицы с картофелем",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 180 },
+      { "productId": "kartofel", "amount": 200 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["мультиварка"]],
+    "cookTimeMin": 45,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Курицу обжарить до корочки, добавить лук и морковь.",
+      "Добавить картофель, обжарить все вместе 5 минут.",
+      "Залить небольшим количеством воды, тушить под крышкой 25–30 минут."
+    ],
+    "tips": ["Картофель для жаркого режьте одинаковыми кусками — так он проварится равномерно."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "befstroganov",
+    "name": "Бефстроганов",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "govyadina-bez-kosti", "amount": 180 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "smetana", "amount": 60 },
+      { "productId": "muka-1-sorta", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Мясо нарезать тонкими полосками, обжарить на сильном огне до корочки.",
+      "Добавить лук, обжарить 3 минуты, всыпать муку.",
+      "Влить сметану с небольшим количеством воды, тушить 10–12 минут."
+    ],
+    "tips": ["Мясо режьте поперёк волокон — тогда оно останется мягким после обжарки."],
+    "tags": []
+  },
+  {
+    "id": "gulyash-govyazhii",
+    "name": "Гуляш говяжий",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "govyadina-bez-kosti", "amount": 200 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 20 },
+      { "productId": "muka-1-sorta", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["казан", "плита_газ"]],
+    "cookTimeMin": 60,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Мясо обжарить кусочками до корочки, добавить лук и морковь.",
+      "Всыпать муку, добавить томатную пасту, перемешать.",
+      "Залить водой, тушить на слабом огне 40–45 минут до мягкости мяса."
+    ],
+    "tips": ["Гуляш получится нежнее, если тушить его дольше на самом слабом огне, а не на сильном."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "govyadina-tushenaya-s-ovoschami",
+    "name": "Говядина тушёная с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "govyadina-bez-kosti", "amount": 180 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 60,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Мясо обжарить до корочки, добавить лук и морковь.",
+      "Добавить картофель и томатную пасту, залить водой.",
+      "Тушить под крышкой 35–40 минут до готовности картофеля."
+    ],
+    "tips": ["Это блюдо отлично подходит для готовки впрок — на второй день вкус только лучше."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "plov-s-govyadinoi",
+    "name": "Плов с говядиной",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "govyadina-na-kosti", "amount": 180 },
+      { "productId": "ris", "amount": 100 },
+      { "productId": "morkov", "amount": 80 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "chesnok", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 30 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"]],
+    "cookTimeMin": 75,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Мясо обжарить в казане до корочки, добавить лук и морковь, обжарить 7–8 минут.",
+      "Залить водой, посолить, тушить зирвак 30 минут до мягкости мяса.",
+      "Выложить промытый рис, разровнять, долить воды до уровня риса, варить под крышкой 20–25 минут без перемешивания."
+    ],
+    "tips": ["Для рассыпчатого плова рис перед варкой промывайте до чистой воды — это удалит лишний крахмал."],
+    "tags": []
+  },
+  {
+    "id": "beshbarmak",
+    "name": "Бешбармак",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "govyadina-na-kosti", "amount": 220 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "luk", "amount": 80 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 120,
+    "difficulty": "сложно",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Мясо отварить до мягкости 1,5–2 часа, бульон процедить.",
+      "Замесить крутое тесто из муки, яйца и воды, тонко раскатать и нарезать крупными ромбами, отварить в бульоне.",
+      "Лук нарезать полукольцами и залить горячим бульоном. Подавать тесто, мясо и лук вместе, бульон — отдельно."
+    ],
+    "tips": ["Тесто раскатывайте очень тонко — в этом блюде оно должно быть почти прозрачным."],
+    "tags": []
+  },
+  {
+    "id": "kuyrdak",
+    "name": "Куырдак",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "baranina", "amount": 200 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "luk", "amount": 60 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["сковорода", "плита_электро"]],
+    "cookTimeMin": 45,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Мясо нарезать кусочками, обжарить в казане до румяной корочки.",
+      "Добавить картофель крупным кубиком, обжарить вместе с мясом 10 минут.",
+      "Добавить лук, посолить, тушить под крышкой 15–20 минут."
+    ],
+    "tips": ["Не мешайте куырдак слишком часто — дайте мясу и картофелю подрумяниться со всех сторон."],
+    "tags": []
+  },
+  {
+    "id": "manty-s-govyadinoi-i-tykvoi",
+    "name": "Манты с говядиной и тыквой",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 180 },
+      { "productId": "tykva", "amount": 100 },
+      { "productId": "luk", "amount": 60 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["пароварка"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_газ"]],
+    "cookTimeMin": 70,
+    "difficulty": "сложно",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Замесить тесто из муки, яйца, воды и соли, оставить отдохнуть 20 минут.",
+      "Тыкву и лук мелко нарезать, смешать с фаршем и приправить.",
+      "Раскатать тесто, разложить начинку, сформировать манты и готовить на пару 35–40 минут."
+    ],
+    "tips": ["Тыква даёт сочность — не переживайте, если начинка кажется влажной до варки."],
+    "tags": []
+  },
+  {
+    "id": "myasnye-kotlety",
+    "name": "Котлеты мясные",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 200 },
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "panirovochnye-suhari", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["духовка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Хлеб размочить, отжать и смешать с фаршем, луком и яйцом.",
+      "Сформировать котлеты, обвалять в сухарях.",
+      "Обжарить по 4–5 минут с каждой стороны на среднем огне."
+    ],
+    "tips": ["Готовьте сразу двойную порцию — сырые котлеты хорошо хранятся в морозилке."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "tefteli-v-tomatnom-souse",
+    "name": "Тефтели в томатном соусе",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 180 },
+      { "productId": "ris", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "tomatnaya-pasta", "amount": 30 },
+      { "productId": "smetana", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Фарш смешать с отваренным рисом и луком, сформировать шарики.",
+      "Обжарить тефтели со всех сторон до корочки.",
+      "Залить соусом из томатной пасты, сметаны и воды, тушить 15 минут."
+    ],
+    "tips": ["Рис для тефтелей лучше немного недоварить — он дойдёт до готовности при тушении."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "golubtsy",
+    "name": "Голубцы",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kapusta-belokochannaya", "amount": 250 },
+      { "productId": "farsh-myasnoi", "amount": 150 },
+      { "productId": "ris", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "morkov", "amount": 30 },
+      { "productId": "tomatnaya-pasta", "amount": 25 },
+      { "productId": "smetana", "amount": 20 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["духовка"]],
+    "cookTimeMin": 70,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Капустные листья отделить и бланшировать в кипятке 2–3 минуты до мягкости.",
+      "Фарш смешать с полуотваренным рисом и луком, завернуть в листья.",
+      "Выложить в кастрюлю, залить соусом из томатной пасты, сметаны и воды, тушить 40 минут."
+    ],
+    "tips": ["Твёрдую часть кочерыжки можно подрезать — так листья легче снимаются целиком."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "perets-farshirovannyi",
+    "name": "Перец фаршированный",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "perets-bolgarskii", "amount": 250 },
+      { "productId": "farsh-myasnoi", "amount": 150 },
+      { "productId": "ris", "amount": 40 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "morkov", "amount": 30 },
+      { "productId": "tomatnaya-pasta", "amount": 20 },
+      { "productId": "smetana", "amount": 20 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["духовка"], ["мультиварка"]],
+    "cookTimeMin": 55,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Перцы очистить от семян, фарш смешать с рисом, луком и морковью.",
+      "Начинить перцы, уложить в кастрюлю.",
+      "Залить соусом из томатной пасты, сметаны и воды, тушить 35–40 минут."
+    ],
+    "tips": ["Выбирайте перцы одинакового размера — так все проварятся за одно время."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "manty-s-myasom",
+    "name": "Манты с мясом",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 200 },
+      { "productId": "luk", "amount": 80 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["пароварка"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_газ"]],
+    "cookTimeMin": 70,
+    "difficulty": "сложно",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Замесить тесто из муки, яйца, воды и соли, оставить на 20 минут.",
+      "Фарш смешать с мелко нарезанным луком, приправить.",
+      "Сформировать манты, готовить на пару 35–40 минут."
+    ],
+    "tips": ["Сделайте сразу двойную порцию и заморозьте половину — манты отлично хранятся сырыми в морозилке."],
+    "tags": []
+  },
+  {
+    "id": "pelmeni-domashnie",
+    "name": "Пельмени домашние",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 200 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sol", "amount": 3 },
+      { "productId": "smetana", "amount": 30 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 60,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Замесить тесто из муки, яйца, воды и соли, оставить на 15–20 минут.",
+      "Фарш смешать с мелко нарезанным луком и солью.",
+      "Раскатать тесто, вырезать кружки, слепить пельмени, отварить в кипящей воде 7–8 минут. Подавать со сметаной."
+    ],
+    "tips": ["Слепите сразу много и заморозьте на доске, пересыпав мукой — потом варите прямо из морозилки."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "plov-s-baraninoi",
+    "name": "Плов с бараниной",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "baranina", "amount": 180 },
+      { "productId": "ris", "amount": 100 },
+      { "productId": "morkov", "amount": 80 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "chesnok", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 25 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"]],
+    "cookTimeMin": 75,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Баранину обжарить в казане до корочки, добавить лук и морковь.",
+      "Залить водой, посолить, тушить зирвак 25–30 минут.",
+      "Выложить промытый рис, долить воды до уровня риса, варить под крышкой 20–25 минут без перемешивания."
+    ],
+    "tips": ["Баранину для плова берите с небольшим количеством жира — он даст нужный вкус зирваку."],
+    "tags": []
+  },
+  {
+    "id": "baranina-tushenaya-s-ovoschami",
+    "name": "Баранина тушёная с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "baranina", "amount": 180 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 65,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Мясо обжарить до корочки, добавить лук и морковь, обжарить 5 минут.",
+      "Добавить картофель и томатную пасту, залить водой.",
+      "Тушить под крышкой 35–40 минут до мягкости мяса и картофеля."
+    ],
+    "tips": ["Снимите лишний жир с бульона ложкой перед подачей, если баранина была жирной."],
+    "tags": []
+  },
+  {
+    "id": "manty-s-baraninoi-i-tykvoi",
+    "name": "Манты с бараниной и тыквой",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "baranina", "amount": 180 },
+      { "productId": "tykva", "amount": 100 },
+      { "productId": "luk", "amount": 70 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sol", "amount": 3 }
+    ],
+    "appliances": ["пароварка"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_газ"]],
+    "cookTimeMin": 75,
+    "difficulty": "сложно",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Баранину мелко нарубить или пропустить через мясорубку крупной решёткой.",
+      "Смешать с луком и тыквой, замесить тесто из муки, яйца, воды и соли.",
+      "Сформировать манты, готовить на пару 35–40 минут."
+    ],
+    "tips": ["Рубленое ножом мясо для мантов сочнее, чем пропущенное через мясорубку."],
+    "tags": []
+  },
+  {
+    "id": "shashlyk-iz-baraniny-na-skovorode",
+    "name": "Шашлык из баранины на сковороде",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "baranina", "amount": 200 },
+      { "productId": "luk", "amount": 60 },
+      { "productId": "uksus-9", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["аэрогриль"], ["духовка"]],
+    "cookTimeMin": 40,
+    "difficulty": "средне",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Мясо нарезать кусочками, замариновать с луком, уксусом и солью на 2–3 часа (или на ночь).",
+      "Нанизать на шпажки или просто разложить на сковороде.",
+      "Обжарить на сильном огне до румяной корочки со всех сторон, 10–12 минут."
+    ],
+    "tips": ["Замаринуйте мясо заранее утром — вечером останется только обжарить."],
+    "tags": []
+  },
+  {
+    "id": "konina-tushenaya-s-kartofelem",
+    "name": "Конина тушёная с картофелем",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "konina", "amount": 180 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 70,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Мясо обжарить до корочки, добавить лук и морковь.",
+      "Добавить картофель, залить водой.",
+      "Тушить под крышкой 40 минут до мягкости."
+    ],
+    "tips": ["Конина готовится дольше говядины — не торопитесь снимать с огня раньше времени."],
+    "tags": []
+  },
+  {
+    "id": "bitochki-v-smetannom-souse",
+    "name": "Биточки в сметанном соусе",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "farsh-myasnoi", "amount": 200 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "muka-1-sorta", "amount": 15 },
+      { "productId": "smetana", "amount": 50 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Из фарша с луком сформировать круглые биточки, обвалять в муке.",
+      "Обжарить до корочки с двух сторон.",
+      "Залить сметаной, разведённой водой, тушить 10 минут под крышкой."
+    ],
+    "tips": ["Мука на биточках естественным образом загустит соус — отдельно крахмал не нужен."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "makarony-po-flotski",
+    "name": "Макароны по-флотски",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "makarony-rozhki", "amount": 100 },
+      { "productId": "farsh-myasnoi", "amount": 150 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["кастрюля", "плита_газ"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Макароны отварить до готовности, слить воду.",
+      "Фарш с луком обжарить до готовности, разминая комочки.",
+      "Смешать макароны с фаршем на сковороде, прогреть вместе 2–3 минуты."
+    ],
+    "tips": ["Классика для занятого дня — готовится из того, что почти всегда есть дома."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "lagman-zharenyi-po-domashnemu",
+    "name": "Лагман по-домашнему (жареный)",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "lapsha-dlya-lagmana", "amount": 100 },
+      { "productId": "farsh-myasnoi", "amount": 150 },
+      { "productId": "perets-bolgarskii", "amount": 60 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 20 },
+      { "productId": "chesnok", "amount": 5 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_газ"], ["сковорода", "плита_электро"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Лапшу отварить до готовности, слить воду.",
+      "Фарш обжарить с луком, добавить перец и морковь, обжарить 5 минут.",
+      "Добавить томатную пасту и чеснок, смешать с лапшой, прогреть всё вместе."
+    ],
+    "tips": ["Лапшу для лагмана не переваривайте — она должна оставаться упругой."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "farshirovannye-kabachki",
+    "name": "Фаршированные кабачки",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kabachki", "amount": 300 },
+      { "productId": "farsh-myasnoi", "amount": 150 },
+      { "productId": "ris", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "smetana", "amount": 30 },
+      { "productId": "syr", "amount": 30 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 50,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Кабачки разрезать вдоль, вынуть мякоть, оставив лодочки.",
+      "Фарш смешать с рисом, луком и частью мякоти кабачка, начинить лодочки.",
+      "Смазать сметаной, посыпать сыром, запекать при 190°C 30–35 минут."
+    ],
+    "tips": ["Если кабачки молодые, кожицу можно не снимать — она станет мягкой при запекании."],
+    "tags": []
+  },
+  {
+    "id": "rybnye-kotlety",
+    "name": "Рыбные котлеты",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "mintai-file-zamorozhennoe", "amount": 250 },
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "panirovochnye-suhari", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["духовка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Рыбу разморозить, измельчить мясорубкой или мелко порубить ножом.",
+      "Смешать с размоченным хлебом, луком и яйцом.",
+      "Сформировать котлеты, обвалять в сухарях, обжарить по 4 минуты с каждой стороны."
+    ],
+    "tips": ["Рыбный фарш более влажный, чем мясной — смачивайте руки водой при формовке котлет."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "ryba-zapechennaya-v-duhovke",
+    "name": "Рыба запечённая в духовке",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "ryba-rechnaya-lesch-karp-sudak", "amount": 250 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"], ["мультиварка"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Рыбу очистить, натереть солью внутри и снаружи.",
+      "Лук и морковь нарезать кольцами, выложить на противень и сверху рыбу.",
+      "Запекать при 190°C 30–35 минут."
+    ],
+    "tips": ["Подложка из овощей не даёт рыбе прилипнуть к противню и пропитывает её соком."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "ryba-zharenaya-na-skovorode",
+    "name": "Рыба жареная на сковороде",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "ryba-rechnaya-lesch-karp-sudak", "amount": 250 },
+      { "productId": "muka-1-sorta", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Рыбу порезать порционными кусками, посолить.",
+      "Обвалять в муке.",
+      "Обжарить на хорошо разогретой сковороде по 4–5 минут с каждой стороны."
+    ],
+    "tips": ["Не переворачивайте рыбу слишком рано — дайте корочке схватиться, иначе кусок развалится."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "mintai-v-klyare",
+    "name": "Минтай в кляре",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "mintai-file-zamorozhennoe", "amount": 250 },
+      { "productId": "muka-1-sorta", "amount": 60 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "moloko", "amount": 30 },
+      { "productId": "maslo-podsolnechnoe", "amount": 25 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Рыбу разморозить, нарезать порционными кусками, посолить.",
+      "Смешать муку, яйцо, молоко и щепотку соли до однородного кляра.",
+      "Обмакнуть куски рыбы в кляр и обжарить до золотистой корочки по 3 минуты с каждой стороны."
+    ],
+    "tips": ["Рыбу перед кляром обязательно обсушите бумажным полотенцем — кляр будет держаться лучше."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "ryba-tushenaya-s-ovoschami",
+    "name": "Рыба тушёная с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "mintai-file-zamorozhennoe", "amount": 250 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "pomidory", "amount": 60 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Лук и морковь обжарить 3 минуты, добавить помидоры.",
+      "Положить куски рыбы сверху, посолить.",
+      "Тушить под крышкой 15–20 минут на слабом огне."
+    ],
+    "tips": ["Рыбу кладите поверх овощей, а не перемешивайте — так кусочки останутся целыми."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "kotlety-iz-mintaya",
+    "name": "Котлеты из минтая с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "mintai-file-zamorozhennoe", "amount": 220 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "muka-1-sorta", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Рыбу измельчить, морковь мелко потереть, лук мелко нарезать.",
+      "Смешать всё с яйцом и мукой.",
+      "Выкладывать ложкой на сковороду и обжаривать по 3 минуты с каждой стороны."
+    ],
+    "tips": ["Тёртая морковь делает котлеты сочнее и ярче — удобный способ скрыть овощи от детей."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "ovoschnoe-ragu",
+    "name": "Овощное рагу",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 120 },
+      { "productId": "kabachki", "amount": 100 },
+      { "productId": "baklazhany", "amount": 80 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "pomidory", "amount": 60 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["казан", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Все овощи нарезать некрупным кубиком.",
+      "Лук и морковь обжарить, добавить остальные овощи.",
+      "Тушить под крышкой 25–30 минут до мягкости."
+    ],
+    "tips": ["Баклажаны перед тушением можно слегка посолить и оставить 10 минут — уйдёт горечь."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "chechevichnye-kotlety",
+    "name": "Чечевичные котлеты",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "chechevitsa", "amount": 150 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "muka-1-sorta", "amount": 30 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["духовка"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Чечевицу отварить до мягкости 20 минут, слить воду.",
+      "Размять в пюре, добавить обжаренный лук и муку.",
+      "Сформировать котлеты, обжарить по 3 минуты с каждой стороны."
+    ],
+    "tips": ["Отличная бюджетная замена мясным котлетам в постные дни."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "nutovye-kotlety",
+    "name": "Нутовые котлеты (фалафель по-домашнему)",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "nut", "amount": 150 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "chesnok", "amount": 8 },
+      { "productId": "muka-1-sorta", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 25 },
+      { "productId": "spetsii-suhie-nabor", "amount": 3 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["духовка"]],
+    "cookTimeMin": 50,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Нут замочить на ночь, отварить до мягкости 40–50 минут.",
+      "Измельчить блендером или толкушкой с луком, чесноком и специями, добавить муку.",
+      "Сформировать шарики, обжарить до золотистой корочки."
+    ],
+    "tips": ["Если нут недозамочен, добавьте немного больше муки, чтобы котлеты держали форму."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "shakshuka",
+    "name": "Шакшука (яйца в томатном соусе)",
+    "mealTypes": ["обед", "ужин", "завтрак"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "pomidory", "amount": 150 },
+      { "productId": "perets-bolgarskii", "amount": 60 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "chesnok", "amount": 5 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Лук, перец и чеснок обжарить до мягкости.",
+      "Добавить нарезанные помидоры, тушить 10 минут до густоты соуса.",
+      "Сделать в соусе углубления, вылить туда яйца, готовить под крышкой 5–7 минут."
+    ],
+    "tips": ["Готовьте на слабом огне под крышкой — так белок схватится, а желток останется мягким."],
+    "tags": ["постное"]
+  },
+  {
+    "id": "zapekanka-ovoschnaya",
+    "name": "Запеканка овощная",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 200 },
+      { "productId": "kabachki", "amount": 100 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "moloko", "amount": 80 },
+      { "productId": "syr", "amount": 40 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 50,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель и кабачки нарезать тонкими кружками, выложить слоями в форму.",
+      "Яйца взбить с молоком, залить овощи.",
+      "Посыпать сыром, запекать при 190°C 35–40 минут."
+    ],
+    "tips": ["Нарежьте овощи одинаковой толщины — тогда запеканка пропечётся равномерно."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "griby-v-smetannom-souse",
+    "name": "Грибы в сметанном соусе",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "shampinony", "amount": 250 },
+      { "productId": "luk", "amount": 50 },
+      { "productId": "smetana", "amount": 60 },
+      { "productId": "muka-1-sorta", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Грибы и лук обжарить на сильном огне до испарения влаги, 7–8 минут.",
+      "Всыпать муку, перемешать, добавить сметану с водой.",
+      "Тушить 5–7 минут до густоты соуса."
+    ],
+    "tips": ["Подавайте с гречкой или картофельным пюре — соус отлично впитывается."],
+    "tags": ["постное"]
+  },
+  {
+    "id": "kartofelnaya-zapekanka-s-farshem",
+    "name": "Картофельная запеканка с фаршем",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 300 },
+      { "productId": "farsh-myasnoi", "amount": 150 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "moloko", "amount": 50 },
+      { "productId": "syr", "amount": 30 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 55,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель отварить и размять в пюре с молоком и яйцом.",
+      "Фарш обжарить с луком до готовности.",
+      "Половину пюре выложить в форму, затем фарш, накрыть оставшимся пюре, посыпать сыром и запечь 25 минут при 190°C."
+    ],
+    "tips": ["Отличный способ использовать остатки пюре и фарша с прошлого дня."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "kuritsa-s-risom-v-odnoi-skovorode",
+    "name": "Курица с рисом в одной сковороде",
+    "mealTypes": ["обед", "ужин"],
+    "category": "второе",
+    "ingredients": [
+      { "productId": "kuritsa-chasti-okorochka", "amount": 180 },
+      { "productId": "ris", "amount": 80 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Курицу обжарить до корочки, добавить лук и морковь.",
+      "Добавить томатную пасту и промытый рис, залить водой в соотношении 1:2.",
+      "Готовить под крышкой на слабом огне 20–25 минут без перемешивания."
+    ],
+    "tips": ["Одна сковорода — минимум посуды для мытья, отлично для буднего вечера."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "grechka-otvarnaya",
+    "name": "Гречка отварная",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "grechka", "amount": 70 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Гречку промыть, залить водой в соотношении 1:2, посолить.",
+      "Довести до кипения, варить на слабом огне под крышкой 12–15 минут.",
+      "Снять с огня, добавить масло, дать настояться 5 минут."
+    ],
+    "tips": ["Не открывайте крышку во время варки — гречка дойдёт за счёт пара."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "ris-otvarnoi",
+    "name": "Рис отварной",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "ris", "amount": 70 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Рис промыть до прозрачной воды.",
+      "Залить водой 1:1,5, посолить, довести до кипения.",
+      "Варить под крышкой на слабом огне 12–15 минут, дать настояться."
+    ],
+    "tips": ["Промывка риса убирает лишний крахмал — зёрна не слипнутся."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "kartofelnoe-pyure",
+    "name": "Картофельное пюре",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 250 },
+      { "productId": "moloko", "amount": 50 },
+      { "productId": "maslo-slivochnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель отварить до мягкости 20 минут, слить воду.",
+      "Размять толкушкой, добавить тёплое молоко и масло.",
+      "Взбить до однородной пышной массы."
+    ],
+    "tips": ["Молоко подогрейте перед добавлением — холодное сделает пюре серым и крахмалистым."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "kartofel-otvarnoi",
+    "name": "Картофель отварной",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 250 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "zelen", "amount": 0.3 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель нарезать крупными кусками, залить водой, посолить.",
+      "Варить 15–18 минут до мягкости.",
+      "Слить воду, добавить масло и зелень."
+    ],
+    "tips": ["Молодой картофель можно варить в кожуре — так он сохранит больше вкуса."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "kartofel-zharenyi",
+    "name": "Картофель жареный",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 250 },
+      { "productId": "maslo-podsolnechnoe", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Картофель нарезать тонкими брусочками, обсушить бумажным полотенцем.",
+      "Обжарить на хорошо разогретой сковороде, не накрывая крышкой, первые 10 минут.",
+      "Добавить лук, обжарить ещё 5–7 минут, посолить в конце."
+    ],
+    "tips": ["Жареную картошку солите в конце — иначе она пустит сок и не зарумянится."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "makarony-otvarnye-s-maslom",
+    "name": "Макароны отварные с маслом",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "makarony-rozhki", "amount": 80 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 15,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Воду вскипятить, посолить.",
+      "Отварить макароны по времени на упаковке, обычно 8–10 минут.",
+      "Слить воду, добавить масло, перемешать."
+    ],
+    "tips": ["Самый быстрый гарнир на случай, когда времени совсем нет."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "perlovka-otvarnaya-garnir",
+    "name": "Перловка отварная",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "perlovka", "amount": 70 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 45,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Перловку промыть, при возможности замочить на час.",
+      "Залить водой 1:3, посолить.",
+      "Варить 35–40 минут до мягкости, добавить масло."
+    ],
+    "tips": ["Самая бюджетная крупа — отличный гарнир к тушёному мясу."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "psheno-otvarnoe-garnir",
+    "name": "Пшено отварное",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "psheno", "amount": 70 },
+      { "productId": "maslo-slivochnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Пшено промыть горячей водой несколько раз.",
+      "Залить водой 1:2, посолить, варить 18–20 минут.",
+      "Добавить масло перед подачей."
+    ],
+    "tips": ["Хорошо сочетается с тушёной печенью или овощным рагу."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "bulgur-otvarnoi-s-ovoschami",
+    "name": "Булгур отварной с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "bulgur", "amount": 70 },
+      { "productId": "morkov", "amount": 30 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Лук и морковь обжарить 3 минуты.",
+      "Добавить булгур, обжарить 1 минуту, залить водой 1:2.",
+      "Варить под крышкой 12–15 минут до готовности."
+    ],
+    "tips": ["Булгур не требует долгой варки — следите, чтобы не разварился."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "tushenaya-kapusta-garnir",
+    "name": "Тушёная капуста",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "kapusta-belokochannaya", "amount": 250 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "tomatnaya-pasta", "amount": 15 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Капусту нашинковать, лук и морковь нарезать.",
+      "Обжарить лук и морковь, добавить капусту и томатную пасту.",
+      "Тушить под крышкой 20 минут, помешивая."
+    ],
+    "tips": ["Если капуста кажется суховатой, добавьте немного воды в середине тушения."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "kabachki-na-skovorode-garnir",
+    "name": "Кабачки на сковороде",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "kabachki", "amount": 250 },
+      { "productId": "chesnok", "amount": 5 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 15,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Кабачки нарезать кружочками или полукольцами.",
+      "Обжарить на среднем огне до золотистого цвета с двух сторон.",
+      "В конце добавить чеснок, посолить."
+    ],
+    "tips": ["Чеснок добавляйте в самом конце — на сильном огне он быстро горчит."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "ovoschi-na-paru",
+    "name": "Овощи на пару",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "brokkoli-zamorozhennaya", "amount": 150 },
+      { "productId": "morkov", "amount": 60 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["пароварка"],
+    "applianceAlternatives": [["мультиварка"], ["кастрюля", "плита_газ"]],
+    "cookTimeMin": 15,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Морковь нарезать кружками.",
+      "Выложить морковь и брокколи в пароварку.",
+      "Готовить на пару 10–12 минут до мягкости."
+    ],
+    "tips": ["Без пароварки сварите в небольшом количестве воды под крышкой — почти то же самое."],
+    "tags": ["постное", "детское", "быстрое"]
+  },
+  {
+    "id": "kartofel-zapechennyi-dolkami",
+    "name": "Картофель запечённый дольками",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 300 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 },
+      { "productId": "chesnok", "amount": 5 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель нарезать дольками, не очищая от кожуры.",
+      "Смешать с маслом, чесноком и солью.",
+      "Выложить на противень и запекать при 200°C 30–35 минут."
+    ],
+    "tips": ["Разложите дольки без нахлёста — так они подрумянятся, а не запарятся."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "ris-s-ovoschami-garnir",
+    "name": "Рис с овощами",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "ris", "amount": 70 },
+      { "productId": "morkov", "amount": 30 },
+      { "productId": "goroshek-konservirovannyi", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Рис отварить до готовности отдельно.",
+      "Морковь обжарить, добавить горошек, прогреть 3 минуты.",
+      "Смешать с рисом перед подачей."
+    ],
+    "tips": ["Яркий гарнир, который дети едят охотнее обычного риса."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "nut-otvarnoi-s-chesnokom",
+    "name": "Нут отварной с чесноком",
+    "mealTypes": ["обед", "ужин"],
+    "category": "гарнир",
+    "ingredients": [
+      { "productId": "nut", "amount": 100 },
+      { "productId": "chesnok", "amount": 8 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"], ["мультиварка"]],
+    "cookTimeMin": 50,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Нут замочить заранее на несколько часов, отварить до мягкости 40 минут.",
+      "Слить воду, обжарить с чесноком на масле 3–4 минуты.",
+      "Посолить перед подачей."
+    ],
+    "tips": ["Сытный постный гарнир с большим количеством растительного белка."],
+    "tags": ["постное"]
+  },
+  {
+    "id": "salat-iz-kapusty-s-morkovyu",
+    "name": "Салат из капусты с морковью",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "kapusta-belokochannaya", "amount": 200 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "uksus-9", "amount": 5 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Капусту нашинковать тонко, морковь натереть.",
+      "Слегка помять капусту руками с солью, чтобы она стала мягче.",
+      "Заправить маслом и уксусом, перемешать."
+    ],
+    "tips": ["Если помять капусту руками с солью пару минут, она станет мягче и приятнее на вкус."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "salat-ogurtsy-pomidory",
+    "name": "Салат свежие огурцы и помидоры",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "ogurtsy", "amount": 120 },
+      { "productId": "pomidory", "amount": 120 },
+      { "productId": "luk", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "zelen", "amount": 0.3 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Огурцы и помидоры нарезать кубиком или полукольцами.",
+      "Лук нарезать тонко, зелень порубить.",
+      "Заправить маслом, перемешать."
+    ],
+    "tips": ["Солите такой салат только перед подачей — иначе овощи дадут много сока."],
+    "tags": ["бюджетное", "постное", "быстрое", "детское"]
+  },
+  {
+    "id": "salat-ogurtsy-so-smetanoi",
+    "name": "Салат из огурцов со сметаной",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "ogurtsy", "amount": 200 },
+      { "productId": "smetana", "amount": 40 },
+      { "productId": "chesnok", "amount": 3 },
+      { "productId": "zelen", "amount": 0.3 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Огурцы нарезать тонкими полукольцами.",
+      "Смешать со сметаной и мелко нарезанным чесноком.",
+      "Посыпать зеленью перед подачей."
+    ],
+    "tips": ["Для более лёгкого вкуса разбавьте сметану чайной ложкой воды."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "vinegret",
+    "name": "Винегрет",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "svekla", "amount": 100 },
+      { "productId": "kartofel", "amount": 100 },
+      { "productId": "morkov", "amount": 50 },
+      { "productId": "ogurtsy-solenye", "amount": 60 },
+      { "productId": "goroshek-konservirovannyi", "amount": 40 },
+      { "productId": "luk", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 20 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 40,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Свёклу, картофель и морковь отварить до мягкости, остудить и очистить.",
+      "Нарезать все овощи кубиком одинакового размера.",
+      "Смешать с горошком и луком, заправить маслом."
+    ],
+    "tips": ["Сварите овощи для винегрета заранее с вечера — утром сборка займёт 5 минут."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "salat-s-krabovymi-palochkami",
+    "name": "Салат с крабовыми палочками и кукурузой",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "krabovye-palochki", "amount": 150 },
+      { "productId": "kukuruza-konservirovannaya", "amount": 80 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "ris", "amount": 30 },
+      { "productId": "maionez", "amount": 40 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Рис и яйца отварить, остудить, рис и яйца нарезать мелким кубиком.",
+      "Крабовые палочки нарезать кубиком.",
+      "Смешать все ингредиенты с кукурузой и майонезом."
+    ],
+    "tips": ["Любимый детьми салат — можно уменьшить майонез и добавить ложку сметаны."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "seledka-pod-shuboi",
+    "name": "Селёдка под шубой",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "seld-solenaya", "amount": 150 },
+      { "productId": "kartofel", "amount": 150 },
+      { "productId": "morkov", "amount": 80 },
+      { "productId": "svekla", "amount": 100 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "maionez", "amount": 60 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 45,
+    "difficulty": "средне",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель, морковь и свёклу отварить по отдельности до мягкости, остудить и натереть.",
+      "Сельдь очистить от костей, нарезать кусочками, лук мелко порезать.",
+      "Выложить слоями: сельдь, лук, картофель, морковь, свёкла — каждый слой промазать майонезом."
+    ],
+    "tips": ["Соберите салат за несколько часов до подачи — слоям нужно время, чтобы пропитаться."],
+    "tags": []
+  },
+  {
+    "id": "salat-redis-ogurets",
+    "name": "Салат из редиса с огурцом",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "redis", "amount": 120 },
+      { "productId": "ogurtsy", "amount": 100 },
+      { "productId": "zelen", "amount": 0.5 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Редис и огурцы нарезать тонкими кружками.",
+      "Зелень мелко порубить.",
+      "Заправить маслом, посолить по вкусу."
+    ],
+    "tips": ["Весенний бюджетный салат — редис один из самых дешёвых хрустящих овощей."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "salat-svekla-s-chesnokom",
+    "name": "Салат из свёклы с чесноком",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "svekla", "amount": 200 },
+      { "productId": "chesnok", "amount": 8 },
+      { "productId": "maionez", "amount": 30 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Свёклу отварить до мягкости или испечь в духовке, остудить и очистить.",
+      "Натереть на крупной тёрке.",
+      "Смешать с давленым чесноком и майонезом."
+    ],
+    "tips": ["Свёклу для салатов можно сварить сразу на всю неделю — хранится до 5 дней."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "salat-ovoschnoi-s-pertsem",
+    "name": "Салат овощной с перцем",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "perets-bolgarskii", "amount": 100 },
+      { "productId": "pomidory", "amount": 100 },
+      { "productId": "ogurtsy", "amount": 80 },
+      { "productId": "luk", "amount": 20 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 12,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Все овощи нарезать некрупным кубиком.",
+      "Лук нарезать тонкими полукольцами.",
+      "Заправить маслом, перемешать."
+    ],
+    "tips": ["Яркий летний салат, хорошо подходит к любому второму блюду."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "salat-s-fasolyu-i-kukuruzoi",
+    "name": "Салат с фасолью и кукурузой",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "fasol-konservirovannaya", "amount": 150 },
+      { "productId": "kukuruza-konservirovannaya", "amount": 100 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "pomidory", "amount": 80 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Фасоль и кукурузу откинуть на дуршлаг от лишней жидкости.",
+      "Лук и помидоры нарезать кубиком.",
+      "Смешать все ингредиенты, заправить маслом."
+    ],
+    "tips": ["Готовится без варки за 10 минут — удобно в самый загруженный день недели."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "morkov-po-koreiski-prostaya",
+    "name": "Морковь по-корейски (простая версия)",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "morkov", "amount": 250 },
+      { "productId": "chesnok", "amount": 10 },
+      { "productId": "maslo-podsolnechnoe", "amount": 25 },
+      { "productId": "uksus-9", "amount": 10 },
+      { "productId": "sahar", "amount": 10 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 4,
+    "batchCookable": true,
+    "steps": [
+      "Морковь натереть на тёрке для корейской морковки или тонкой соломкой.",
+      "Посыпать сахаром и солью, слегка помять руками.",
+      "Разогреть масло почти до дымка, вылить на морковь с чесноком, добавить уксус, перемешать и дать постоять час."
+    ],
+    "tips": ["Горячее масло обязательно — оно слегка обваривает морковь и усиливает вкус чеснока."],
+    "tags": ["бюджетное", "постное"]
+  },
+  {
+    "id": "salat-kartofelnyi-s-yaitsom",
+    "name": "Салат картофельный с яйцом",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "kartofel", "amount": 200 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "ogurtsy-solenye", "amount": 60 },
+      { "productId": "luk", "amount": 20 },
+      { "productId": "maionez", "amount": 40 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Картофель и яйца отварить, остудить и нарезать кубиком.",
+      "Солёные огурцы и лук нарезать мелко.",
+      "Смешать всё с майонезом."
+    ],
+    "tips": ["Сытный салат, который можно подать как самостоятельное лёгкое блюдо."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "salat-kapusta-s-yablokom",
+    "name": "Салат из капусты с яблоком",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "kapusta-belokochannaya", "amount": 180 },
+      { "productId": "yabloki", "amount": 100 },
+      { "productId": "morkov", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Капусту нашинковать тонко, помять руками с небольшим количеством соли.",
+      "Яблоко и морковь нарезать тонкой соломкой.",
+      "Смешать всё, заправить маслом."
+    ],
+    "tips": ["Яблоко добавляет сладость без лишнего сахара — хорошо для детского меню."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "salat-letnii-s-zelenyu",
+    "name": "Салат летний с зеленью",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "ogurtsy", "amount": 100 },
+      { "productId": "pomidory", "amount": 100 },
+      { "productId": "zelen", "amount": 1 },
+      { "productId": "syr", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Огурцы и помидоры нарезать кубиком.",
+      "Зелень крупно порубить, сыр нарезать мелким кубиком.",
+      "Смешать всё, заправить маслом."
+    ],
+    "tips": ["Много свежей зелени делает даже простой салат заметно ароматнее."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "teplyi-salat-s-pechenyu",
+    "name": "Тёплый салат с куриной печенью и морковью",
+    "mealTypes": ["обед", "ужин"],
+    "category": "салат",
+    "ingredients": [
+      { "productId": "pechen-kurinaya", "amount": 150 },
+      { "productId": "morkov", "amount": 80 },
+      { "productId": "luk", "amount": 30 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Морковь нарезать тонкой соломкой, обжарить до мягкости.",
+      "Печень нарезать полосками, обжарить отдельно 5 минут.",
+      "Смешать тёплыми, подавать сразу."
+    ],
+    "tips": ["Подавайте салат именно тёплым — так печень остаётся мягкой."],
+    "tags": ["быстрое"]
+  },
+  {
+    "id": "yabloko-pechenoe-s-koritsei",
+    "name": "Яблоко печёное с корицей",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "yabloki", "amount": 150 },
+      { "productId": "med", "amount": 10 },
+      { "productId": "spetsii-suhie-nabor", "amount": 1 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["микроволновка"], ["аэрогриль"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "У яблока вырезать серединку, не прорезая насквозь.",
+      "Полить мёдом, посыпать корицей из набора специй.",
+      "Запекать при 180°C 15 минут до мягкости."
+    ],
+    "tips": ["Такое яблоко — хорошая бюджетная замена покупным сладостям для детей."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "grusha-pechenaya-s-medom",
+    "name": "Груша печёная с мёдом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "grushi", "amount": 150 },
+      { "productId": "med", "amount": 10 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["микроволновка"], ["аэрогриль"]],
+    "cookTimeMin": 20,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Грушу разрезать пополам, удалить семенную часть.",
+      "Полить мёдом.",
+      "Запекать при 180°C 12–15 минут."
+    ],
+    "tips": ["Выбирайте не слишком мягкие груши — они лучше держат форму при запекании."],
+    "tags": ["постное", "детское"]
+  },
+  {
+    "id": "sendvich-s-syrom-i-ogurtsom",
+    "name": "Сэндвич с сыром и огурцом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "syr", "amount": 30 },
+      { "productId": "ogurtsy", "amount": 40 },
+      { "productId": "maslo-slivochnoe", "amount": 10 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Хлеб намазать маслом.",
+      "Выложить сыр и тонко нарезанный огурец."
+    ],
+    "tips": ["Удобно взять с собой на работу или учёбу — не крошится."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "fruktovyi-salat",
+    "name": "Фруктовый салат",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "yabloki", "amount": 80 },
+      { "productId": "banany", "amount": 80 },
+      { "productId": "grushi", "amount": 80 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Все фрукты нарезать кубиком.",
+      "Перемешать и подать сразу."
+    ],
+    "tips": ["Полейте лимонным соком — фрукты дольше не потемнеют."],
+    "tags": ["бюджетное", "постное", "детское", "быстрое"]
+  },
+  {
+    "id": "stakan-kefira",
+    "name": "Стакан кефира",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "напиток",
+    "ingredients": [{ "productId": "kefir-2-3", "amount": 200 }],
+    "appliances": [],
+    "cookTimeMin": 1,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": false,
+    "steps": ["Налить кефир в стакан и подать холодным."],
+    "tips": ["Лёгкий перекус перед сном — почти не нагружает бюджет."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "tost-s-varenyem",
+    "name": "Тост с вареньем",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "varene", "amount": 25 }
+    ],
+    "appliances": ["тостер"],
+    "applianceAlternatives": [["сковорода", "плита_газ"]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Хлеб подрумянить в тостере.",
+      "Намазать вареньем."
+    ],
+    "tips": ["Быстрый сладкий перекус почти без усилий."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "orehovo-suhofruktovaya-smes",
+    "name": "Орехово-сухофруктовая смесь",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "orehi-gretskie", "amount": 20 },
+      { "productId": "kuraga", "amount": 20 },
+      { "productId": "izyum", "amount": 20 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 3,
+    "difficulty": "легко",
+    "fridgeLifeDays": 5,
+    "batchCookable": false,
+    "steps": ["Смешать орехи и сухофрукты в одной порционной ёмкости."],
+    "tips": ["Разложите сразу на несколько дней по маленьким пакетикам — удобно брать с собой."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "morkovnye-palochki-s-souse",
+    "name": "Морковные палочки с йогуртовым соусом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "morkov", "amount": 150 },
+      { "productId": "iogurt-naturalnyi", "amount": 50 },
+      { "productId": "chesnok", "amount": 3 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Морковь нарезать длинными палочками.",
+      "Йогурт смешать с мелко раздавленным чесноком.",
+      "Подавать морковь с соусом для обмакивания."
+    ],
+    "tips": ["Хороший способ накормить ребёнка овощами без варки."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "tvorozhnyi-krem-s-yagodami",
+    "name": "Творожный крем с ягодами",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "tvorog-5-9", "amount": 150 },
+      { "productId": "yagody-zamorozhennye", "amount": 60 },
+      { "productId": "sahar", "amount": 15 }
+    ],
+    "appliances": ["блендер"],
+    "applianceAlternatives": [[]],
+    "cookTimeMin": 7,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Ягоды слегка разморозить.",
+      "Взбить блендером творог, ягоды и сахар до однородности."
+    ],
+    "tips": ["Без блендера разомните ягоды вилкой — крем получится более зернистым, но не менее вкусным."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "koktel-molochno-bananovyi",
+    "name": "Коктейль молочно-банановый",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "moloko", "amount": 200 },
+      { "productId": "banany", "amount": 100 },
+      { "productId": "sahar", "amount": 10 }
+    ],
+    "appliances": ["блендер"],
+    "applianceAlternatives": [[]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Банан нарезать кусочками.",
+      "Взбить блендером с молоком и сахаром до однородности."
+    ],
+    "tips": ["Для холодного коктейля используйте молоко прямо из холодильника."],
+    "tags": ["детское", "быстрое"]
+  },
+  {
+    "id": "smuzi-yagodnyi",
+    "name": "Смузи ягодный",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "напиток",
+    "ingredients": [
+      { "productId": "yagody-zamorozhennye", "amount": 100 },
+      { "productId": "iogurt-naturalnyi", "amount": 150 },
+      { "productId": "med", "amount": 10 }
+    ],
+    "appliances": ["блендер"],
+    "applianceAlternatives": [[]],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Ягоды слегка разморозить.",
+      "Взбить блендером с йогуртом и мёдом до однородности."
+    ],
+    "tips": ["Замороженные ягоды дают смузи приятную холодную густоту без льда."],
+    "tags": ["детское", "быстрое"]
+  },
+  {
+    "id": "syrnaya-tarelka-s-hlebom",
+    "name": "Сырная тарелка с хлебом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "syr", "amount": 60 },
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 0,
+    "batchCookable": false,
+    "steps": [
+      "Сыр нарезать небольшими кусочками.",
+      "Подать с нарезанным хлебом."
+    ],
+    "tips": ["Простой сытный перекус без готовки."],
+    "tags": ["быстрое"]
+  },
+  {
+    "id": "yaitso-vkrutuyu",
+    "name": "Яйцо вкрутую",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 10,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Яйца залить холодной водой, довести до кипения.",
+      "Варить 8–9 минут после закипания.",
+      "Остудить в холодной воде, посолить перед едой."
+    ],
+    "tips": ["Самый дешёвый белковый перекус — сварите сразу 5–6 штук на несколько дней."],
+    "tags": ["бюджетное", "быстрое", "детское"]
+  },
+  {
+    "id": "tykva-pechenaya-s-medom",
+    "name": "Тыква печёная с мёдом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "tykva", "amount": 200 },
+      { "productId": "med", "amount": 15 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"], ["микроволновка"]],
+    "cookTimeMin": 30,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Тыкву нарезать дольками, выложить на противень.",
+      "Полить мёдом.",
+      "Запекать при 190°C 20–25 минут до мягкости."
+    ],
+    "tips": ["Тыква одна из самых дешёвых основ для сладкого перекуса осенью и зимой."],
+    "tags": ["бюджетное", "постное", "детское"]
+  },
+  {
+    "id": "chesnochnye-grenki",
+    "name": "Чесночные гренки",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 80 },
+      { "productId": "chesnok", "amount": 8 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 },
+      { "productId": "sol", "amount": 1 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["тостер"], ["сковорода", "плита_газ"]],
+    "cookTimeMin": 12,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Хлеб нарезать небольшими кусочками.",
+      "Смешать масло с мелко раздавленным чесноком, смазать хлеб.",
+      "Подсушить в духовке при 200°C 7–8 минут до хруста."
+    ],
+    "tips": ["Отличная добавка к супу вместо покупных сухариков."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "suhariki-domashnie",
+    "name": "Сухарики домашние",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 100 },
+      { "productId": "maslo-podsolnechnoe", "amount": 10 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"], ["сковорода", "плита_газ"]],
+    "cookTimeMin": 15,
+    "difficulty": "легко",
+    "fridgeLifeDays": 5,
+    "batchCookable": true,
+    "steps": [
+      "Хлеб нарезать небольшими кубиками.",
+      "Смешать с маслом и солью.",
+      "Подсушить в духовке при 180°C 10 минут до хруста."
+    ],
+    "tips": ["Отличный способ не выбрасывать слегка подсохший хлеб."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "iogurt-s-bananom-i-medom",
+    "name": "Йогурт с бананом и мёдом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "iogurt-naturalnyi", "amount": 150 },
+      { "productId": "banany", "amount": 80 },
+      { "productId": "med", "amount": 10 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Банан нарезать кружочками.",
+      "Смешать с йогуртом и мёдом."
+    ],
+    "tips": ["Хороший сытный перекус перед тренировкой или после неё."],
+    "tags": ["быстрое", "детское"]
+  },
+  {
+    "id": "buterbrod-s-krabovymi-palochkami",
+    "name": "Бутерброд с крабовыми палочками и яйцом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "hleb-iz-muki-1-sorta", "amount": 60 },
+      { "productId": "krabovye-palochki", "amount": 60 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "maionez", "amount": 15 }
+    ],
+    "appliances": ["кастрюля", "плита_газ"],
+    "applianceAlternatives": [["кастрюля", "плита_электро"]],
+    "cookTimeMin": 12,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Яйцо отварить, остудить и порубить.",
+      "Крабовые палочки нарезать мелко, смешать с яйцом и майонезом.",
+      "Выложить на хлеб."
+    ],
+    "tips": ["Смесь можно хранить в холодильнике до суток и собирать бутерброд перед выходом."],
+    "tags": ["быстрое"]
+  },
+  {
+    "id": "redis-s-maslom-i-solyu",
+    "name": "Редис с маслом и солью",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "закуска",
+    "ingredients": [
+      { "productId": "redis", "amount": 150 },
+      { "productId": "maslo-slivochnoe", "amount": 15 },
+      { "productId": "sol", "amount": 2 }
+    ],
+    "appliances": [],
+    "cookTimeMin": 5,
+    "difficulty": "легко",
+    "fridgeLifeDays": 1,
+    "batchCookable": false,
+    "steps": [
+      "Редис вымыть, обсушить, при желании разрезать пополам.",
+      "Подавать со сливочным маслом и солью для обмакивания."
+    ],
+    "tips": ["Необычное, но очень бюджетное и хрустящее сочетание."],
+    "tags": ["бюджетное", "постное", "быстрое"]
+  },
+  {
+    "id": "pechenye-ovsyanoe-domashnee",
+    "name": "Печенье овсяное домашнее",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "ovsyanye-hlopya", "amount": 150 },
+      { "productId": "muka-1-sorta", "amount": 60 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sahar", "amount": 60 },
+      { "productId": "maslo-slivochnoe", "amount": 60 },
+      { "productId": "razryhlitel", "amount": 3 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 7,
+    "batchCookable": true,
+    "steps": [
+      "Размягчённое масло взбить с сахаром и яйцом.",
+      "Добавить хлопья, муку и разрыхлитель, замесить тесто.",
+      "Выложить ложкой на противень, запекать при 180°C 15–18 минут."
+    ],
+    "tips": ["Печенье продолжает твердеть после духовки — не передерживайте, если любите мягкую текстуру."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "keks-na-kefire",
+    "name": "Кекс на кефире",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "kefir-2-3", "amount": 200 },
+      { "productId": "muka-1-sorta", "amount": 250 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "sahar", "amount": 100 },
+      { "productId": "maslo-podsolnechnoe", "amount": 60 },
+      { "productId": "razryhlitel", "amount": 5 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 50,
+    "difficulty": "легко",
+    "fridgeLifeDays": 4,
+    "batchCookable": true,
+    "steps": [
+      "Яйца взбить с сахаром, добавить кефир и масло.",
+      "Всыпать муку с разрыхлителем, перемешать до однородности.",
+      "Вылить в форму, выпекать при 180°C 35–40 минут."
+    ],
+    "tips": ["Проверяйте готовность деревянной палочкой — она должна выходить сухой."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "sharlotka-s-yablokami",
+    "name": "Шарлотка с яблоками",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "yabloki", "amount": 300 },
+      { "productId": "muka-1-sorta", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 3 },
+      { "productId": "sahar", "amount": 120 },
+      { "productId": "razryhlitel", "amount": 5 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 50,
+    "difficulty": "легко",
+    "fridgeLifeDays": 4,
+    "batchCookable": true,
+    "steps": [
+      "Яблоки нарезать тонкими дольками, выложить в смазанную форму.",
+      "Яйца взбить с сахаром до пышной пены, добавить муку и разрыхлитель.",
+      "Залить тестом яблоки, выпекать при 180°C 35–40 минут."
+    ],
+    "tips": ["Яйца взбивайте дольше обычного — от этого шарлотка поднимется выше без разрыхлителя в избытке."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "bulochki-s-izyumom",
+    "name": "Булочки с изюмом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 350 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "sahar", "amount": 50 },
+      { "productId": "drozhzhi-suhie", "amount": 7 },
+      { "productId": "izyum", "amount": 60 },
+      { "productId": "maslo-slivochnoe", "amount": 40 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"]],
+    "cookTimeMin": 100,
+    "difficulty": "средне",
+    "fridgeLifeDays": 4,
+    "batchCookable": true,
+    "steps": [
+      "Молоко подогреть, растворить дрожжи и сахар, оставить на 10 минут.",
+      "Добавить яйцо, масло и муку, замесить тесто, оставить подниматься 50–60 минут.",
+      "Вмешать изюм, сформировать булочки, выпекать при 180°C 20–25 минут."
+    ],
+    "tips": ["Тесто должно увеличиться вдвое перед формовкой — не торопите этот этап."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "pirozhki-s-kapustoi-pechenye",
+    "name": "Пирожки с капустой печёные",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 350 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "drozhzhi-suhie", "amount": 7 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "kapusta-belokochannaya", "amount": 300 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 30 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"]],
+    "cookTimeMin": 110,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Замесить дрожжевое тесто из муки, молока, дрожжей, яйца, оставить подниматься час.",
+      "Капусту нашинковать, потушить с луком на масле 15 минут, остудить.",
+      "Разделить тесто на части, начинить капустой, сформировать пирожки, выпекать при 190°C 20–25 минут."
+    ],
+    "tips": ["Начинку обязательно остудите перед тем, как лепить пирожки — горячая разрывает тесто."],
+    "tags": ["бюджетное"]
+  },
+  {
+    "id": "pirozhki-s-kartofelem-pechenye",
+    "name": "Пирожки с картофелем печёные",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 350 },
+      { "productId": "moloko", "amount": 150 },
+      { "productId": "drozhzhi-suhie", "amount": 7 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "kartofel", "amount": 300 },
+      { "productId": "luk", "amount": 40 },
+      { "productId": "maslo-podsolnechnoe", "amount": 30 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"]],
+    "cookTimeMin": 110,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Замесить дрожжевое тесто из муки, молока, дрожжей и яйца, оставить подниматься час.",
+      "Картофель отварить и размять в пюре с обжаренным луком.",
+      "Разделить тесто, начинить картофельным пюре, выпекать при 190°C 20–25 минут."
+    ],
+    "tips": ["Самая бюджетная начинка для пирожков — хорошо выручает в конце недели."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "vatrushki-s-tvorogom",
+    "name": "Ватрушки с творогом",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 300 },
+      { "productId": "moloko", "amount": 120 },
+      { "productId": "drozhzhi-suhie", "amount": 6 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "sahar", "amount": 60 },
+      { "productId": "tvorog-5-9", "amount": 200 },
+      { "productId": "varene", "amount": 30 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"]],
+    "cookTimeMin": 100,
+    "difficulty": "средне",
+    "fridgeLifeDays": 3,
+    "batchCookable": true,
+    "steps": [
+      "Замесить дрожжевое тесто из муки, молока, дрожжей, яйца и половины сахара, оставить подниматься час.",
+      "Творог смешать с оставшимся сахаром и яйцом.",
+      "Сформировать лепёшки с углублением, выложить творог, добавить немного варенья сверху, выпекать при 190°C 18–20 минут."
+    ],
+    "tips": ["Углубление для начинки делайте стаканом — так все ватрушки получатся одинаковыми."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "pesochnoe-pechenye-prostoe",
+    "name": "Песочное печенье простое",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 250 },
+      { "productId": "maslo-slivochnoe", "amount": 120 },
+      { "productId": "sahar", "amount": 80 },
+      { "productId": "yaitsa-1-kategorii", "amount": 1 },
+      { "productId": "vanilnyi-sahar", "amount": 5 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["аэрогриль"]],
+    "cookTimeMin": 35,
+    "difficulty": "легко",
+    "fridgeLifeDays": 7,
+    "batchCookable": true,
+    "steps": [
+      "Размягчённое масло растереть с сахаром и ванильным сахаром.",
+      "Добавить яйцо и муку, быстро замесить тесто, убрать в холод на 15 минут.",
+      "Раскатать, вырезать формочками, выпекать при 180°C 12–15 минут."
+    ],
+    "tips": ["Не перегревайте масло — холодное тесто лучше держит форму при выпечке."],
+    "tags": ["детское"]
+  },
+  {
+    "id": "pirog-s-tykvoi",
+    "name": "Пирог с тыквой",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "tykva", "amount": 300 },
+      { "productId": "muka-1-sorta", "amount": 200 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "sahar", "amount": 100 },
+      { "productId": "maslo-podsolnechnoe", "amount": 50 },
+      { "productId": "razryhlitel", "amount": 5 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 60,
+    "difficulty": "легко",
+    "fridgeLifeDays": 4,
+    "batchCookable": true,
+    "steps": [
+      "Тыкву нарезать мелким кубиком или натереть.",
+      "Яйца взбить с сахаром и маслом, добавить муку с разрыхлителем и тыкву.",
+      "Вылить в форму, выпекать при 180°C 40–45 минут."
+    ],
+    "tips": ["Тыкву можно не очищать от кожуры заранее — после выпечки она становится мягкой и незаметной."],
+    "tags": ["бюджетное", "детское"]
+  },
+  {
+    "id": "lepeshki-na-skovorode",
+    "name": "Лепёшки на сковороде без дрожжей",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 250 },
+      { "productId": "kefir-2-3", "amount": 150 },
+      { "productId": "soda-pischevaya", "amount": 3 },
+      { "productId": "sol", "amount": 2 },
+      { "productId": "maslo-podsolnechnoe", "amount": 15 }
+    ],
+    "appliances": ["сковорода", "плита_газ"],
+    "applianceAlternatives": [["сковорода", "плита_электро"]],
+    "cookTimeMin": 25,
+    "difficulty": "легко",
+    "fridgeLifeDays": 2,
+    "batchCookable": true,
+    "steps": [
+      "Кефир смешать с содой, дать постоять 2 минуты.",
+      "Добавить муку и соль, замесить мягкое тесто.",
+      "Раскатать лепёшки, обжарить на сухой или слегка смазанной маслом сковороде по 2–3 минуты с каждой стороны."
+    ],
+    "tips": ["Без духовки и дрожжей — быстрая замена покупному хлебу."],
+    "tags": ["бюджетное", "быстрое"]
+  },
+  {
+    "id": "keks-shokoladnyi",
+    "name": "Кекс шоколадный",
+    "mealTypes": ["полдник", "перекус"],
+    "category": "выпечка",
+    "ingredients": [
+      { "productId": "muka-1-sorta", "amount": 220 },
+      { "productId": "kakao-poroshok", "amount": 30 },
+      { "productId": "kefir-2-3", "amount": 180 },
+      { "productId": "yaitsa-1-kategorii", "amount": 2 },
+      { "productId": "sahar", "amount": 110 },
+      { "productId": "maslo-podsolnechnoe", "amount": 60 },
+      { "productId": "razryhlitel", "amount": 5 }
+    ],
+    "appliances": ["духовка"],
+    "applianceAlternatives": [["мультиварка"], ["аэрогриль"]],
+    "cookTimeMin": 55,
+    "difficulty": "легко",
+    "fridgeLifeDays": 4,
+    "batchCookable": true,
+    "steps": [
+      "Яйца взбить с сахаром, добавить кефир и масло.",
+      "Всыпать муку, какао и разрыхлитель, перемешать до однородности.",
+      "Вылить в форму, выпекать при 180°C 40–45 минут."
+    ],
+    "tips": ["Домашний шоколадный кекс в несколько раз дешевле магазинного торта на то же количество порций."],
+    "tags": ["детское"]
+  }
+]
