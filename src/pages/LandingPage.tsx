@@ -1,5 +1,6 @@
 import { SITE_NAME } from "../config";
 import { useLanguage } from "../i18n/LanguageContext";
+import { DownloadButton } from "../pwa/DownloadButton";
 
 export interface LandingPageProps {
   onStart: () => void;
@@ -35,7 +36,9 @@ export function LandingPage({ onStart, hasSavedAnswers, onContinue }: LandingPag
         ))}
       </div>
 
-      <button type="button" className="btn btn-primary btn-block" onClick={onStart}>
+      <DownloadButton className="btn btn-secondary btn-block" />
+
+      <button type="button" className="btn btn-primary btn-block" style={{ marginTop: 10 }} onClick={onStart}>
         {t.landing.start}
       </button>
       {hasSavedAnswers && (

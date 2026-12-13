@@ -21,7 +21,6 @@ import type { PlanResult } from "./planner";
 import { planMenu, portionUnits, rebuildFromSlots, replacementCandidates } from "./planner";
 import { createEmptySurveyAnswers, type SurveyAnswers } from "./planner/types";
 import { BottomNav, type AppSection } from "./pwa/BottomNav";
-import { IosInstallHint } from "./pwa/IosInstallHint";
 import { OfflineBanner } from "./pwa/OfflineBanner";
 import { UpdateBanner } from "./pwa/UpdateBanner";
 import { Wizard } from "./wizard/Wizard";
@@ -129,7 +128,6 @@ function AppContent() {
           hasSavedAnswers={hasCompletedSurvey}
           onContinue={() => setHasEnteredApp(true)}
         />
-        <IosInstallHint />
       </div>
     );
   }

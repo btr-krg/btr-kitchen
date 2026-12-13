@@ -195,6 +195,10 @@ export interface Strings {
     iosHintDismiss: string;
     offline: string;
     updateError: string;
+    downloadCta: string;
+    genericHintTitle: string;
+    genericHintText: string;
+    alreadyInstalled: string;
   };
   nav: {
     home: string;
@@ -484,6 +488,10 @@ export const STRINGS: Record<Lang, Strings> = {
       iosHintDismiss: "Больше не показывать",
       offline: "Нет интернета — показаны сохранённые данные",
       updateError: "Не удалось проверить обновления — приложение продолжает работать с текущей версией",
+      downloadCta: "Скачать приложение",
+      genericHintTitle: "Установите приложение",
+      genericHintText: "Откройте меню браузера (обычно ⋮ или ⋯) и выберите «Установить приложение» или «Добавить на главный экран». В Chrome/Edge значок установки также есть прямо в адресной строке.",
+      alreadyInstalled: "Приложение уже установлено на этом устройстве",
     },
     nav: { home: "Главная", menu: "Моё меню", pantry: "Подбор", shopping: "Покупки", recipes: "Рецепты", profile: "Профиль" },
     profile: {
@@ -761,6 +769,10 @@ export const STRINGS: Record<Lang, Strings> = {
       iosHintDismiss: "Бұдан былай көрсетпеу",
       offline: "Интернет жоқ — сақталған деректер көрсетілген",
       updateError: "Жаңартуды тексеру мүмкін болмады — қолданба ағымдағы нұсқамен жұмысын жалғастырады",
+      downloadCta: "Қолданбаны жүктеу",
+      genericHintTitle: "Қолданбаны орнатыңыз",
+      genericHintText: "Браузер мәзірін ашыңыз (⋮ немесе ⋯) және «Қолданбаны орнату» немесе «Негізгі экранға қосу» дегенді таңдаңыз. Chrome/Edge-де орнату белгішесі мекенжай жолында да болады.",
+      alreadyInstalled: "Қолданба бұл құрылғыда бұрыннан орнатылған",
     },
     nav: { home: "Басты бет", menu: "Менің мәзірім", pantry: "Іздеу", shopping: "Сатып алу", recipes: "Рецепттер", profile: "Профиль" },
     profile: {
@@ -1038,6 +1050,10 @@ export const STRINGS: Record<Lang, Strings> = {
       iosHintDismiss: "Don't show again",
       offline: "No internet — showing saved data",
       updateError: "Couldn't check for updates — the app keeps working on the current version",
+      downloadCta: "Download the app",
+      genericHintTitle: "Install the app",
+      genericHintText: "Open your browser's menu (⋮ or ⋯) and choose \"Install app\" or \"Add to Home Screen\". In Chrome/Edge there's also an install icon right in the address bar.",
+      alreadyInstalled: "The app is already installed on this device",
     },
     nav: { home: "Home", menu: "My Menu", pantry: "Match", shopping: "Shopping", recipes: "Recipes", profile: "Profile" },
     profile: {

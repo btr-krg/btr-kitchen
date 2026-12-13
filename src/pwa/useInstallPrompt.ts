@@ -16,6 +16,17 @@ export function isStandalone(): boolean {
   }
 }
 
+export function isIosSafari(): boolean {
+  try {
+    const ua = window.navigator.userAgent;
+    const isIos = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const isSafari = /^((?!chrome|android|crios|fxios|edgios).)*safari/i.test(ua);
+    return isIos && isSafari;
+  } catch {
+    return false;
+  }
+}
+
 /** Captures the Android/Chrome `beforeinstallprompt` event so we can trigger it from our own button. */
 export function useInstallPrompt() {
   const [deferredEvent, setDeferredEvent] = useState<BeforeInstallPromptEvent | null>(null);
