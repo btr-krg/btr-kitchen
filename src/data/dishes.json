@@ -57,7 +57,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/1.jpg"
   },
   {
     "id": "yaichnitsa-glazunya-s-pomidorami-i-zelenyu",
@@ -111,7 +112,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/2.jpg"
   },
   {
     "id": "omlet-klassicheskii-pyshnyi-na-moloke",
@@ -165,7 +167,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/3.jpg"
   },
   {
     "id": "syrniki-klassicheskie-iz-tvoroga",
@@ -219,7 +222,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/4.jpg"
   },
   {
     "id": "grechnevaya-kasha-s-molokom-i-slivochnym-maslom",
@@ -275,7 +279,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/5.jpg"
   },
   {
     "id": "shakshuka-po-domashnemu",
@@ -332,7 +337,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/6.jpg"
   },
   {
     "id": "risovaya-molochnaya-kasha-s-izyumom",
@@ -392,7 +398,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/7.jpg"
   },
   {
     "id": "blinchiki-tonkie-na-moloke",
@@ -448,7 +455,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/8.jpg"
   },
   {
     "id": "oladi-pyshnye-na-kefire",
@@ -508,7 +516,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/9.jpg"
   },
   {
     "id": "goryachie-buterbrody-s-kolbasoi-i-syrom",
@@ -560,7 +569,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/10.jpg"
   },
   {
     "id": "pshennaya-kasha-s-tykvoi-na-moloke",
@@ -620,7 +630,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/11.jpg"
   },
   {
     "id": "tvorozhnaya-zapekanka-s-mankoi",
@@ -672,7 +683,8 @@
     "tips": [
       "Чтобы верх не подгорел, в середине запекания можно накрыть блюдо фольгой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/12.jpg"
   },
   {
     "id": "yaitsa-pashot-na-toste-s-tvorozhnym-syrom",
@@ -724,7 +736,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/13.jpg"
   },
   {
     "id": "mannaya-kasha-bez-komochkov-s-varenem",
@@ -780,7 +793,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/14.jpg"
   },
   {
     "id": "lenivye-vareniki-iz-tvoroga-so-smetanoi",
@@ -838,7 +852,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/15.jpg"
   },
   {
     "id": "omlet-s-vetchinoi-syrom-i-zelenyu",
@@ -895,7 +910,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/16.jpg"
   },
   {
     "id": "grenki-sladkie-v-yaitse-i-moloke",
@@ -952,7 +968,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/17.jpg"
   },
   {
     "id": "yaichnitsa-s-sosiskami-i-zelenym-goroshkom",
@@ -1005,7 +1022,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/18.jpg"
   },
   {
     "id": "buterbrody-s-otvarnoi-govyadinoi-i-ogurtsom",
@@ -1057,7 +1075,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/19.jpg"
   },
   {
     "id": "ovsyanoblin-s-syrom-i-pomidorom",
@@ -1113,7 +1132,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/20.jpg"
   },
   {
     "id": "kasha-druzhba-risovo-pshennaya-na-moloke",
@@ -1173,7 +1193,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/21.jpg"
   },
   {
     "id": "skrembl-yaichnitsa-boltunya-na-slivochnom-masle",
@@ -1216,7 +1237,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/22.jpg"
   },
   {
     "id": "tvorog-so-smetanoi-bananom-i-medom",
@@ -1267,7 +1289,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/23.jpg"
   },
   {
     "id": "baursaki-pyshnye-k-utrennemu-chayu",
@@ -1317,7 +1340,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/24.jpg"
   },
   {
     "id": "kartofelnye-draniki-so-smetanoi",
@@ -1377,7 +1401,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/25.jpg"
   },
   {
     "id": "kasha-yachnevaya-na-vode-so-slivochnym-maslom",
@@ -1429,7 +1454,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/26.jpg"
   },
   {
     "id": "omlet-s-kabachkami-i-ukropom",
@@ -1483,7 +1509,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/27.jpg"
   },
   {
     "id": "bliny-s-tvorozhnoi-nachinkoi",
@@ -1541,7 +1568,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/28.jpg"
   },
   {
     "id": "buterbrody-so-shprotami-yaitsom-i-ogurtsom",
@@ -1593,7 +1621,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/29.jpg"
   },
   {
     "id": "kukuruznaya-kasha-na-moloke-s-medom-i-orehami",
@@ -1651,7 +1680,8 @@
     "tips": [
       "Для более нежной текстуры замените часть воды молоком."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/30.jpg"
   },
   {
     "id": "yaichnitsa-v-hlebe-glazok",
@@ -1697,7 +1727,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/31.jpg"
   },
   {
     "id": "kasha-gerkulesovaya-na-vode-s-kuragoi",
@@ -1749,7 +1780,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/32.jpg"
   },
   {
     "id": "tvorozhnye-vafli-ili-oladi-s-yablokom",
@@ -1803,7 +1835,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/33.jpg"
   },
   {
     "id": "rulet-iz-lavasha-s-syrom-yaitsom-i-zelenyu",
@@ -1859,7 +1892,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/34.jpg"
   },
   {
     "id": "omlet-s-gribami-shampinonami-i-lukom",
@@ -1916,7 +1950,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/35.jpg"
   },
   {
     "id": "yaitsa-vsmyatku-s-tostami-i-slivochnym-maslom",
@@ -1969,7 +2004,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/36.jpg"
   },
   {
     "id": "kasha-perlovaya-molochnaya-tomlenaya",
@@ -2025,7 +2061,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/37.jpg"
   },
   {
     "id": "sendvich-s-kurinoi-grudkoi-syrom-i-listom-salata",
@@ -2063,7 +2100,8 @@
     "tips": [
       "Заправляйте салат непосредственно перед подачей, чтобы овощи не пустили лишний сок."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/38.jpg"
   },
   {
     "id": "pyshnye-pankeiki-na-moloke",
@@ -2123,7 +2161,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/39.jpg"
   },
   {
     "id": "kabachkovye-oladi-s-chesnokom-i-smetanoi",
@@ -2179,7 +2218,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/40.jpg"
   },
   {
     "id": "syrniki-s-izyumom-i-vanilinom",
@@ -2237,7 +2277,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/41.jpg"
   },
   {
     "id": "yaichnitsa-s-bekonom-ili-grudinkoi",
@@ -2290,7 +2331,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/42.jpg"
   },
   {
     "id": "risovaya-kasha-s-tykvoi-na-moloke",
@@ -2350,7 +2392,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/43.jpg"
   },
   {
     "id": "tvorozhnyi-krem-s-kakao-i-bananom",
@@ -2391,7 +2434,8 @@
     "tips": [
       "Для более насыщенного вкуса дайте десерту настояться в холодильнике несколько часов."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/44.jpg"
   },
   {
     "id": "buterbrody-s-plavlenym-syrom-i-pomidorami",
@@ -2448,7 +2492,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/45.jpg"
   },
   {
     "id": "omlet-s-brokkoli-i-tverdym-syrom",
@@ -2501,7 +2546,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/46.jpg"
   },
   {
     "id": "grechka-s-zharenym-lukom-i-varenym-yaitsom",
@@ -2554,7 +2600,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/47.jpg"
   },
   {
     "id": "blinchiki-s-myasom-govyazhim-farshem",
@@ -2608,7 +2655,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/48.jpg"
   },
   {
     "id": "sladkii-omlet-s-yablokami-i-koritsei",
@@ -2666,7 +2714,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/49.jpg"
   },
   {
     "id": "tosty-s-arahisovoi-pastoi-i-bananom",
@@ -2714,7 +2763,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/50.jpg"
   },
   {
     "id": "yaichnitsa-s-fasolyu-v-tomatnom-souse",
@@ -2764,7 +2814,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/51.jpg"
   },
   {
     "id": "ovsyanaya-kasha-s-bananom-i-kakao",
@@ -2824,7 +2875,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/52.jpg"
   },
   {
     "id": "zapekanka-iz-vermisheli-s-tvorogom",
@@ -2872,7 +2924,8 @@
     "tips": [
       "Чтобы верх не подгорел, в середине запекания можно накрыть блюдо фольгой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/53.jpg"
   },
   {
     "id": "hachapuri-lenivoe-na-skovorode",
@@ -2920,7 +2973,8 @@
     "tips": [
       "Готовые изделия можно заморозить и разогреть позже в духовке."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/54.jpg"
   },
   {
     "id": "buterbrody-s-seldyu-i-varenym-yaitsom-na-chernom-hlebe",
@@ -2964,7 +3018,8 @@
     "tips": [
       "Готовые изделия можно заморозить и разогреть позже в духовке."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/55.jpg"
   },
   {
     "id": "omlet-so-shpinatom-i-brynzoi",
@@ -3017,7 +3072,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/56.jpg"
   },
   {
     "id": "kasha-pshenichnaya-na-moloke",
@@ -3069,7 +3125,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/57.jpg"
   },
   {
     "id": "konvertiki-iz-lavasha-s-tvorogom-i-zelenyu",
@@ -3125,7 +3182,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/58.jpg"
   },
   {
     "id": "yaichnyi-rulet-s-syrom-i-vetchinoi",
@@ -3180,7 +3238,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/59.jpg"
   },
   {
     "id": "kruassan-ili-bulochka-s-maslom-i-tverdym-syrom",
@@ -3220,7 +3279,8 @@
     "tips": [
       "Готовые изделия можно заморозить и разогреть позже в духовке."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/60.jpg"
   },
   {
     "id": "kasha-ovsyanaya-s-chernoslivom-i-gretskim-orehom",
@@ -3270,7 +3330,8 @@
     "tips": [
       "Для более нежной текстуры замените часть воды молоком."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/61.jpg"
   },
   {
     "id": "yaichnitsa-s-kartofelem-i-lukom-derevenskaya",
@@ -3328,7 +3389,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/62.jpg"
   },
   {
     "id": "syrniki-na-manke-bez-muki",
@@ -3382,7 +3444,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/63.jpg"
   },
   {
     "id": "grenki-chesnochnye-s-tertym-syrom",
@@ -3435,7 +3498,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/64.jpg"
   },
   {
     "id": "omlet-s-tsvetnoi-kapustoi",
@@ -3492,7 +3556,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/65.jpg"
   },
   {
     "id": "sladkii-sendvich-s-tvorogom-i-yablochnym-dzhemom",
@@ -3541,7 +3606,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/66.jpg"
   },
   {
     "id": "bliny-na-kefire-azhurnye",
@@ -3601,7 +3667,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/67.jpg"
   },
   {
     "id": "yaitsa-farshirovannye-zheltkom-i-syrom",
@@ -3654,7 +3721,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/68.jpg"
   },
   {
     "id": "kasha-bulgur-na-moloke-s-izyumom",
@@ -3712,7 +3780,8 @@
     "tips": [
       "Для более нежной текстуры замените часть воды молоком."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/69.jpg"
   },
   {
     "id": "goryachie-buterbrody-s-kuritsei-gribami-i-syrom",
@@ -3768,7 +3837,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/70.jpg"
   },
   {
     "id": "oladi-yablochnye-na-kefire",
@@ -3828,7 +3898,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/71.jpg"
   },
   {
     "id": "omlet-s-zelenym-goroshkom-i-kukuruzoi",
@@ -3886,7 +3957,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/72.jpg"
   },
   {
     "id": "tvorozhnaya-massa-s-kuragoi-na-tostah",
@@ -3942,7 +4014,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/73.jpg"
   },
   {
     "id": "shelpek-tonkie-zharenye-lepeshki-s-chaem-i-kaimakom",
@@ -3988,7 +4061,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/74.jpg"
   },
   {
     "id": "yaichnitsa-s-bolgarskim-pertsem-i-brynzoi",
@@ -4037,7 +4111,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/75.jpg"
   },
   {
     "id": "mannaya-kasha-na-vode-s-tertym-yablokom-i-koritsei",
@@ -4089,7 +4164,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/76.jpg"
   },
   {
     "id": "sendvich-s-tuntsom-konservirovannym-i-ogurtsom",
@@ -4141,7 +4217,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/77.jpg"
   },
   {
     "id": "oladi-iz-tykvy-so-smetanoi",
@@ -4201,7 +4278,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/78.jpg"
   },
   {
     "id": "omlet-v-kruzhke-v-mikrovolnovke-s-syrom",
@@ -4255,7 +4333,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/79.jpg"
   },
   {
     "id": "kasha-risovaya-s-yablokom-i-koritsei",
@@ -4315,7 +4394,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/80.jpg"
   },
   {
     "id": "buterbrody-s-pechenochnym-pashtetom-i-svezhim-ogurtsom",
@@ -4375,7 +4455,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/81.jpg"
   },
   {
     "id": "zapekanka-tvorozhnaya-s-tykvoi",
@@ -4419,7 +4500,8 @@
     "tips": [
       "Чтобы верх не подгорел, в середине запекания можно накрыть блюдо фольгой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/82.jpg"
   },
   {
     "id": "yaichnitsa-s-kabachkami-i-pomidorami",
@@ -4473,7 +4555,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/83.jpg"
   },
   {
     "id": "bliny-s-varenoi-sguschenkoi",
@@ -4519,7 +4602,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/84.jpg"
   },
   {
     "id": "ovsyanaya-kasha-s-tertoi-morkovyu-i-izyumom",
@@ -4579,7 +4663,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/85.jpg"
   },
   {
     "id": "goryachie-buterbrody-s-farshem-na-skovorode",
@@ -4635,7 +4720,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/86.jpg"
   },
   {
     "id": "omlet-s-konservirovannoi-gorbushei",
@@ -4688,7 +4774,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/87.jpg"
   },
   {
     "id": "kurt-s-goryachimi-lepeshkami-i-slivochnym-maslom",
@@ -4730,7 +4817,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/88.jpg"
   },
   {
     "id": "syrniki-zapechennye-v-duhovke-so-smetanoi",
@@ -4784,7 +4872,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/89.jpg"
   },
   {
     "id": "yaitsa-pod-maionezom-s-zelenym-lukom",
@@ -4837,7 +4926,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/90.jpg"
   },
   {
     "id": "kasha-grechnevaya-s-gribami-i-lukom",
@@ -4891,7 +4981,8 @@
     "tips": [
       "Для более нежной текстуры замените часть воды молоком."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/91.jpg"
   },
   {
     "id": "oladi-bananovye-bez-sahara",
@@ -4945,7 +5036,8 @@
     "tips": [
       "Готовое тесто должно немного постоять 10-15 минут перед жаркой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/92.jpg"
   },
   {
     "id": "buterbrody-s-malosolnoi-krasnoi-ryboi-i-maslom",
@@ -4993,7 +5085,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/93.jpg"
   },
   {
     "id": "omlet-s-kartofelem-ispanskaya-tortilya",
@@ -5036,7 +5129,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/94.jpg"
   },
   {
     "id": "tvorozhnyi-puding-parovoi",
@@ -5077,7 +5171,8 @@
     "tips": [
       "Для более насыщенного вкуса дайте десерту настояться в холодильнике несколько часов."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/95.jpg"
   },
   {
     "id": "lepeshki-syrnye-na-kefire",
@@ -5129,7 +5224,8 @@
     "tips": [
       "Готовые изделия можно заморозить и разогреть позже в духовке."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/96.jpg"
   },
   {
     "id": "yaichnitsa-s-ohotnichimi-kolbaskami",
@@ -5182,7 +5278,8 @@
     ],
     "tags": [
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/97.jpg"
   },
   {
     "id": "kasha-pshennaya-s-izyumom-i-slivochnym-maslom",
@@ -5242,7 +5339,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/98.jpg"
   },
   {
     "id": "konvertiki-iz-lavasha-s-kartofelem-i-syrom",
@@ -5295,7 +5393,8 @@
     "tags": [
       "бюджетное",
       "быстрое"
-    ]
+    ],
+    "imageUrl": "/dishes/breakfast/99.jpg"
   },
   {
     "id": "granola-domashnyaya-ovsyanaya-s-kefirom-i-yablokom",
@@ -5350,7 +5449,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/breakfast/100.jpg"
   },
   {
     "id": "beshbarmak-klassicheskii-s-govyadinoi",

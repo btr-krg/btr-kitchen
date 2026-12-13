@@ -59,7 +59,7 @@ export function RecipeDetailPage({
       </button>
 
       <div style={{ aspectRatio: "16 / 10", marginBottom: 14 }}>
-        <DishArt category={dish.category} alt={name} />
+        <DishArt category={dish.category} imageUrl={dish.imageUrl} alt={name} />
       </div>
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 }}>

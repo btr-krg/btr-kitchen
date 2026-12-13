@@ -86,4 +86,5 @@ export interface Dish {
   steps: string[];
   tips: string[];
   tags: DishTag[];
+  imageUrl?: string;
 }

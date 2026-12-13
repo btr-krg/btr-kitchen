@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Raw photo uploads (originals) — processed/compressed copies live in public/dishes/
+/фото */
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

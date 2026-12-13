@@ -151,7 +151,7 @@ export function PantryMatchPage({ onOpenRecipe }: PantryMatchPageProps) {
                   onClick={() => onOpenRecipe(dish)}
                 >
                   <div style={{ width: 64, height: 64, flexShrink: 0 }}>
-                    <DishArt category={dish.category} rounded="md" />
+                    <DishArt category={dish.category} imageUrl={dish.imageUrl} rounded="md" />
                   </div>
                   <div style={{ flex: 1 }}>
                     <strong>{getDishName(dish, lang)}</strong>

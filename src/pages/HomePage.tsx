@@ -153,7 +153,7 @@ export function HomePage({ onOpenRecipe, onOpenLibrary, onOpenProfile }: HomePag
               }}
             >
               <div style={{ width: 64, height: 64 }}>
-                {sampleDish && <DishArt category={sampleDish.category} rounded="md" />}
+                {sampleDish && <DishArt category={sampleDish.category} imageUrl={sampleDish.imageUrl} rounded="md" />}
               </div>
               <span style={{ fontSize: "0.78rem", fontWeight: 600, textAlign: "center" }}>
                 {t.exploreCategory[key]}

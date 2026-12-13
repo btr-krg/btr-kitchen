@@ -36,7 +36,7 @@ export function RecipeCard({ dish, productsById, isFavorite, onToggleFavorite, o
       }}
     >
       <div style={{ position: "relative", aspectRatio: "4 / 3", marginBottom: 10 }}>
-        <DishArt category={dish.category} alt={name} />
+        <DishArt category={dish.category} imageUrl={dish.imageUrl} alt={name} />
         <button
           type="button"
           aria-label={isFavorite ? t.recipeCard.removeFavorite : t.recipeCard.addFavorite}
