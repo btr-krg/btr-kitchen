@@ -10,10 +10,10 @@ const productsById = new Map(products.map((p) => [p.id, p]));
 
 describe("matchDishesByPantry", () => {
   it("gives 100% to a dish whose every non-staple ingredient is in the pantry", () => {
-    const grechka = dishes.find((d) => d.id === "grechka-otvarnaya")!;
-    const haveIds = grechka.ingredients.map((i) => i.productId);
+    const dish = dishes[0];
+    const haveIds = dish.ingredients.map((i) => i.productId);
     const results = matchDishesByPantry(dishes, productsById, haveIds);
-    const match = results.find((r) => r.dish.id === grechka.id);
+    const match = results.find((r) => r.dish.id === dish.id);
     expect(match?.matchPercent).toBe(100);
     expect(match?.missingProductIds).toHaveLength(0);
   });

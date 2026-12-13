@@ -24,6 +24,7 @@ const ART_BY_CATEGORY: Record<DishCategory, { palette: ArtPalette; icon: IconNam
   "выпечка": { palette: "yellow", icon: "bread" },
   "напиток": { palette: "peach", icon: "cup" },
   "закуска": { palette: "purple", icon: "snack" },
+  "десерт": { palette: "purple", icon: "dessert" },
 };
 
 const GRADIENTS: Record<ArtPalette, string> = {
@@ -42,7 +43,7 @@ const ICON_STROKE: Record<ArtPalette, string> = {
   dark: "#ffffff",
 };
 
-type IconName = "bowl" | "plate" | "salad" | "bread" | "cup" | "snack";
+type IconName = "bowl" | "plate" | "salad" | "bread" | "cup" | "snack" | "dessert";
 
 function CategoryIcon({ name, stroke }: { name: IconName; stroke: string }) {
   const common = {
@@ -93,6 +94,13 @@ function CategoryIcon({ name, stroke }: { name: IconName; stroke: string }) {
         <svg viewBox="0 0 48 48" width="42%" {...common}>
           <rect x="10" y="14" width="28" height="20" rx="4" />
           <path d="M16 22h16M16 28h10" />
+        </svg>
+      );
+    case "dessert":
+      return (
+        <svg viewBox="0 0 48 48" width="42%" {...common}>
+          <path d="M14 22h20l-2.5 14a3 3 0 0 1-3 2.5h-9a3 3 0 0 1-3-2.5Z" />
+          <path d="M24 22V9M19 14q0-5 5-5M29 14q0-5-5-5" />
         </svg>
       );
   }

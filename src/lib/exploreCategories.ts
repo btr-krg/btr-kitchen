@@ -17,6 +17,7 @@ const SWEET_HINTS = ["sahar", "varene", "med", "vanilnyi-sahar", "izyum"];
 const SAVORY_HINTS = ["kartofel", "kapusta-belokochannaya", "farsh-myasnoi", "luk"];
 
 function isDessert(dish: Dish): boolean {
+  if (dish.category === "десерт") return true;
   if (dish.category !== "выпечка") return false;
   const ids = dish.ingredients.map((i) => i.productId);
   const hasSweet = ids.some((id) => SWEET_HINTS.includes(id));

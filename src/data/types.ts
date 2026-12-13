@@ -44,7 +44,8 @@ export type DishCategory =
   | "салат"
   | "выпечка"
   | "напиток"
-  | "закуска";
+  | "закуска"
+  | "десерт";
 
 export type Appliance =
   | "плита_газ"
