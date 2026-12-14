@@ -5500,7 +5500,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/1.jpg"
   },
   {
     "id": "plov-rassypchatyi-s-govyadinoi",
@@ -5562,7 +5563,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/2.jpg"
   },
   {
     "id": "lagman-guiru-tyanutyi-s-myasom-i-ovoschami",
@@ -5616,7 +5618,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/3.jpg"
   },
   {
     "id": "borsch-klassicheskii-na-govyazhem-bulone",
@@ -5679,7 +5682,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/4.jpg"
   },
   {
     "id": "shurpa-navaristaya-iz-baraniny-s-kartofelem",
@@ -5734,7 +5738,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/5.jpg"
   },
   {
     "id": "kuyrdak-domashnii-s-myasom-i-kartofelem",
@@ -5789,7 +5794,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/6.jpg"
   },
   {
     "id": "kespe-domashnyaya-lapsha-na-kurinom-bulone",
@@ -5854,7 +5860,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/7.jpg"
   },
   {
     "id": "grechka-po-kupecheski-s-kuritsei-i-morkovyu",
@@ -5911,7 +5918,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/8.jpg"
   },
   {
     "id": "makarony-po-flotski-s-govyazhim-farshem",
@@ -5962,7 +5970,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/9.jpg"
   },
   {
     "id": "manty-na-paru-s-myasom-i-tykvoi",
@@ -6014,7 +6023,8 @@
     "tips": [
       "Не открывайте крышку слишком часто — так пар не будет выходить, и блюдо приготовится быстрее."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/10.jpg"
   },
   {
     "id": "rassolnik-s-perlovkoi-i-solenymi-ogurtsami",
@@ -6075,7 +6085,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/11.jpg"
   },
   {
     "id": "kartofelnoe-pyure-s-kurinymi-kotletami",
@@ -6134,7 +6145,8 @@
     "tips": [
       "Не выкладывайте слишком много изделий на сковороду сразу — иначе они не прожарятся, а потушатся."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/12.jpg"
   },
   {
     "id": "gorohovyi-sup-s-kopchenymi-kurinymi-krylyshkami",
@@ -6191,7 +6203,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/13.jpg"
   },
   {
     "id": "tefteli-v-tomatno-smetannom-souse-s-risom",
@@ -6246,7 +6259,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/14.jpg"
   },
   {
     "id": "schi-iz-svezhei-kapusty-s-kuritsei",
@@ -6307,7 +6321,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/15.jpg"
   },
   {
     "id": "plov-s-kuritsei-i-nutom",
@@ -6369,7 +6384,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/16.jpg"
   },
   {
     "id": "pelmeni-domashnie-otvarnye-so-smetanoi",
@@ -6427,7 +6443,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/17.jpg"
   },
   {
     "id": "zharkoe-v-gorshochke-s-myasom-i-kartofelem",
@@ -6485,7 +6502,8 @@
     "tips": [
       "Чем дольше томится блюдо на слабом огне, тем мягче получится мясо."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/18.jpg"
   },
   {
     "id": "chechevichnyi-sup-pyure-po-turetski-merdzhimek",
@@ -6542,7 +6560,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/19.jpg"
   },
   {
     "id": "gulyash-iz-govyadiny-s-podlivoi-i-makaronami",
@@ -6600,7 +6619,8 @@
     "tips": [
       "Чем дольше томится блюдо на слабом огне, тем мягче получится мясо."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/20.jpg"
   },
   {
     "id": "uha-iz-sazana-ili-karpa-s-kartofelem",
@@ -6655,7 +6675,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/21.jpg"
   },
   {
     "id": "golubtsy-s-myasom-i-risom-v-kapustnom-liste",
@@ -6713,7 +6734,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/22.jpg"
   },
   {
     "id": "solyanka-sbornaya-myasnaya",
@@ -6776,7 +6798,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/23.jpg"
   },
   {
     "id": "kurinaya-grudka-v-slivochnom-souse-s-risom",
@@ -6831,7 +6854,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/24.jpg"
   },
   {
     "id": "sup-s-frikadelkami-i-vermishelyu",
@@ -6892,7 +6916,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/25.jpg"
   },
   {
     "id": "tushenaya-kapusta-s-sosiskami-i-kartofelem",
@@ -6956,7 +6981,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/26.jpg"
   },
   {
     "id": "spagetti-boloneze-s-myasnym-sousom",
@@ -7015,7 +7041,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/27.jpg"
   },
   {
     "id": "harcho-s-govyadinoi-risom-i-gretskimi-orehami",
@@ -7074,7 +7101,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/28.jpg"
   },
   {
     "id": "mintai-zharennyi-v-klyare-s-kartofelnym-pyure",
@@ -7135,7 +7163,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/29.jpg"
   },
   {
     "id": "kazan-kebab-iz-govyadiny-s-kartofelem",
@@ -7190,7 +7219,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/30.jpg"
   },
   {
     "id": "okroshka-klassicheskaya-na-kefire-ili-airane",
@@ -7255,7 +7285,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/31.jpg"
   },
   {
     "id": "pertsy-farshirovannye-myasom-i-risom",
@@ -7314,7 +7345,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/32.jpg"
   },
   {
     "id": "kurinye-nozhki-zapechennye-s-grechkoi-v-duhovke",
@@ -7364,7 +7396,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/33.jpg"
   },
   {
     "id": "syrnyi-sup-s-kuritsei-i-suharikami",
@@ -7423,7 +7456,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/34.jpg"
   },
   {
     "id": "pechen-govyazhya-v-smetane-s-pyure",
@@ -7478,7 +7512,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/35.jpg"
   },
   {
     "id": "bulgur-s-kuritsei-i-ovoschami-na-skovorode",
@@ -7533,7 +7568,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/36.jpg"
   },
   {
     "id": "svekolnik-holodnyi-s-yaitsom-i-ogurtsom",
@@ -7594,7 +7630,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/37.jpg"
   },
   {
     "id": "befstroganov-iz-govyadiny-s-grechkoi",
@@ -7649,7 +7686,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/38.jpg"
   },
   {
     "id": "sup-s-fasolyu-i-govyadinoi",
@@ -7708,7 +7746,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/39.jpg"
   },
   {
     "id": "orama-rulet-na-paru-s-myasom-i-kartofelem",
@@ -7760,7 +7799,8 @@
     "tips": [
       "Не открывайте крышку слишком часто — так пар не будет выходить, и блюдо приготовится быстрее."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/40.jpg"
   },
   {
     "id": "kurinyi-sup-s-kletskami",
@@ -7825,7 +7865,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/41.jpg"
   },
   {
     "id": "zrazy-kartofelnye-s-myasnym-farshem",
@@ -7886,7 +7927,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/42.jpg"
   },
   {
     "id": "gribnoi-sup-iz-shampinonov-s-perlovkoi",
@@ -7945,7 +7987,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/43.jpg"
   },
   {
     "id": "bifshteks-rublenyi-s-yaitsom-i-kartofelem-fri-domashnim",
@@ -8000,7 +8043,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/44.jpg"
   },
   {
     "id": "uha-iz-konservirovannoi-gorbushi",
@@ -8057,7 +8101,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/45.jpg"
   },
   {
     "id": "lenivye-golubtsy-v-duhovke-so-smetanoi",
@@ -8115,7 +8160,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/46.jpg"
   },
   {
     "id": "lapsha-po-kazahski-s-koninoi-salma",
@@ -8174,7 +8220,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/47.jpg"
   },
   {
     "id": "kurinye-serdechki-tushenye-v-smetane-s-risom",
@@ -8232,7 +8279,8 @@
     "tips": [
       "Чем дольше томится блюдо на слабом огне, тем мягче получится мясо."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/48.jpg"
   },
   {
     "id": "sup-lapsha-s-gribami-i-kuritsei",
@@ -8291,7 +8339,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/49.jpg"
   },
   {
     "id": "kartofelnaya-zapekanka-s-farshem-pod-syrom",
@@ -8339,7 +8388,8 @@
     "tips": [
       "Чтобы верх не подгорел, в середине запекания можно накрыть блюдо фольгой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/50.jpg"
   },
   {
     "id": "mastava-risovyi-sup-s-myasom-i-ovoschami",
@@ -8398,7 +8448,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/51.jpg"
   },
   {
     "id": "hek-tushenyi-pod-marinadom-iz-morkovi-i-luka-s-pyure",
@@ -8458,7 +8509,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/52.jpg"
   },
   {
     "id": "pasta-karbonara-po-domashnemu-s-grudinkoi",
@@ -8513,7 +8565,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/53.jpg"
   },
   {
     "id": "kapustnyak-s-pshenom-na-myasnom-bulone",
@@ -8570,7 +8623,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/54.jpg"
   },
   {
     "id": "kurinye-bedra-v-medovo-gorchichnom-souse-s-risom",
@@ -8629,7 +8683,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/55.jpg"
   },
   {
     "id": "sup-s-konservirovannoi-sairoi-i-kartofelem",
@@ -8682,7 +8737,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/56.jpg"
   },
   {
     "id": "azu-po-tatarski-s-solenymi-ogurtsami-i-kartofelem",
@@ -8741,7 +8797,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/57.jpg"
   },
   {
     "id": "kotlety-rybnye-iz-mintaya-s-grechkoi",
@@ -8802,7 +8859,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/58.jpg"
   },
   {
     "id": "schi-zelenye-so-schavelem-i-varenym-yaitsom",
@@ -8867,7 +8925,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/59.jpg"
   },
   {
     "id": "ragu-ovoschnoe-s-kuritsei-i-kabachkami",
@@ -8935,7 +8994,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/60.jpg"
   },
   {
     "id": "dymlyama-tushenoe-myaso-s-ovoschami-sloyami",
@@ -8997,7 +9057,8 @@
     "tips": [
       "Чем дольше томится блюдо на слабом огне, тем мягче получится мясо."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/61.jpg"
   },
   {
     "id": "makarony-s-tushenkoi-i-zharenym-lukom",
@@ -9049,7 +9110,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/62.jpg"
   },
   {
     "id": "tykvennyi-krem-sup-so-slivkami-i-suharikami",
@@ -9110,7 +9172,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/63.jpg"
   },
   {
     "id": "skumbriya-zapechennaya-v-folge-s-kartofelem",
@@ -9158,7 +9221,8 @@
     "tips": [
       "Чтобы верх не подгорел, в середине запекания можно накрыть блюдо фольгой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/64.jpg"
   },
   {
     "id": "bigus-tushenaya-kvashenaya-i-svezhaya-kapusta-s-myasom",
@@ -9216,7 +9280,8 @@
     "tips": [
       "Чем дольше томится блюдо на слабом огне, тем мягче получится мясо."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/65.jpg"
   },
   {
     "id": "sup-s-zelenym-goroshkom-i-kurinymi-krylyshkami",
@@ -9269,7 +9334,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/66.jpg"
   },
   {
     "id": "ezhiki-myasnye-s-risom-v-slivochnom-souse",
@@ -9328,7 +9394,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/67.jpg"
   },
   {
     "id": "bozbash-gustoi-sup-s-myasom-nutom-i-kartofelem",
@@ -9383,7 +9450,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/68.jpg"
   },
   {
     "id": "kasha-perlovaya-s-tushenkoi-i-morkovyu",
@@ -9439,7 +9507,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/69.jpg"
   },
   {
     "id": "kurinye-otbivnye-v-suharyah-s-makaronami",
@@ -9494,7 +9563,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/70.jpg"
   },
   {
     "id": "borsch-zelenyi-so-shpinatom-na-govyazhem-bulone",
@@ -9557,7 +9627,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/71.jpg"
   },
   {
     "id": "lobio-iz-krasnoi-fasoli-s-gretskimi-orehami-i-lepeshkoi",
@@ -9607,7 +9678,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/72.jpg"
   },
   {
     "id": "chahohbili-iz-kuritsy-s-tomatami-i-zelenyu",
@@ -9662,7 +9734,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/73.jpg"
   },
   {
     "id": "sup-pyure-iz-brokkoli-i-kartofelya-s-syrom",
@@ -9717,7 +9790,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/74.jpg"
   },
   {
     "id": "vareniki-s-kartofelem-i-zharenym-lukom",
@@ -9777,7 +9851,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/75.jpg"
   },
   {
     "id": "gulyash-iz-kurinyh-zheludkov-s-grechkoi",
@@ -9841,7 +9916,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/76.jpg"
   },
   {
     "id": "zharenaya-kartoshka-s-gribami-i-lukom",
@@ -9898,7 +9974,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/77.jpg"
   },
   {
     "id": "sup-s-yachnevoi-krupoi-na-kurinom-bulone",
@@ -9959,7 +10036,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/78.jpg"
   },
   {
     "id": "lyulya-kebab-iz-govyadiny-v-duhovke-s-risom",
@@ -10010,7 +10088,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/79.jpg"
   },
   {
     "id": "kabachki-farshirovannye-myasom-i-risom",
@@ -10073,7 +10152,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/80.jpg"
   },
   {
     "id": "sup-harcho-s-kuritsei-i-risom",
@@ -10130,7 +10210,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/81.jpg"
   },
   {
     "id": "gorbusha-zapechennaya-pod-syrno-smetannoi-shapkoi-s-risom",
@@ -10178,7 +10259,8 @@
     "tips": [
       "Чтобы верх не подгорел, в середине запекания можно накрыть блюдо фольгой."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/82.jpg"
   },
   {
     "id": "kartofel-tushennyi-s-fasolyu-i-ovoschami",
@@ -10238,7 +10320,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/83.jpg"
   },
   {
     "id": "lagman-zharenyi-tsomyan-s-govyadinoi",
@@ -10292,7 +10375,8 @@
     "tips": [
       "Традиционно блюдо подают большой порцией на всю семью или компанию."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/84.jpg"
   },
   {
     "id": "sup-s-tsvetnoi-kapustoi-i-kurinymi-frikadelkami",
@@ -10351,7 +10435,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/85.jpg"
   },
   {
     "id": "podzharka-iz-govyadiny-s-lukom-i-perlovkoi",
@@ -10409,7 +10494,8 @@
     "tips": [
       "Чем дольше томится блюдо на слабом огне, тем мягче получится мясо."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/86.jpg"
   },
   {
     "id": "lenivye-vareniki-s-kartofelem-i-gribnoi-podlivoi",
@@ -10469,7 +10555,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/87.jpg"
   },
   {
     "id": "borsch-postnyi-s-fasolyu",
@@ -10534,7 +10621,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/88.jpg"
   },
   {
     "id": "kurinyi-shnitsel-s-kartofelnym-pyure-i-goroshkom",
@@ -10589,7 +10677,8 @@
     "tips": [
       "Не выкладывайте слишком много изделий на сковороду сразу — иначе они не прожарятся, а потушатся."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/89.jpg"
   },
   {
     "id": "shurpa-s-frikadelkami-i-nutom",
@@ -10648,7 +10737,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/90.jpg"
   },
   {
     "id": "makarony-s-kuritsei-i-gribami-v-slivochnom-souse",
@@ -10707,7 +10797,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/91.jpg"
   },
   {
     "id": "sup-iz-sairy-s-risom-i-zelenyu",
@@ -10768,7 +10859,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/92.jpg"
   },
   {
     "id": "brizol-s-myasnym-farshem-i-garnirom-iz-grechki",
@@ -10823,7 +10915,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/93.jpg"
   },
   {
     "id": "kespe-s-frikadelkami-iz-kuritsy",
@@ -10880,7 +10973,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/94.jpg"
   },
   {
     "id": "zharkoe-iz-kuritsy-s-tykvoi-i-kartofelem",
@@ -10944,7 +11038,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/95.jpg"
   },
   {
     "id": "sup-s-bulgurom-i-chechevitsei-ezogelin",
@@ -11001,7 +11096,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/96.jpg"
   },
   {
     "id": "kotlety-domashnie-iz-smeshannogo-farsha-s-risom",
@@ -11056,7 +11152,8 @@
     "tips": [
       "Не выкладывайте слишком много изделий на сковороду сразу — иначе они не прожарятся, а потушатся."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/97.jpg"
   },
   {
     "id": "tushenyi-kartofel-s-kurinymi-krylyshkami",
@@ -11112,7 +11209,8 @@
     ],
     "tags": [
       "бюджетное"
-    ]
+    ],
+    "imageUrl": "/dishes/lunch/98.jpg"
   },
   {
     "id": "myasnoi-rulet-s-varenym-yaitsom-i-kartofelnym-pyure",
@@ -11167,7 +11265,8 @@
     "tips": [
       "Попробуйте блюдо на соль в конце готовки и при необходимости досолите."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/99.jpg"
   },
   {
     "id": "ovoschnoi-sup-s-perlovkoi-i-govyadinoi",
@@ -11226,7 +11325,8 @@
     "tips": [
       "Если суп получился густым, разбавьте его горячей водой или бульоном."
     ],
-    "tags": []
+    "tags": [],
+    "imageUrl": "/dishes/lunch/100.jpg"
   },
   {
     "id": "kurinoe-file-zapechennoe-s-ovoschami-v-duhovke",
