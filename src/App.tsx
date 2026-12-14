@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import dishesData from "./data/dishes.json";
 import productsData from "./data/products.json";
 import type { Dish, MealType, Product } from "./data/types";
@@ -18,7 +18,7 @@ import { RecipeDetailPage } from "./pages/RecipeDetailPage";
 import { RecipeLibraryPage, type LibraryTab } from "./pages/RecipeLibraryPage";
 import { ResultPage, type Tab } from "./pages/ResultPage";
 import type { PlanResult } from "./planner";
-import { planMenu, portionUnits, rebuildFromSlots, replacementCandidates } from "./planner";
+import { pickReplacementDish, planMenu, portionUnits, rebuildFromSlots } from "./planner";
 import { createEmptySurveyAnswers, type SurveyAnswers } from "./planner/types";
 import { BottomNav, type AppSection } from "./pwa/BottomNav";
 import { OfflineBanner } from "./pwa/OfflineBanner";
@@ -64,6 +64,11 @@ function AppContent() {
   const [seed, setSeed] = useState(0);
   const [plan, setPlan] = useState<PlanResult | null>(null);
   const [resultTab, setResultTab] = useState<Tab>("menu");
+  // Dishes already offered as a replacement for a given slot this session, so
+  // repeated clicks on "Заменить блюдо" keep surfacing new options instead of
+  // cycling through the same handful. Cleared whenever the plan is freshly
+  // (re)generated, since a new menu makes the old history irrelevant.
+  const replacementHistoryRef = useRef<Map<string, string[]>>(new Map());
 
   const favorites = useFavorites();
   const viewHistory = useViewHistory();
@@ -74,6 +79,7 @@ function AppContent() {
       setPlan(null);
       return;
     }
+    replacementHistoryRef.current = new Map();
     setPlan(planMenu(dishes, products, savedAnswers, seed));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seed, savedAnswers, hasCompletedSurvey]);
@@ -88,9 +94,21 @@ function AppContent() {
     if (!slot) return;
     let pick = forcedDish;
     if (!pick) {
-      const candidates = replacementCandidates(slot.dish.id, mealType, dishes, products, savedAnswers);
-      if (candidates.length === 0) return;
-      pick = candidates[Math.floor(Math.random() * Math.min(5, candidates.length))];
+      const slotKey = `${day}|${mealType}`;
+      const recentlyShownIds = replacementHistoryRef.current.get(slotKey) ?? [];
+      const excludeDishIds = plan.menu.slots
+        .filter((s) => !(s.day === day && s.mealType === mealType))
+        .map((s) => s.dish.id);
+      const found = pickReplacementDish(dishes, products, savedAnswers, {
+        currentDishId: slot.dish.id,
+        mealType,
+        isMainMeal: mealType === "обед" || mealType === "ужин",
+        excludeDishIds,
+        recentlyShownIds,
+      });
+      if (!found) return;
+      pick = found;
+      replacementHistoryRef.current.set(slotKey, [...recentlyShownIds, found.id]);
     }
     const nextSlots = plan.menu.slots.map((s) =>
       s.day === day && s.mealType === mealType ? { ...s, dish: pick!, isLeftover: false } : s,
