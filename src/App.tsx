@@ -5,6 +5,7 @@ import type { Dish, MealType, Product } from "./data/types";
 import { useExtraShoppingItems } from "./hooks/useExtraShoppingItems";
 import { useFavorites } from "./hooks/useFavorites";
 import { useLocalStorage } from "./hooks/useLocalStorage";
+import { useReplacementFeedback } from "./hooks/useReplacementFeedback";
 import { useViewHistory } from "./hooks/useViewHistory";
 import { LanguageProvider, useLanguage } from "./i18n/LanguageContext";
 import { LanguageSwitcher } from "./i18n/LanguageSwitcher";
@@ -73,6 +74,7 @@ function AppContent() {
   const favorites = useFavorites();
   const viewHistory = useViewHistory();
   const extraShopping = useExtraShoppingItems();
+  const replacementFeedback = useReplacementFeedback();
 
   useEffect(() => {
     if (!hasCompletedSurvey) {
@@ -80,7 +82,13 @@ function AppContent() {
       return;
     }
     replacementHistoryRef.current = new Map();
-    setPlan(planMenu(dishes, products, savedAnswers, seed));
+    setPlan(
+      planMenu(dishes, products, savedAnswers, {
+        seed,
+        rejectionCounts: replacementFeedback.rejectionCounts,
+        favoriteIds: favorites.favoriteIds,
+      }),
+    );
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seed, savedAnswers, hasCompletedSurvey]);
 
@@ -105,8 +113,11 @@ function AppContent() {
         isMainMeal: mealType === "обед" || mealType === "ужин",
         excludeDishIds,
         recentlyShownIds,
+        rejectionCounts: replacementFeedback.rejectionCounts,
+        favoriteIds: favorites.favoriteIds,
       });
       if (!found) return;
+      replacementFeedback.recordReplacement(slot.dish.id);
       pick = found;
       replacementHistoryRef.current.set(slotKey, [...recentlyShownIds, found.id]);
     }

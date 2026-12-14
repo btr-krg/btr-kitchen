@@ -9,7 +9,7 @@ export * from "./rebuild";
 
 import type { Dish, Product } from "../data/types";
 import { estimateBudget } from "./budget";
-import { generateMenu } from "./menu";
+import { generateMenu, type GenerateMenuOptions } from "./menu";
 import type { MenuResult, SurveyAnswers } from "./types";
 
 export interface PlanResult {
@@ -20,6 +20,8 @@ export interface PlanResult {
   fallbackMenu: MenuResult | null;
 }
 
+export interface PlanMenuOptions extends Pick<GenerateMenuOptions, "seed" | "rejectionCounts" | "favoriteIds"> {}
+
 /**
  * Top-level entry point used by the UI: builds the requested menu, and if the
  * budget can't cover it, also builds a fallback menu for however many days it
@@ -29,18 +31,18 @@ export function planMenu(
   dishes: Dish[],
   products: Product[],
   answers: SurveyAnswers,
-  seed?: number,
+  options: PlanMenuOptions = {},
 ): PlanResult {
   const budget = estimateBudget(dishes, products, answers);
 
   if (budget.fits) {
-    const menu = generateMenu(dishes, products, answers, { seed });
+    const menu = generateMenu(dishes, products, answers, options);
     return { fits: true, menu, budget, fallbackMenu: null };
   }
 
   const fallbackMenu =
     budget.affordableDays > 0
-      ? generateMenu(dishes, products, { ...answers, days: budget.affordableDays }, { seed })
+      ? generateMenu(dishes, products, { ...answers, days: budget.affordableDays }, options)
       : null;
 
   return { fits: false, menu: null, budget, fallbackMenu };

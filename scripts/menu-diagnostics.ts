@@ -1,5 +1,6 @@
 import dishesData from "../src/data/dishes.json";
 import productsData from "../src/data/products.json";
+import { cookingMethodOf, cuisineOf, mainStapleOf } from "../src/planner/classification";
 import type { Dish, Product } from "../src/data/types";
 import { generateMenu, pickReplacementDish, proteinGroupOf } from "../src/planner/menu";
 import { createEmptySurveyAnswers, type SurveyAnswers } from "../src/planner/types";
@@ -41,6 +42,21 @@ function summarize(label: string, days: number, budgetKzt: number) {
   console.log(`max times any single dish repeats as a main: ${maxUsesAnyDish}`);
   console.log(`protein-group distribution:`, Object.fromEntries(proteinCounts));
 
+  const cuisineCounts = new Map<string, number>();
+  const methodCounts = new Map<string, number>();
+  const stapleCounts = new Map<string, number>();
+  for (const s of mains) {
+    const c = cuisineOf(s.dish) ?? "(не определена)";
+    cuisineCounts.set(c, (cuisineCounts.get(c) ?? 0) + 1);
+    const m = cookingMethodOf(s.dish);
+    methodCounts.set(m, (methodCounts.get(m) ?? 0) + 1);
+    const st = mainStapleOf(s.dish) ?? "(нет явной основы)";
+    stapleCounts.set(st, (stapleCounts.get(st) ?? 0) + 1);
+  }
+  console.log(`cuisine distribution:`, Object.fromEntries(cuisineCounts));
+  console.log(`cooking-method distribution:`, Object.fromEntries(methodCounts));
+  console.log(`staple distribution:`, Object.fromEntries(stapleCounts));
+
   // Week-over-week overlap for 14/30-day plans: how many main dishes from week N
   // also appear in week N+1 (as a fraction of that week's mains)?
   if (days >= 14) {
@@ -64,11 +80,16 @@ function summarize(label: string, days: number, budgetKzt: number) {
   return menu;
 }
 
+const t0 = Date.now();
 summarize("Economy budget", 7, 15000);
 summarize("Mid budget", 7, 30000);
 summarize("Generous budget", 7, 60000);
 summarize("14-day plan", 14, 55000);
+const t1 = Date.now();
+console.log(`\n(timing: economy+mid+generous+14day took ${t1 - t0}ms)`);
 summarize("30-day plan", 30, 120000);
+const t2 = Date.now();
+console.log(`(timing: 30-day plan took ${t2 - t1}ms)`);
 
 // --- Replacement diversity test ---
 console.log("\n=== Replacement diversity (10x repeated clicks on the same slot) ===");
@@ -114,3 +135,8 @@ for (const mealType of ["завтрак", "обед", "ужин"] as const) {
   });
   console.log(`  ${mealType}: "${slot.dish.name}" -> "${pick?.name}" (mealTypes: ${pick?.mealTypes.join(",")})`);
 }
+
+// Personalization (rejection fade-out, favorite boost) is verified properly
+// in src/planner/menu.variety.test.ts with a controlled 2-dish pool — with
+// the real ~380-dish candidate pool, any single dish is too rare an outcome
+// to observe reliably over a few hundred trials here.

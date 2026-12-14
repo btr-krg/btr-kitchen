@@ -1,84 +1,31 @@
 import type { Dish, MealType, Product } from "../data/types";
+import {
+  appealScore,
+  cookingMethodOf,
+  cuisineOf,
+  mainStapleOf,
+  proteinGroupOf,
+  REAL_PROTEIN_GROUPS,
+} from "./classification";
 import { dishCostForFamily, portionUnits, scaledIngredients } from "./cost";
 import { filterEligibleDishes } from "./filters";
 import { PantryStock, pantryInitialStock } from "./pantry";
 import { buildShoppingList, pantrySavingsKzt } from "./shoppingList";
 import type { BatchCookingNote, MealSlot, MenuResult, SurveyAnswers } from "./types";
 
+export { appealScore, cookingMethodOf, cuisineOf, mainStapleOf, proteinGroupOf };
+
 const MEAL_ORDER: MealType[] = ["завтрак", "обед", "полдник", "ужин", "перекус"];
 
-const PROTEIN_GROUP_BY_PRODUCT: Record<string, string> = {
-  "kuritsa-tushka": "chicken",
-  "kuritsa-chasti-okorochka": "chicken",
-  "kurinoe-file": "chicken",
-  "farsh-kurinyi": "chicken",
-  "pechen-kurinaya": "chicken",
-  "kurinye-bedra": "chicken",
-  "kurinye-goleni": "chicken",
-  "kurinye-krylya": "chicken",
-  "kurinye-serdechki": "chicken",
-  "kurinye-zheludki": "chicken",
-  "utka-tushka": "chicken",
-  "file-indeiki": "chicken",
-  "govyadina-na-kosti": "beef",
-  "govyadina-bez-kosti": "beef",
-  "govyazhya-pechen": "beef",
-  "govyazhii-yazyk": "beef",
-  "govyazhee-serdtse": "beef",
-  "baranina": "lamb",
-  "konina": "lamb",
-  "kazy": "lamb",
-  "farsh-myasnoi": "mince",
-  "farsh-indeiki": "mince",
-  "sosiski": "mince",
-  "vetchina": "mince",
-  "kolbasa-varenaya": "mince",
-  "kolbaski-ohotnichi": "mince",
-  "grudinka-vareno-kopchenaya": "mince",
-  "ryba-rechnaya-lesch-karp-sudak": "fish",
-  "mintai-file-zamorozhennoe": "fish",
-  "seld-solenaya": "fish",
-  "krabovye-palochki": "fish",
-  "gorbusha-file-zamorozhennoe": "fish",
-  "skumbriya-zamorozhennaya": "fish",
-  "hek-tushka-zamorozhennaya": "fish",
-  "forel": "fish",
-  "gorbusha-konservirovannaya": "fish",
-  "saira-konservirovannaya": "fish",
-  "sardina-konservirovannaya": "fish",
-  "tunets-konservirovannyi": "fish",
-  "shproty-konservirovannye": "fish",
-  "pechen-treski-konservirovannaya": "fish",
-  "kalmary": "fish",
-  "yaitsa-1-kategorii": "eggs",
-  "chechevitsa": "legume",
-  "nut": "legume",
-  "fasol-suhaya": "legume",
-  "fasol-konservirovannaya": "legume",
-  "goroh-suhoi": "legume",
-};
+/** Caps how much a single rejection history can drag a dish down — frequently
+ * replaced dishes should become unlikely, not impossible (the user can still
+ * explicitly "avoid" one if they really never want to see it again). */
+const MAX_REJECTION_PENALTY = 2.5;
 
-/** Groups that read as a "real" meat/poultry/fish main, as opposed to eggs or legumes. */
-const REAL_PROTEIN_GROUPS = new Set(["chicken", "beef", "lamb", "mince", "fish"]);
-
-export function proteinGroupOf(dish: Dish): string | null {
-  for (const ing of dish.ingredients) {
-    const group = PROTEIN_GROUP_BY_PRODUCT[ing.productId];
-    if (group) return group;
-  }
-  return null;
-}
-
-/**
- * Purely structural "how complete/interesting does this dish look" signal,
- * derived only from real recipe fields (ingredient count, category) — not a
- * fabricated popularity score. Used to gently prefer fuller main courses over
- * two-ingredient filler when several dishes are otherwise equally good fits.
- */
-export function appealScore(dish: Dish): number {
-  const ingredientRichness = Math.min(dish.ingredients.length, 8) / 8;
-  const categoryWeight = dish.category === "второе" ? 1 : dish.category === "суп" ? 0.9 : 0.65;
-  return 0.5 + 0.5 * ingredientRichness * categoryWeight;
+function rejectionPenaltyFor(dishId: string, rejectionCounts?: Record<string, number>): number {
+  const count = rejectionCounts?.[dishId] ?? 0;
+  if (count <= 0) return 1;
+  return Math.min(MAX_REJECTION_PENALTY, 1 + count * 0.25);
 }
 
 function peekMarginalCost(
@@ -123,6 +70,16 @@ export interface GenerateMenuOptions {
   ignoreLoveBias?: boolean;
   /** Seed for deterministic jitter in dish scoring, so re-generating produces a different valid combo. */
   seed?: number;
+  /**
+   * How many times the user has swapped a given dish *away* via "Заменить
+   * блюдо", across past sessions (persisted client-side, not reset per plan).
+   * A dish that keeps getting replaced becomes gradually less likely to be
+   * picked again, without being permanently banned the way an explicit
+   * "avoid" rating is.
+   */
+  rejectionCounts?: Record<string, number>;
+  /** Favorited dish ids — treated like a mild "love" signal if the dish has no explicit rating. */
+  favoriteIds?: string[];
 }
 
 function mulberry32(seed: number): () => number {
@@ -165,6 +122,9 @@ export function generateMenu(
   const usageCount = new Map<string, number>();
   const lastUsedDay = new Map<string, number>();
   const proteinGroupCount = new Map<string, number>();
+  const cuisineCount = new Map<string, number>();
+  const methodCount = new Map<string, number>();
+  const stapleCount = new Map<string, number>();
   const prefilled = new Map<string, { dish: Dish; cost: number }>();
   const slots: MealSlot[] = [];
   const batchCookingPlan: BatchCookingNote[] = [];
@@ -173,9 +133,14 @@ export function generateMenu(
   const loveBiasFactor = options.ignoreLoveBias ? 1 : 0.75;
   const okFactor = options.ignoreLoveBias ? 1 : 0.95;
   const rng = mulberry32((options.seed ?? 0) + 1);
+  const favoriteIdSet = new Set(options.favoriteIds ?? []);
   let lastMainProteinGroup: string | null = null;
+  let lastMainCuisine: string | null = null;
+  let lastMainMethod: string | null = null;
+  let lastMainStaple: string | null = null;
   let totalMainMealsSoFar = 0;
   let realProteinMealsSoFar = 0;
+  let classifiedCuisineMealsSoFar = 0;
 
   const mealOrder = MEAL_ORDER.filter((mt) => answers.mealTypes.includes(mt));
   const mainSlotsPerDay = mealOrder.filter((mt) => mt === "обед" || mt === "ужин").length;
@@ -264,7 +229,14 @@ export function generateMenu(
             }
 
             const rating = answers.dishRatings[dish.id];
-            const loveFactor = rating === "love" ? loveBiasFactor : rating === "ok" ? okFactor : 1;
+            // Someone who favorited a dish clearly likes it, even if they never
+            // went through the survey's love/ok/avoid rating for it — treat that
+            // the same as an implicit "love" unless they've explicitly rated it.
+            const effectiveRating = rating ?? (favoriteIdSet.has(dish.id) ? "love" : undefined);
+            const loveFactor = effectiveRating === "love" ? loveBiasFactor : effectiveRating === "ok" ? okFactor : 1;
+            const personalizationPenalty = options.ignoreLoveBias
+              ? 1
+              : rejectionPenaltyFor(dish.id, options.rejectionCounts);
 
             const proteinGroup = isMainMeal ? proteinGroupOf(dish) : null;
             let proteinPenalty = 1;
@@ -288,8 +260,39 @@ export function generateMenu(
               }
             }
 
+            // Same idea as the protein-group balance above, but for cuisine,
+            // cooking method and the dominant starch/grain — so a week doesn't
+            // quietly turn into "everything fried" or "potato with every meal"
+            // even when the protein itself is nicely varied. Unclassified
+            // cuisine (most of this catalog — see classification.ts) is simply
+            // not counted, rather than forced into an artificial bucket.
+            let gastronomicPenalty = 1;
+            if (isMainMeal) {
+              const cuisine = cuisineOf(dish);
+              if (cuisine) {
+                const share =
+                  classifiedCuisineMealsSoFar > 0 ? (cuisineCount.get(cuisine) ?? 0) / classifiedCuisineMealsSoFar : 0;
+                if (share > 0.45) gastronomicPenalty *= 1 + (share - 0.45) * 2;
+                if (cuisine === lastMainCuisine) gastronomicPenalty *= 1.15;
+              }
+
+              const method = cookingMethodOf(dish);
+              const methodShare = totalMainMealsSoFar > 0 ? (methodCount.get(method) ?? 0) / totalMainMealsSoFar : 0;
+              if (methodShare > 0.45) gastronomicPenalty *= 1 + (methodShare - 0.45) * 2;
+              if (method === lastMainMethod) gastronomicPenalty *= 1.15;
+
+              const staple = mainStapleOf(dish);
+              if (staple) {
+                const stapleShare = totalMainMealsSoFar > 0 ? (stapleCount.get(staple) ?? 0) / totalMainMealsSoFar : 0;
+                if (stapleShare > 0.5) gastronomicPenalty *= 1 + (stapleShare - 0.5) * 2;
+                if (staple === lastMainStaple) gastronomicPenalty *= 1.1;
+              }
+            }
+
             const jitter = 1 + (rng() - 0.5) * 0.3;
-            const score = (costFit * loveFactor * proteinPenalty * jitter) / appealScore(dish);
+            const score =
+              (costFit * loveFactor * personalizationPenalty * proteinPenalty * gastronomicPenalty * jitter) /
+              appealScore(dish);
             if (!best || score < best.score) best = { dish, score };
           }
           return best?.dish ?? null;
@@ -326,6 +329,15 @@ export function generateMenu(
             proteinGroupCount.set(group, (proteinGroupCount.get(group) ?? 0) + 1);
             if (REAL_PROTEIN_GROUPS.has(group)) realProteinMealsSoFar += 1;
           }
+          const cuisine = cuisineOf(chosen);
+          if (cuisine) {
+            cuisineCount.set(cuisine, (cuisineCount.get(cuisine) ?? 0) + 1);
+            classifiedCuisineMealsSoFar += 1;
+          }
+          const method = cookingMethodOf(chosen);
+          methodCount.set(method, (methodCount.get(method) ?? 0) + 1);
+          const staple = mainStapleOf(chosen);
+          if (staple) stapleCount.set(staple, (stapleCount.get(staple) ?? 0) + 1);
           totalMainMealsSoFar += 1;
         }
       }
@@ -375,6 +387,9 @@ export function generateMenu(
       });
       if (isMainMeal) {
         lastMainProteinGroup = proteinGroupOf(mainDish);
+        lastMainCuisine = cuisineOf(mainDish);
+        lastMainMethod = cookingMethodOf(mainDish);
+        lastMainStaple = mainStapleOf(mainDish);
       }
     }
   }
@@ -409,6 +424,9 @@ export interface ReplacementContext {
   excludeDishIds?: string[];
   /** Ids already offered as a replacement for this exact slot earlier in the session. */
   recentlyShownIds?: string[];
+  /** Same persisted replacement-rejection counts generateMenu uses. */
+  rejectionCounts?: Record<string, number>;
+  favoriteIds?: string[];
   rng?: () => number;
 }
 
@@ -445,11 +463,24 @@ export function pickReplacementDish(
   if (pool.length < 3) pool = basePool;
   if (pool.length === 0) return null;
 
+  const currentDish = allDishes.find((d) => d.id === context.currentDishId);
+  const currentCuisine = currentDish ? cuisineOf(currentDish) : null;
+  const currentMethod = currentDish ? cookingMethodOf(currentDish) : null;
+  const favoriteIdSet = new Set(context.favoriteIds ?? []);
+
   const weighted = pool.map((dish) => {
     const rating = answers.dishRatings[dish.id];
-    const loveFactor = rating === "love" ? 1.4 : rating === "ok" ? 1.1 : 1;
+    const effectiveRating = rating ?? (favoriteIdSet.has(dish.id) ? "love" : undefined);
+    const loveFactor = effectiveRating === "love" ? 1.4 : effectiveRating === "ok" ? 1.1 : 1;
     const cost = dishCostForFamily(dish, productsById, units);
-    const weight = (appealScore(dish) * loveFactor) / Math.sqrt(cost + 50);
+    const rejectionCount = context.rejectionCounts?.[dish.id] ?? 0;
+    const rejectionFactor = rejectionCount > 0 ? 1 / Math.min(MAX_REJECTION_PENALTY, 1 + rejectionCount * 0.25) : 1;
+    // Nudge toward an actually different suggestion (e.g. replacing плов with
+    // лагман/бефстроганов rather than another плов-ish dish), without hard
+    // excluding same-cuisine options — sometimes that's still the best fit.
+    const varietyFactor =
+      currentCuisine && cuisineOf(dish) === currentCuisine && cookingMethodOf(dish) === currentMethod ? 0.7 : 1;
+    const weight = (appealScore(dish) * loveFactor * rejectionFactor * varietyFactor) / Math.sqrt(cost + 50);
     return { dish, weight };
   });
 

@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import dishesData from "../data/dishes.json";
 import productsData from "../data/products.json";
+import { cookingMethodOf, cuisineOf, mainStapleOf } from "./classification";
 import type { Dish, Product } from "../data/types";
+import { filterEligibleDishes } from "./filters";
 import { generateMenu, pickReplacementDish, proteinGroupOf } from "./menu";
 import { createEmptySurveyAnswers, type SurveyAnswers } from "./types";
 
@@ -174,5 +176,113 @@ describe("pickReplacementDish — real variety, not the same handful", () => {
       });
       expect(pick?.id).not.toBe(slot.dish.id);
     }
+  });
+});
+
+describe("classification — honest, keyword-derived, nullable", () => {
+  it("leaves cuisine undetermined for generic dishes rather than guessing", () => {
+    const genericDish = dishes.find((d) => d.name.toLowerCase().includes("котлеты домашние"));
+    expect(genericDish).toBeDefined();
+    expect(cuisineOf(genericDish!)).toBeNull();
+  });
+
+  it("recognizes explicit national markers in dish names", () => {
+    const beshbarmak = dishes.find((d) => d.name.toLowerCase().includes("бешбармак"));
+    const borsch = dishes.find((d) => d.name.toLowerCase().includes("борщ"));
+    expect(beshbarmak && cuisineOf(beshbarmak)).toBe("kazakh");
+    expect(borsch && cuisineOf(borsch)).toBe("russian");
+  });
+
+  it("derives a cooking method for every dish (falling back to a generic bucket, never throwing)", () => {
+    for (const dish of dishes.slice(0, 200)) {
+      expect(() => cookingMethodOf(dish)).not.toThrow();
+      expect(typeof cookingMethodOf(dish)).toBe("string");
+    }
+  });
+
+  it("derives a staple only when a recognizable grain/potato/pasta ingredient is present", () => {
+    const porridge = dishes.find((d) => d.name.toLowerCase().includes("гречневая каша"));
+    expect(porridge && mainStapleOf(porridge)).toBe("buckwheat");
+  });
+});
+
+describe("generateMenu — gastronomic diversity (cuisine/method/staple)", () => {
+  it("does not let one cooking method dominate a 14-day plan's main courses", () => {
+    const answers = baseAnswers({ days: 14, budgetKzt: 70000 });
+    const menu = generateMenu(dishes, products, answers);
+    const mains = mainSlots(menu);
+    const counts = new Map<string, number>();
+    for (const s of mains) {
+      const m = cookingMethodOf(s.dish);
+      counts.set(m, (counts.get(m) ?? 0) + 1);
+    }
+    const maxShare = Math.max(...counts.values()) / mains.length;
+    expect(maxShare).toBeLessThan(0.6);
+  });
+});
+
+describe("pickReplacementDish — personalization", () => {
+  it("picks a repeatedly-rejected dish noticeably less often than an un-rejected peer of similar cost/appeal", () => {
+    const answers = baseAnswers({ days: 7, budgetKzt: 40000 });
+    const productsById = new Map(products.map((p) => [p.id, p]));
+    const pool = filterEligibleDishes(dishes, productsById, answers).filter(
+      (d) => d.mealTypes.includes("обед") && (d.category === "второе" || d.category === "суп"),
+    );
+    // Two real dishes from the actual eligible pool, restricted to just the two
+    // of them so the weighted pick is a clean A/B comparison.
+    const [dishA, dishB] = pool;
+    expect(dishA).toBeDefined();
+    expect(dishB).toBeDefined();
+    const twoDishPool = [dishA, dishB];
+
+    const countPicksOfA = (rejectionCounts: Record<string, number>, trials: number) => {
+      let count = 0;
+      for (let i = 0; i < trials; i++) {
+        const pick = pickReplacementDish(twoDishPool, products, answers, {
+          currentDishId: "placeholder-not-in-pool",
+          mealType: "обед",
+          isMainMeal: true,
+          rejectionCounts,
+          rng: Math.random,
+        });
+        if (pick?.id === dishA.id) count++;
+      }
+      return count;
+    };
+
+    const baselineCountA = countPicksOfA({}, 400);
+    const afterRejectingACountA = countPicksOfA({ [dishA.id]: 8 }, 400);
+    // Heavily rejecting A should make it come up noticeably less often than
+    // its own un-rejected baseline (B is otherwise picked up the slack).
+    expect(afterRejectingACountA).toBeLessThan(baselineCountA * 0.6);
+  });
+
+  it("gives favorited dishes a mild boost, similar to an explicit 'love' rating", () => {
+    const answers = baseAnswers({ days: 7, budgetKzt: 40000 });
+    const productsById = new Map(products.map((p) => [p.id, p]));
+    const pool = filterEligibleDishes(dishes, productsById, answers).filter(
+      (d) => d.mealTypes.includes("обед") && (d.category === "второе" || d.category === "суп"),
+    );
+    const [dishA, dishB] = pool;
+    const twoDishPool = [dishA, dishB];
+
+    const countPicksOfA = (favoriteIds: string[], trials: number) => {
+      let count = 0;
+      for (let i = 0; i < trials; i++) {
+        const pick = pickReplacementDish(twoDishPool, products, answers, {
+          currentDishId: "placeholder-not-in-pool",
+          mealType: "обед",
+          isMainMeal: true,
+          favoriteIds,
+          rng: Math.random,
+        });
+        if (pick?.id === dishA.id) count++;
+      }
+      return count;
+    };
+
+    const baseline = countPicksOfA([], 400);
+    const withFavorite = countPicksOfA([dishA.id], 400);
+    expect(withFavorite).toBeGreaterThan(baseline);
   });
 });
